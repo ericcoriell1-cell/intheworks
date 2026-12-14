@@ -1,34 +1,51 @@
-{
-// Where each form sends people. Fill these in once the newsletter account exists.
-// Each is a URL; the visitor's email is added as ?email=... (beehiiv subscribe pages accept this).
-// Left empty, the form shows a friendly "launching soon" note and stores nothing.
-const SIGNUP = {
-  free: 'https://intheworkslehi.beehiiv.com/subscribe',
-  pro: 'https://intheworkslehi.beehiiv.com/subscribe'
-};
-
-const ok = e => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e);
-
-for (const f of document.querySelectorAll('form.signup')) {
-  f.addEventListener('submit', ev => {
-    ev.preventDefault();
-    const input = f.querySelector('input[type=email]');
-    const msg = f.nextElementSibling;
-    const email = input.value.trim();
-    if (!ok(email)) { msg.textContent = 'Please enter a valid email address.'; input.focus(); return; }
-    const url = SIGNUP[f.dataset.list];
-    if (url) {
-      const u = new URL(url);
-      u.searchParams.set('email', email);
-      window.location.href = u.toString();
-      return;
-    }
-    msg.textContent = f.dataset.list === 'pro'
-      ? "Thanks! The waitlist opens with launch. Email hello@intheworksnews.com and we'll save you a spot."
-      : "Thanks! The first issue is almost ready. Email hello@intheworksnews.com and we'll add you.";
-  });
-}
-
+// Footer year
 const yr = document.getElementById('yr');
 if (yr) yr.textContent = new Date().getFullYear();
+
+// Locations menu: close when clicking elsewhere or pressing Escape
+const menus = document.querySelectorAll('details.menu');
+document.addEventListener('click', e => {
+  for (const m of menus) if (!m.contains(e.target)) m.open = false;
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') for (const m of menus) m.open = false;
+});
+
+// "Request your city" form
+const form = document.getElementById('reqform');
+if (form) {
+  const params = new URLSearchParams(location.search);
+  const PRESETS = {
+    'southern-indiana': { city: 'Jeffersonville', state: 'IN' }
+  };
+  const preset = PRESETS[params.get('location')];
+  if (preset) {
+    form.city.value = preset.city;
+    form.state.value = preset.state;
+    form.querySelector('#rq-loc').value = params.get('location');
+  }
+  const msg = document.getElementById('rq-msg');
+  if (params.get('sent') === '1') msg.textContent = "Thanks! Your request is in. We'll email you if we launch near you.";
+
+  form.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const btn = form.querySelector('button');
+    btn.disabled = true;
+    msg.textContent = 'Sending…';
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) throw new Error(data.error || 'Something went wrong.');
+      form.reset();
+      msg.textContent = `Thanks! Your vote for ${data.city} is in. We'll email you if we launch near you.`;
+    } catch (err) {
+      msg.textContent = `${err.message} You can also email hello@intheworksnews.com.`;
+    } finally {
+      btn.disabled = false;
+    }
+  });
 }

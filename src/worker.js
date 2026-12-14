@@ -1,0 +1,99 @@
+// In the Works site worker.
+// Static pages in public/ are served directly by Cloudflare. Only /api/* runs this code
+// (see "run_worker_first" in wrangler.jsonc).
+//
+// POST /api/request  ->  stores a "bring In the Works to my city" request in D1.
+// View requests in the Cloudflare dashboard: Storage & Databases → D1 → intheworks → Console:
+//   SELECT lower(city) AS city, upper(state) AS state, count(*) AS n
+//   FROM city_requests GROUP BY 1, 2 ORDER BY n DESC;
+
+const SCHEMA = `CREATE TABLE IF NOT EXISTS city_requests (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  city TEXT NOT NULL,
+  state TEXT NOT NULL,
+  email TEXT NOT NULL,
+  role TEXT,
+  note TEXT,
+  location TEXT,
+  country TEXT
+)`;
+
+const ROLES = new Set(['resident', 'trades', 'real-estate', 'business', 'other']);
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function clean(v, max) {
+  return String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, max);
+}
+
+function reply(request, status, body) {
+  const wantsJson = (request.headers.get('Accept') || '').includes('application/json');
+  if (wantsJson) {
+    return new Response(JSON.stringify(body), {
+      status,
+      headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }
+    });
+  }
+  // Plain HTML form post (JavaScript off): send them back to the page.
+  const target = body.ok ? '/request/?sent=1' : '/request/?error=1';
+  return Response.redirect(new URL(target, request.url).toString(), 303);
+}
+
+async function handleRequest(request, env) {
+  let data;
+  const type = request.headers.get('Content-Type') || '';
+  try {
+    data = type.includes('application/json')
+      ? await request.json()
+      : Object.fromEntries(await request.formData());
+  } catch {
+    return reply(request, 400, { ok: false, error: "We couldn't read that form." });
+  }
+
+  // Honeypot: real people never fill this hidden field. Pretend success.
+  if (clean(data.website, 200)) return reply(request, 200, { ok: true, city: clean(data.city, 80) });
+
+  const row = {
+    city: clean(data.city, 80),
+    state: clean(data.state, 40),
+    email: clean(data.email, 120).toLowerCase(),
+    role: ROLES.has(data.role) ? data.role : 'other',
+    note: clean(data.note, 600),
+    location: clean(data.location, 40),
+    country: request.cf?.country || ''
+  };
+  if (!row.city || !row.state) return reply(request, 400, { ok: false, error: 'Please add a city and state.' });
+  if (!EMAIL.test(row.email)) return reply(request, 400, { ok: false, error: 'Please enter a valid email address.' });
+
+  try {
+    await env.DB.prepare(SCHEMA).run();
+    // One vote per email per city: a repeat just updates the note.
+    const dup = await env.DB.prepare(
+      'SELECT id FROM city_requests WHERE email = ?1 AND lower(city) = lower(?2) AND lower(state) = lower(?3)'
+    ).bind(row.email, row.city, row.state).first();
+    if (dup) {
+      await env.DB.prepare('UPDATE city_requests SET note = ?1, role = ?2 WHERE id = ?3')
+        .bind(row.note, row.role, dup.id).run();
+    } else {
+      await env.DB.prepare(
+        'INSERT INTO city_requests (city, state, email, role, note, location, country) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)'
+      ).bind(row.city, row.state, row.email, row.role, row.note, row.location, row.country).run();
+    }
+  } catch (err) {
+    console.error('city request failed', err);
+    return reply(request, 500, { ok: false, error: "Sorry, that didn't go through." });
+  }
+  return reply(request, 200, { ok: true, city: row.city });
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname === '/api/request') {
+      if (request.method !== 'POST') return new Response('Method not allowed', { status: 405, headers: { Allow: 'POST' } });
+      return handleRequest(request, env);
+    }
+    if (url.pathname.startsWith('/api/')) return new Response('Not found', { status: 404 });
+    return env.ASSETS.fetch(request);
+  }
+};

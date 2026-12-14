@@ -1,0 +1,33 @@
+<!--{"out": "request/index.html",
+ "title": "Request your city · In the Works",
+ "description": "Want In the Works in your town? Tell us where. We pick new locations based on who asks.",
+ "nav": [["About", "/#about"], ["Zoned", "/#zoned"]]}-->
+<main>
+<section aria-labelledby="h-req">
+<div class="wrap" style="display:block;max-width:860px">
+<p class="kicker">Request your city</p>
+<h1 id="h-req" style="font-size:clamp(32px,4.4vw,46px)">Want In the Works where you live or work?</h1>
+<p class="intro">We pick new locations based on who asks. Tell us where, and we'll email you if we launch near you. Nothing else, and we never share your address.</p>
+
+<form class="reqform" id="reqform" action="/api/request" method="post">
+<div><label for="rq-city">City or town</label><input id="rq-city" name="city" required maxlength="80" autocomplete="address-level2"></div>
+<div><label for="rq-state">State</label><input id="rq-state" name="state" required maxlength="40" autocomplete="address-level1"></div>
+<div class="full"><label for="rq-email">Email <span class="opt">(so we can tell you when we launch)</span></label><input id="rq-email" name="email" type="email" required maxlength="120" autocomplete="email"></div>
+<div class="full"><label for="rq-role">I'm asking as a</label>
+<select id="rq-role" name="role" required>
+<option value="">Choose one</option>
+<option value="resident">Resident</option>
+<option value="trades">Contractor, developer or supplier</option>
+<option value="real-estate">Real estate agent or broker</option>
+<option value="business">Local business owner</option>
+<option value="other">Something else</option>
+</select></div>
+<div class="full"><label for="rq-note">Anything we should know? <span class="opt">(optional)</span></label><textarea id="rq-note" name="note" maxlength="600"></textarea></div>
+<div class="hp" aria-hidden="true"><label for="rq-web">Leave this empty</label><input id="rq-web" name="website" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="location" id="rq-loc">
+<div class="full"><button class="btn dark" type="submit">Send my request</button><p class="msg" id="rq-msg" role="status" aria-live="polite"></p></div>
+</form>
+<p style="margin-top:18px;font-size:14px;color:var(--muted)">See our <a href="/privacy.html">privacy policy</a>.</p>
+</div>
+</section>
+</main>

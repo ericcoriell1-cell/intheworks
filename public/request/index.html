@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request your city · In the Works</title>
+<meta name="description" content="Want In the Works in your town? Tell us where. We pick new locations based on who asks.">
+<link rel="canonical" href="https://intheworksnews.com/request/">
+<meta property="og:title" content="Request your city · In the Works">
+<meta property="og:description" content="Want In the Works in your town? Tell us where. We pick new locations based on who asks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://intheworksnews.com/request/">
+<meta property="og:image" content="https://intheworksnews.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<a class="logo" href="/" aria-label="In the Works, home"><b>IN THE WORKS</b></a>
+<nav aria-label="Main"><details class="menu"><summary>Locations<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="drop"><a href="/lehi/">Lehi, UT<small>Lehi · Saratoga Springs · Eagle Mountain</small></a><a href="/request/?location=southern-indiana">Southern Indiana <span class="soon">· Early 2027</span><small>Jeffersonville · Sellersburg · Charlestown</small></a><hr><a href="/locations/">All locations</a><a href="/request/">Bring In the Works to your city</a></div></details><a href="/#about">About</a><a href="/#zoned">Zoned</a><a class="cta" href="/lehi/#subscribe">Subscribe<span class="long"> free</span></a></nav>
+</div>
+</header>
+
+<main>
+<section aria-labelledby="h-req">
+<div class="wrap" style="display:block;max-width:860px">
+<p class="kicker">Request your city</p>
+<h1 id="h-req" style="font-size:clamp(32px,4.4vw,46px)">Want In the Works where you live or work?</h1>
+<p class="intro">We pick new locations based on who asks. Tell us where, and we'll email you if we launch near you. Nothing else, and we never share your address.</p>
+
+<form class="reqform" id="reqform" action="/api/request" method="post">
+<div><label for="rq-city">City or town</label><input id="rq-city" name="city" required maxlength="80" autocomplete="address-level2"></div>
+<div><label for="rq-state">State</label><input id="rq-state" name="state" required maxlength="40" autocomplete="address-level1"></div>
+<div class="full"><label for="rq-email">Email <span class="opt">(so we can tell you when we launch)</span></label><input id="rq-email" name="email" type="email" required maxlength="120" autocomplete="email"></div>
+<div class="full"><label for="rq-role">I'm asking as a</label>
+<select id="rq-role" name="role" required>
+<option value="">Choose one</option>
+<option value="resident">Resident</option>
+<option value="trades">Contractor, developer or supplier</option>
+<option value="real-estate">Real estate agent or broker</option>
+<option value="business">Local business owner</option>
+<option value="other">Something else</option>
+</select></div>
+<div class="full"><label for="rq-note">Anything we should know? <span class="opt">(optional)</span></label><textarea id="rq-note" name="note" maxlength="600"></textarea></div>
+<div class="hp" aria-hidden="true"><label for="rq-web">Leave this empty</label><input id="rq-web" name="website" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="location" id="rq-loc">
+<div class="full"><button class="btn dark" type="submit">Send my request</button><p class="msg" id="rq-msg" role="status" aria-live="polite"></p></div>
+</form>
+<p style="margin-top:18px;font-size:14px;color:var(--muted)">See our <a href="/privacy.html">privacy policy</a>.</p>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div><b>IN THE WORKS</b> &nbsp;Local news for fast-growing towns</div>
+<div><a href="/locations/">Locations</a> &nbsp;·&nbsp; <a href="/request/">Request your city</a> &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="mailto:hello@intheworksnews.com">hello@intheworksnews.com</a> &nbsp;·&nbsp; © <span id="yr">2026</span> In the Works</div>
+</div>
+</footer>
+
+<script src="/site.js"></script>
+</body>
+</html>

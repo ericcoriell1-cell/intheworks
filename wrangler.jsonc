@@ -1,9 +1,17 @@
 {
-  // Static site served by Cloudflare Workers (static assets only, no server code).
+  // Static site in public/ plus a tiny worker (src/worker.js) for /api/* only.
   "name": "intheworks",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",
-    "not_found_handling": "404-page"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  // No database_id: wrangler creates the D1 database on first deploy and links it.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "intheworks" }
+  ],
+  "observability": { "enabled": true }
 }
