@@ -190,3 +190,4 @@ a.loc:hover{border-color:var(--green)}
 body.sand{background:var(--sand)}
 @media(max-width:760px){header nav{flex-wrap:nowrap;gap:2px}.logo{white-space:nowrap;gap:6px}nav .long{display:none}}
 @media(max-width:420px){header .wrap{padding:0 12px;gap:6px}.logo b{font-size:16px}.logo .tag{font-size:10px;padding:4px 5px 3px}.menu summary{padding:8px 6px;font-size:13px}nav a.cta{padding:8px 9px;font-size:13px}}
+.thanks{background:var(--amber);color:var(--ink);font-weight:600;text-align:center;padding:14px 20px}

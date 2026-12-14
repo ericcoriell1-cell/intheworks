@@ -25,7 +25,6 @@ if (form) {
     form.querySelector('#rq-loc').value = params.get('location');
   }
   const msg = document.getElementById('rq-msg');
-  if (params.get('sent') === '1') msg.textContent = "Thanks! Your request is in. We'll email you if we launch near you.";
 
   form.addEventListener('submit', async ev => {
     ev.preventDefault();
@@ -40,12 +39,28 @@ if (form) {
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.ok) throw new Error(data.error || 'Something went wrong.');
-      form.reset();
-      msg.textContent = `Thanks! Your vote for ${data.city} is in. We'll email you if we launch near you.`;
+      location.href = '/?requested=' + encodeURIComponent(data.city || '1');
+      return;
     } catch (err) {
       msg.textContent = `${err.message} You can also email hello@intheworksnews.com.`;
     } finally {
       btn.disabled = false;
     }
   });
+}
+
+// Thank-you note on the home page after a city request
+{
+  const city = new URLSearchParams(location.search).get('requested');
+  const main = document.querySelector('main');
+  if (city && main) {
+    const note = document.createElement('div');
+    note.className = 'thanks';
+    note.setAttribute('role', 'status');
+    note.textContent = city === '1'
+      ? "Thanks! Your request is in. We'll email you if we launch near you."
+      : `Thanks! Your vote for ${city.slice(0, 80)} is in. We'll email you if we launch near you.`;
+    main.prepend(note);
+    history.replaceState(null, '', location.pathname + location.hash);
+  }
 }

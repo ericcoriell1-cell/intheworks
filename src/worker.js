@@ -35,7 +35,7 @@ function reply(request, status, body) {
     });
   }
   // Plain HTML form post (JavaScript off): send them back to the page.
-  const target = body.ok ? '/request/?sent=1' : '/request/?error=1';
+  const target = body.ok ? '/?requested=1' : '/request/?error=1';
   return Response.redirect(new URL(target, request.url).toString(), 303);
 }
 
