@@ -17,3 +17,23 @@ deploys every push to `main`.
 ## Workflow
     python3 tools/build.py        # after editing site/pages or content
     npx wrangler dev              # optional local preview with a local database
+
+## Roadmap (agreed with Eric, Dec 2026)
+1. **Done:** brand home, Locations, /lehi, issue archive, request-your-city, Have your say (meetings).
+2. **Phase 2 (Feb 2027):** project tracker pages + interactive development map per corridor
+   (parcel outlines, popups with details, next hearing and how to comment).
+3. **Phase 3:** Zoned members area: searchable rezonings/permits/transfers, CSV export.
+4. **Later:** phone app.
+
+### Build everything app-ready
+A future iOS/Android app should reuse the site's data and accounts, not duplicate them:
+- **Data as JSON first.** Issues, projects, meetings and events live as structured JSON in
+  `content/`; HTML is generated from it. Publish the same JSON at stable public URLs
+  (e.g. `/data/lehi/meetings.json`) so an app can read exactly what the site shows.
+- **Installable site first.** Add a web app manifest + service worker so the site can be
+  "added to home screen" with push notifications before building native apps.
+- **Accounts and billing live on the web.** Zoned login (email link) and Stripe billing run
+  on our own site/API, so an app only signs people in (reader-app model) and doesn't need
+  app-store payments.
+- **One API.** Anything interactive goes through `src/worker.js` under `/api/*`, which an app
+  can call too.
