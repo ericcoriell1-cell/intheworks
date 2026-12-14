@@ -3,8 +3,8 @@
 // Each is a URL; the visitor's email is added as ?email=... (beehiiv subscribe pages accept this).
 // Left empty, the form shows a friendly "launching soon" note and stores nothing.
 const SIGNUP = {
-  free: 'https://erics-newsletter-b84245.beehiiv.com/subscribe',
-  pro: 'https://erics-newsletter-b84245.beehiiv.com/subscribe'
+  free: 'https://intheworkslehi.beehiiv.com/subscribe',
+  pro: 'https://intheworkslehi.beehiiv.com/subscribe'
 };
 
 const ok = e => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e);
