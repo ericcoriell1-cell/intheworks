@@ -92,7 +92,7 @@ def footer(meta):
     return ('<footer>\n<div class="wrap">\n'
             f'<div><a href="/" style="text-decoration:none"><b>IN THE WORKS</b></a> &nbsp;{where}</div>\n'
             '<div><a href="/">Home</a> &nbsp;·&nbsp; <a href="/locations/">Locations</a> &nbsp;·&nbsp; <a href="/request/">Request your city</a>'
-            ' &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; '
+            ' &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a> &nbsp;·&nbsp; '
             '<a href="mailto:hello@intheworksnews.com">hello@intheworksnews.com</a>'
             ' &nbsp;·&nbsp; © <span id="yr">2026</span> In the Works</div>\n'
             '</div>\n</footer>')

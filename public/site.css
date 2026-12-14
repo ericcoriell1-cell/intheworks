@@ -217,3 +217,4 @@ body.sand{background:var(--sand)}
 .contact .card p+p{margin-top:10px}
 .contact .card p a{display:inline;margin:0;word-break:normal}
 .narrow > *{max-width:900px}
+.page ul{padding-left:1.2em;margin:10px 0 0}.page li+li{margin-top:6px}
