@@ -188,9 +188,30 @@ def issue_list(slug, limit=None):
     return '<ul class="archive">' + "".join(rows) + '</ul>'
 
 
+def meetings_table(slug):
+    """Upcoming public meetings from content/<slug>/meetings.json (past dates are dropped at build time)."""
+    import datetime as dt
+    data = json.loads((CONTENT / slug / "meetings.json").read_text())
+    today = dt.date.today()
+    rows = []
+    for m in sorted(data["meetings"], key=lambda m: (m["date"], m["city"])):
+        day = dt.date.fromisoformat(m["date"])
+        if day < today:
+            continue
+        status = ('<a href="%s">Agenda</a>' % html.escape(m["agenda"])) if m.get("agenda") else (
+            '<span class="ok">On the adopted schedule</span>' if m.get("confirmed") else
+            '<span class="tbc">Regular schedule; confirm when the agenda posts</span>')
+        hi = f'<small>{html.escape(m["highlights"])}</small>' if m.get("highlights") else ""
+        rows.append(f'<li><span class="d">{day.strftime("%a, %b %-d")}<br><b>{html.escape(m["time"])}</b></span>'
+                    f'<div><h3>{html.escape(m["city"])} {html.escape(m["body"])}</h3>{hi}<p>{status}</p></div></li>')
+    upd = dt.date.fromisoformat(data["updated"]).strftime("%b %-d, %Y")
+    return f'<ul class="meetings">{"".join(rows)}</ul><p class="updated">Updated {upd}. Agendas are posted at least 24 hours ahead, usually several days, on the <a href="https://www.utah.gov/pmn/">Utah Public Notice Website</a>.</p>'
+
+
 def expand(body):
     """Fill {{placeholders}} used by page files."""
     body = body.replace("{{location_cards}}", location_cards())
+    body = re.sub(r"\{\{meetings:([a-z-]+)\}\}", lambda m: meetings_table(m.group(1)), body)
     body = re.sub(r"\{\{issues:([a-z-]+)(?::(\d+))?\}\}",
                   lambda m: issue_list(m.group(1), int(m.group(2)) if m.group(2) else None), body)
     return body
@@ -219,7 +240,7 @@ def build_issue_pages():
                 "og_title": i["headline"],
                 "description": i["summary"],
                 "tag": loc["tag"], "home": f'/{loc["slug"]}/', "footer": loc["footer"],
-                "nav": [["Past issues", f'/{loc["slug"]}/issues/'], ["Zoned", "/#zoned"]],
+                "nav": [["Past issues", f'/{loc["slug"]}/issues/'], ["Have your say", f'/{loc["slug"]}/meetings/'], ["Zoned", f'/{loc["slug"]}/#zoned']],
                 "cta": f'/{loc["slug"]}/#subscribe',
                 "body_class": "issue-page", "head": f"<style>{i.get('css', '')}</style>\n",
             }
