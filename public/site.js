@@ -16,6 +16,7 @@ const form = document.getElementById('reqform');
 if (form) {
   const params = new URLSearchParams(location.search);
   const PRESETS = {
+    'jeffersonville': { city: 'Jeffersonville', state: 'IN' },
     'southern-indiana': { city: 'Jeffersonville', state: 'IN' }
   };
   const preset = PRESETS[params.get('location')];

@@ -39,10 +39,10 @@ LOCATIONS = [
         "blurb": "Utah County's fastest-growing corridor, from Thanksgiving Point to the Pony Express.",
     },
     {
-        "slug": "southern-indiana",
-        "name": "Southern Indiana",
+        "slug": "jeffersonville",
+        "name": "Jeffersonville",
         "state": "IN",
-        "tag": "SO. INDIANA",
+        "tag": "JEFFERSONVILLE",
         "towns": "Jeffersonville · Sellersburg · Charlestown",
         "status": "soon",
         "when": "Early 2027",
