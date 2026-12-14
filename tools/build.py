@@ -60,7 +60,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
 
 
 def locations_menu():
-    items = []
+    items = ['<a href="/">In the Works home<small>All locations, About, Zoned</small></a><hr>']
     for loc in LOCATIONS:
         if loc["status"] == "live":
             items.append(f'<a href="/{loc["slug"]}/">{loc["name"]}, {loc["state"]}<small>{loc["towns"]}</small></a>')
@@ -90,8 +90,8 @@ def header(meta):
 def footer(meta):
     where = meta.get("footer", "Local news for fast-growing towns")
     return ('<footer>\n<div class="wrap">\n'
-            f'<div><b>IN THE WORKS</b> &nbsp;{where}</div>\n'
-            '<div><a href="/locations/">Locations</a> &nbsp;·&nbsp; <a href="/request/">Request your city</a>'
+            f'<div><a href="/" style="text-decoration:none"><b>IN THE WORKS</b></a> &nbsp;{where}</div>\n'
+            '<div><a href="/">Home</a> &nbsp;·&nbsp; <a href="/locations/">Locations</a> &nbsp;·&nbsp; <a href="/request/">Request your city</a>'
             ' &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; '
             '<a href="mailto:hello@intheworksnews.com">hello@intheworksnews.com</a>'
             ' &nbsp;·&nbsp; © <span id="yr">2026</span> In the Works</div>\n'
