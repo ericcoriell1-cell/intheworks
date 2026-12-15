@@ -492,7 +492,7 @@ def sponsors_section(slug):
         + (f'<p class="offer">{html.escape(s["offer"])}</p>' if s.get("offer") else "")
         + '</a>' for s in active)
     if not active:
-        cards = ('<div class="spon ask"><h3>Your business here</h3><p>Founding sponsor spots are open: two per town, '
+        cards = ('<div class="spon ask"><h3>Your business here</h3><p>Two founding sponsor spots are open, '
                  'with a locked-in rate. Sponsors appear in every Thursday issue and are listed here for the length of '
                  'their sponsorship.</p><a href="mailto:sponsor@intheworksnews.com">sponsor@intheworksnews.com</a></div>')
     return ('<section id="sponsors" class="sponsors" aria-labelledby="h-spon"><div class="wrap" style="display:block">'
