@@ -1,0 +1,714 @@
+{
+ "refs": [
+  {
+   "system": "utah-pmn-file",
+   "key": "1527187",
+   "level": "document",
+   "project": "P-T17G2GH1",
+   "url": "https://www.utah.gov/pmn/files/1527187.pdf",
+   "label": "Planning commission staff report (Dec 10)",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "system": "utah-pmn-file",
+   "key": "1529409",
+   "level": "document",
+   "project": "P-0MKR80AN",
+   "url": "https://www.utah.gov/pmn/files/1529409.pdf",
+   "label": "City council packet, Dec 8",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-0MKR80AN",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "City active projects list",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "utah-pmn-file",
+   "key": "1529409",
+   "level": "document",
+   "project": "P-P2JMF10S",
+   "url": "https://www.utah.gov/pmn/files/1529409.pdf",
+   "label": "City council packet, Dec 8",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-P2JMF10S",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "City active projects list",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-5AFD1SA4",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "City active projects list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-7FX3DXFV",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "City active projects list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-A3PXMYYB",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "City active projects list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "system": "utah-pmn-file",
+   "key": "1527187",
+   "level": "document",
+   "project": "P-QFS0RSQJ",
+   "url": "https://www.utah.gov/pmn/files/1527187.pdf",
+   "label": "Planning commission staff report (Dec 10)",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1128313",
+   "level": "item",
+   "project": "P-ERKGEHE6",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1128313.html",
+   "label": "City council agenda, Dec 8",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1129223",
+   "level": "item",
+   "project": "P-KDNXJ302",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129223.html",
+   "label": "City council agenda, Dec 8",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1129235",
+   "level": "item",
+   "project": "P-B64MKK6B",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129235.html",
+   "label": "Planning commission agenda, Dec 10",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1130251",
+   "level": "item",
+   "project": "P-DDP153JQ",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130251.html",
+   "label": "City council agenda, Dec 15",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "system": "utah-pmn-file",
+   "key": "1526883",
+   "level": "document",
+   "project": "P-DDP153JQ",
+   "url": "https://www.utah.gov/pmn/files/1526883.pdf",
+   "label": "Planning commission packet, Dec 8",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-V9EMZKA4",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-B6X6PVAX",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-9XBEMQXT",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-T8T4AHNH",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-1GQ3NJX3",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-1YZPBSJ7",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-Y87MDZ9G",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-D2ESRAKW",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-511Y8ZM1",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-VCKJZJVD",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-FVXENP2B",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-8X1T7K4F",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-S0Y0D168",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-F442HRVN",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-3XTYQRF1",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-W2XH4B3H",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-B5CVS2EC",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-DVDJ95N3",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-RWR2SXPF",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-4GSK3H5M",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-5FJMH5K9",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-8Q7E6RMP",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-RF103B0H",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-NC4EBAHN",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-0XN521QX",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-Y123A1J7",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-2GDKQ075",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-XYNQ4MCZ",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-XKVP01WD",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-MFEREK83",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-CSJFS6FR",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-X85WYMNE",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-DGT4A33V",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-DAJSWJWH",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-F2EG782S",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-4R215RE0",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-HESJ2VBT",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-X441TNCF",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-CHKYEJS1",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-QMYG53ZQ",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-DBSVPZ51",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-102316RJ",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-MD18VDKA",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-4XEFVB1R",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-RDV3ND5W",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-7ZTW452X",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-1AMA4DES",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-BN73FZQT",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-4TF32BX7",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-XFKAWAF1",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-S45AR17G",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-W93AGXR5",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-ZC0B7R4Y",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "saratoga-doc",
+   "key": "9855",
+   "level": "document",
+   "project": "P-83577FVV",
+   "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855",
+   "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "utah-pmn-file",
+   "key": "1527187",
+   "level": "document",
+   "project": "P-P3WEZ04N",
+   "url": "https://www.utah.gov/pmn/files/1527187.pdf",
+   "label": "Planning commission staff report (Dec 10)",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1122647",
+   "level": "item",
+   "project": "P-R45PENGR",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1122647.html",
+   "label": "Bond notice",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "utah-pmn-file",
+   "key": "1529409",
+   "level": "document",
+   "project": "P-R45PENGR",
+   "url": "https://www.utah.gov/pmn/files/1529409.pdf",
+   "label": "City council packet, Dec 8",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  }
+ ]
+}

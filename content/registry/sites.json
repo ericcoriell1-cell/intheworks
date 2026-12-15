@@ -1,0 +1,2135 @@
+{
+ "sites": [
+  {
+   "id": "S-PS2V5WEY",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.9188,
+    40.3598
+   ],
+   "parcels": [
+    {
+     "parcel_no": "58:039:0042",
+     "first_seen": "2026-12-10"
+    }
+   ],
+   "note": "Approximate. The 24.7 acres are part of a larger parcel, so the pin marks the corner, not exact boundaries.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.9188,
+     40.3598
+    ]
+   }
+  },
+  {
+   "id": "S-AQZ4SZ88",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "parcel",
+   "anchor_pt": [
+    -111.924736,
+    40.385541
+   ],
+   "parcels": [
+    {
+     "parcel_no": "71:068:0714",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.924736,
+     40.385541
+    ]
+   }
+  },
+  {
+   "id": "S-T7DY0SK9",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "parcel",
+   "anchor_pt": [
+    -111.917131,
+    40.383317
+   ],
+   "parcels": [
+    {
+     "parcel_no": "71:027:0002",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.917131,
+     40.383317
+    ]
+   }
+  },
+  {
+   "id": "S-24AFQVTJ",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "parcel",
+   "anchor_pt": [
+    -111.908596,
+    40.386905
+   ],
+   "parcels": [
+    {
+     "parcel_no": "71:039:0001",
+     "first_seen": "2026-12-15"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.908596,
+     40.386905
+    ]
+   }
+  },
+  {
+   "id": "S-7EHTPNC7",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "parcel",
+   "anchor_pt": [
+    -111.910417,
+    40.388198
+   ],
+   "parcels": [
+    {
+     "parcel_no": "66:119:0001",
+     "first_seen": "2026-12-15"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010124",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.910417,
+     40.388198
+    ]
+   }
+  },
+  {
+   "id": "S-15P6KGYM",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "parcel",
+   "anchor_pt": [
+    -111.908476,
+    40.3287
+   ],
+   "parcels": [
+    {
+     "parcel_no": "43:321:0009",
+     "first_seen": "2026-12-15"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010116",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.908476,
+     40.3287
+    ]
+   }
+  },
+  {
+   "id": "S-JN9RQG8T",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "parcel",
+   "anchor_pt": [
+    -111.920401,
+    40.386314
+   ],
+   "parcels": [
+    {
+     "parcel_no": "66:931:0610",
+     "first_seen": "2026-12-10"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.920401,
+     40.386314
+    ]
+   }
+  },
+  {
+   "id": "S-Y7HK8WKS",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.9418,
+    40.3985
+   ],
+   "parcels": [],
+   "note": "Approximate, placed along Wild Blossom Blvd from the address.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.9418,
+     40.3985
+    ]
+   }
+  },
+  {
+   "id": "S-BP090GYQ",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.8864,
+    40.3968
+   ],
+   "parcels": [],
+   "note": "Approximate ends.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4944320",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84043",
+    "tract": "49049010110",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.8864,
+     40.3968
+    ]
+   }
+  },
+  {
+   "id": "S-DVESJE7Y",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.881,
+    40.4564
+   ],
+   "parcels": [],
+   "note": "Approximate, marks the neighborhood, not exact boundaries.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4944320",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84043",
+    "tract": "49049010212",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.881,
+     40.4564
+    ]
+   }
+  },
+  {
+   "id": "S-M6CS1S2M",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -112.03182,
+    40.257917
+   ],
+   "parcels": [
+    {
+     "parcel_no": "59:068:0004",
+     "first_seen": "2026-12-08"
+    },
+    {
+     "parcel_no": "59:068:0005",
+     "first_seen": "2026-12-08"
+    },
+    {
+     "parcel_no": "59:068:0002",
+     "first_seen": "2026-12-08",
+     "partial": true
+    }
+   ],
+   "note": "Shows the two whole parcels in the sale. A piece of a third parcel is also included and isn't drawn.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4920810",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": "49049010115",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -112.03182,
+     40.257917
+    ]
+   }
+  },
+  {
+   "id": "S-PWTKCXNX",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.923275,
+    40.40652
+   ],
+   "parcels": [
+    {
+     "parcel_no": "71:036:0003",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.923275,
+     40.40652
+    ]
+   }
+  },
+  {
+   "id": "S-DRQCEJ98",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.9195,
+    40.3943
+   ],
+   "parcels": [],
+   "note": "Approximate, placed from the street address.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.9195,
+     40.3943
+    ]
+   }
+  },
+  {
+   "id": "S-HMRX8128",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.9137,
+    40.3627
+   ],
+   "parcels": [],
+   "note": "Approximate, placed on Mezzanine Lane.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.9137,
+     40.3627
+    ]
+   }
+  },
+  {
+   "id": "S-AVHDB5Q5",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.919099,
+    40.393184
+   ],
+   "parcels": [
+    {
+     "parcel_no": "51:797:0002",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.919099,
+     40.393184
+    ]
+   }
+  },
+  {
+   "id": "S-0CE9HB6X",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.911097,
+    40.386842
+   ],
+   "parcels": [
+    {
+     "parcel_no": "71:070:0001",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.911097,
+     40.386842
+    ]
+   }
+  },
+  {
+   "id": "S-FTSWE7QY",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.922911,
+    40.388053
+   ],
+   "parcels": [
+    {
+     "parcel_no": "66:530:0003",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.922911,
+     40.388053
+    ]
+   }
+  },
+  {
+   "id": "S-RHVRZ6WD",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.9194,
+    40.3938
+   ],
+   "parcels": [],
+   "note": "Approximate, placed from the street address.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.9194,
+     40.3938
+    ]
+   }
+  },
+  {
+   "id": "S-BKM9ZH0Z",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.887461,
+    40.373615
+   ],
+   "parcels": [
+    {
+     "parcel_no": "47:408:0001",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": "The city's list gives both 593 N. and 593 S. Saratoga Road; the pin uses the parcel at 593 N.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84043",
+    "tract": "49049010126",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.887461,
+     40.373615
+    ]
+   }
+  },
+  {
+   "id": "S-A4QNM2BT",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.915047,
+    40.389682
+   ],
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010124",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.915047,
+     40.389682
+    ]
+   }
+  },
+  {
+   "id": "S-N84FA91K",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.921316,
+    40.400181
+   ],
+   "parcels": [
+    {
+     "parcel_no": "41:802:0002",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.921316,
+     40.400181
+    ]
+   }
+  },
+  {
+   "id": "S-ZGDSGVVV",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.925659,
+    40.382585
+   ],
+   "parcels": [
+    {
+     "parcel_no": "42:107:0001",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.925659,
+     40.382585
+    ]
+   }
+  },
+  {
+   "id": "S-8DHBTSYD",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.907876,
+    40.327914
+   ],
+   "parcels": [
+    {
+     "parcel_no": "43:321:0007",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010116",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.907876,
+     40.327914
+    ]
+   }
+  },
+  {
+   "id": "S-2BD6ESH6",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.908141,
+    40.328262
+   ],
+   "parcels": [
+    {
+     "parcel_no": "43:321:0008",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010116",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.908141,
+     40.328262
+    ]
+   }
+  },
+  {
+   "id": "S-MNMWZW8B",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.908807,
+    40.329135
+   ],
+   "parcels": [
+    {
+     "parcel_no": "43:321:0010",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010117",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.908807,
+     40.329135
+    ]
+   }
+  },
+  {
+   "id": "S-PVZEYMJE",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.921006,
+    40.374196
+   ],
+   "parcels": [
+    {
+     "parcel_no": "65:553:0203",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.921006,
+     40.374196
+    ]
+   }
+  },
+  {
+   "id": "S-9G2JSTNG",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.918982,
+    40.40662
+   ],
+   "parcels": [
+    {
+     "parcel_no": "68:054:0012",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010124",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.918982,
+     40.40662
+    ]
+   }
+  },
+  {
+   "id": "S-7FECY5CP",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.955728,
+    40.362648
+   ],
+   "parcels": [
+    {
+     "parcel_no": "67:264:0001",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010121",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.955728,
+     40.362648
+    ]
+   }
+  },
+  {
+   "id": "S-P0APCFW7",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.919468,
+    40.403918
+   ],
+   "parcels": [
+    {
+     "parcel_no": "47:422:0003",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010124",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.919468,
+     40.403918
+    ]
+   }
+  },
+  {
+   "id": "S-S99VG607",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.918709,
+    40.394534
+   ],
+   "parcels": [
+    {
+     "parcel_no": "70:046:0001",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.918709,
+     40.394534
+    ]
+   }
+  },
+  {
+   "id": "S-9Q4X19Z2",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.920531,
+    40.400497
+   ],
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.920531,
+     40.400497
+    ]
+   }
+  },
+  {
+   "id": "S-MCT1KAEB",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.9092,
+    40.3738
+   ],
+   "parcels": [],
+   "note": "Approximate, placed on Thrive Drive.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.9092,
+     40.3738
+    ]
+   }
+  },
+  {
+   "id": "S-7KAAB4JY",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.923385,
+    40.408417
+   ],
+   "parcels": [
+    {
+     "parcel_no": "71:036:0004",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.923385,
+     40.408417
+    ]
+   }
+  },
+  {
+   "id": "S-6DSXHCXX",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.907346,
+    40.386803
+   ],
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.907346,
+     40.386803
+    ]
+   }
+  },
+  {
+   "id": "S-D24R2EBB",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.909194,
+    40.388351
+   ],
+   "parcels": [
+    {
+     "parcel_no": "37:251:0003",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010124",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.909194,
+     40.388351
+    ]
+   }
+  },
+  {
+   "id": "S-KHDYNMVY",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.919826,
+    40.406416
+   ],
+   "parcels": [
+    {
+     "parcel_no": "68:054:0004",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010124",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.919826,
+     40.406416
+    ]
+   }
+  },
+  {
+   "id": "S-KP75QKQD",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.9112,
+    40.374
+   ],
+   "parcels": [],
+   "note": "Approximate, placed on Thrive Drive.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.9112,
+     40.374
+    ]
+   }
+  },
+  {
+   "id": "S-307Q59WM",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.9395,
+    40.3955
+   ],
+   "parcels": [],
+   "note": "Approximate, placed on Peony Drive.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.9395,
+     40.3955
+    ]
+   }
+  },
+  {
+   "id": "S-703WEPWD",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.920159,
+    40.386984
+   ],
+   "parcels": [
+    {
+     "parcel_no": "66:786:0403",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.920159,
+     40.386984
+    ]
+   }
+  },
+  {
+   "id": "S-0XSAFH1M",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.917944,
+    40.398792
+   ],
+   "parcels": [
+    {
+     "parcel_no": "69:092:0004",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010124",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.917944,
+     40.398792
+    ]
+   }
+  },
+  {
+   "id": "S-PZVG8ZSX",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.913311,
+    40.388618
+   ],
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010124",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.913311,
+     40.388618
+    ]
+   }
+  },
+  {
+   "id": "S-55VZBJ3W",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.938207,
+    40.347315
+   ],
+   "parcels": [
+    {
+     "parcel_no": "35:896:0221",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010117",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.938207,
+     40.347315
+    ]
+   }
+  },
+  {
+   "id": "S-K2QHKANG",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.9327,
+    40.38888
+   ],
+   "parcels": [
+    {
+     "parcel_no": "37:368:0033",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010123",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.9327,
+     40.38888
+    ]
+   }
+  },
+  {
+   "id": "S-K4XBAX6V",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.8977,
+    40.3207
+   ],
+   "parcels": [],
+   "note": "Approximate, placed on Watson Drive.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010118",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.8977,
+     40.3207
+    ]
+   }
+  },
+  {
+   "id": "S-1AVWX1V7",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.95268,
+    40.37834
+   ],
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010121",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.95268,
+     40.37834
+    ]
+   }
+  },
+  {
+   "id": "S-07G9TG35",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.9278,
+    40.3598
+   ],
+   "parcels": [],
+   "note": "Approximate, placed at Arches Street.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.9278,
+     40.3598
+    ]
+   }
+  },
+  {
+   "id": "S-TVJRR3QD",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.949419,
+    40.396469
+   ],
+   "parcels": [
+    {
+     "parcel_no": "69:094:1250",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": "49049980100",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.949419,
+     40.396469
+    ]
+   }
+  },
+  {
+   "id": "S-JNV1T63Y",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.957153,
+    40.396798
+   ],
+   "parcels": [
+    {
+     "parcel_no": "69:079:3050",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": "49049980100",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.957153,
+     40.396798
+    ]
+   }
+  },
+  {
+   "id": "S-DNPDWHA0",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.966037,
+    40.39699
+   ],
+   "parcels": [
+    {
+     "parcel_no": "69:102:4568",
+     "first_seen": "2026-12-08"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": "49049980100",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.966037,
+     40.39699
+    ]
+   }
+  },
+  {
+   "id": "S-42136K9Y",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.89,
+    40.304
+   ],
+   "parcels": [],
+   "note": "Approximate, placed on Swainson Avenue.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010116",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.89,
+     40.304
+    ]
+   }
+  },
+  {
+   "id": "S-J9J20NGV",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "none",
+   "anchor_pt": null,
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": null,
+    "method": "city-label",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current"
+   }
+  },
+  {
+   "id": "S-ZP8DYSRB",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "none",
+   "anchor_pt": null,
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": null,
+    "method": "city-label",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current"
+   }
+  },
+  {
+   "id": "S-JE5WPE4K",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.929,
+    40.3712
+   ],
+   "parcels": [],
+   "note": "Approximate, placed on Bono Blvd.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.929,
+     40.3712
+    ]
+   }
+  },
+  {
+   "id": "S-0YVDZCQ8",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "none",
+   "anchor_pt": null,
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": null,
+    "method": "city-label",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current"
+   }
+  },
+  {
+   "id": "S-W8R6RZZZ",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.906,
+    40.3652
+   ],
+   "parcels": [],
+   "note": "Approximate, placed on Halls Creek Road.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.906,
+     40.3652
+    ]
+   }
+  },
+  {
+   "id": "S-1850TAPN",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "none",
+   "anchor_pt": null,
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": null,
+    "method": "city-label",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current"
+   }
+  },
+  {
+   "id": "S-ESQCY9FX",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "none",
+   "anchor_pt": null,
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": null,
+    "method": "city-label",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current"
+   }
+  },
+  {
+   "id": "S-FV15MD45",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "none",
+   "anchor_pt": null,
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": null,
+    "method": "city-label",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current"
+   }
+  },
+  {
+   "id": "S-JFW25TFY",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "none",
+   "anchor_pt": null,
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": null,
+    "method": "city-label",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current"
+   }
+  },
+  {
+   "id": "S-2QWGTSHC",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.947,
+    40.3452
+   ],
+   "parcels": [],
+   "note": "Approximate, placed near the west end of Hallmark Drive.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010117",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.947,
+     40.3452
+    ]
+   }
+  },
+  {
+   "id": "S-EE6PVV3A",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "none",
+   "anchor_pt": null,
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": null,
+    "method": "city-label",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current"
+   }
+  },
+  {
+   "id": "S-6E6X763V",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "none",
+   "anchor_pt": null,
+   "parcels": [],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": null,
+    "tract": null,
+    "method": "city-label",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current"
+   }
+  },
+  {
+   "id": "S-MV7Y9F06",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.9205,
+    40.3612
+   ],
+   "parcels": [],
+   "note": "Approximate, near Pony Express Pkwy and Redwood Rd.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.9205,
+     40.3612
+    ]
+   }
+  },
+  {
+   "id": "S-7E46HACM",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "point",
+   "anchor_pt": [
+    -111.923668,
+    40.3683
+   ],
+   "parcels": [
+    {
+     "parcel_no": "66:290:0008",
+     "first_seen": "2026-12-10"
+    }
+   ],
+   "note": null,
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84045",
+    "tract": "49049010125",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.923668,
+     40.3683
+    ]
+   }
+  },
+  {
+   "id": "S-M92797GR",
+   "state": "UT",
+   "county": "Utah",
+   "precision": "approximate",
+   "anchor_pt": [
+    -111.8945,
+    40.3665
+   ],
+   "parcels": [],
+   "note": "Approximate, between Seaside Drive and Flotsam Way.",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4967825",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84043",
+    "tract": "49049010126",
+    "method": "point",
+    "as_of": "2026-12-15",
+    "source": "Census TIGERweb Current",
+    "pt": [
+     -111.8945,
+     40.3665
+    ]
+   }
+  }
+ ]
+}

@@ -26,6 +26,9 @@
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     const popup = new maplibregl.Popup({ closeButton: true, maxWidth: '300px', offset: 10 });
     const byId = Object.fromEntries(fc.features.map(f => [f.id, f]));
+    // URLs use the readable page name (#west-lake-market); permanent IDs (#P-XXXXXXXX) work too.
+    const bySlug = Object.fromEntries(fc.features.map(f => [f.properties.slug, f.id]));
+    const fromHash = () => { const h = decodeURIComponent(location.hash.slice(1)); return byId[h] ? h : bySlug[h]; };
 
     const bounds = f => {
       const b = new maplibregl.LngLatBounds();
@@ -68,7 +71,7 @@
         map.on('mouseleave', l, () => map.getCanvas().style.cursor = '');
       });
       if (focus) { const f = byId[focus]; if (f) map.fitBounds(bounds(f), { padding: 60, maxZoom: f.geometry.type === 'Point' ? 14 : 16, duration: 0 }); }
-      else if (location.hash.length > 1 && byId[decodeURIComponent(location.hash.slice(1))]) show(decodeURIComponent(location.hash.slice(1)), true);
+      else if (location.hash.length > 1 && fromHash()) show(fromHash(), true);
       else { const all = new maplibregl.LngLatBounds(); fc.features.forEach(f => all.extend(bounds(f))); map.fitBounds(all, { padding: 40, duration: 0 }); }
     });
 
@@ -79,11 +82,11 @@
       const id = a.parentElement.dataset.id;
       if (!byId[id]) return; // not mapped yet: open its page
       e.preventDefault();
-      history.replaceState(null, '', '#' + id);
+      history.replaceState(null, '', '#' + byId[id].properties.slug);
       show(id, true);
       if (window.innerWidth < 900) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
-    window.addEventListener('hashchange', () => show(decodeURIComponent(location.hash.slice(1)), true));
+    window.addEventListener('hashchange', () => show(fromHash(), true));
     // Filters
     const boxes = [...document.querySelectorAll('.pfilters input')];
     const city = document.getElementById('pcity');
