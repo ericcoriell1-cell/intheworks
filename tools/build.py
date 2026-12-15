@@ -18,7 +18,11 @@ Output is committed; Cloudflare serves public/ as-is (no build step there).
 import html
 import json
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import registry  # noqa: E402  project IDs, sites, sources, aliases (see tools/registry.py)
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = ROOT / "site" / "pages"
@@ -218,9 +222,44 @@ MAP_HEAD = ('<link rel="stylesheet" href="/vendor/maplibre-gl-5.24.1/maplibre-gl
             '<script defer src="/map.js"></script>\n')
 
 
+REG = None
+
+
+def reg():
+    """The project registry, validated once per build. A broken uniqueness rule stops the build."""
+    global REG
+    if REG is None:
+        REG = registry.Registry(CONTENT)
+        errs = REG.validate()
+        if errs:
+            raise SystemExit("Project registry problems (fix before building):\n  " + "\n  ".join(errs))
+    return REG
+
+
 def load_projects(slug):
-    f = CONTENT / slug / "projects.json"
-    return json.loads(f.read_text()) if f.exists() else None
+    """Published projects for a corridor: reviewed only, with parcels, sources and geography joined in."""
+    r = reg()
+    if slug not in r.corridors:
+        return None
+    data = dict(r.corridors[slug])
+    out = []
+    for p in data["projects"]:
+        if not p.get("reviewed"):
+            continue  # new from a scrape and not yet checked: kept off the site and feeds
+        site = r.site(p["site"])
+        q = {k: v for k, v in p.items() if k not in ("reviewed",)}
+        q["parcels"] = [("part of " if x.get("partial") else "") + x["parcel_no"] for x in r.parcels_of(p)]
+        seen, srcs = set(), []
+        for ref in (x for x in r.refs if x["project"] == p["id"]):  # in the order they were added
+            if ref.get("url") and ref["url"] not in seen:
+                seen.add(ref["url"])
+                srcs.append({"label": ref.get("label") or ref["url"], "url": ref["url"]})
+        q["sources"] = srcs
+        q["precision"] = site.get("precision")
+        q["geo"] = {k: v for k, v in (site.get("geo") or {}).items() if k != "pt"}
+        out.append(q)
+    data["projects"] = out
+    return data
 
 
 def _coords(geom):
@@ -248,7 +287,7 @@ def pin_for(geom):
 
 
 def project_url(slug, p):
-    return f"/{slug}/projects/{p['id']}/"
+    return f"/{slug}/projects/{p['slug']}/"
 
 
 def status_chip(data, st):
@@ -266,15 +305,22 @@ def write_project_data(slug, data):
         n = seen[k] = seen.get(k, -1) + 1
         if n:  # several projects at one address: fan the pins out a little so each can be clicked
             pin = [round(pin[0] + 0.00018 * n, 6), round(pin[1] - 0.00008 * n, 6)]
+        g = p.get("geo") or {}
         feats.append({"type": "Feature", "id": p["id"], "geometry": p["geometry"], "properties": {
-            "id": p["id"], "title": p["title"], "city": p["city"], "type": p["type"],
+            "id": p["id"], "slug": p["slug"], "title": p["title"], "city": p["city"], "type": p["type"],
             "status": p["status"], "status_label": data["statuses"][p["status"]]["label"],
             "stage": p["stage"], "url": project_url(slug, p), "approximate": bool(p.get("location_note")),
-            "pin": pin}})
+            "pin": pin, "corridor": slug, "site_id": p["site"], "parcels": ",".join(p["parcels"]),
+            "precision": p.get("precision"), "application_no": p.get("application_no"),
+            "cycle_key": p["cycle_key"], "first_seen": p.get("first_seen"), "last_seen": p.get("last_seen"),
+            "state_fips": g.get("state"), "county_fips": g.get("county"), "cousub_geoid": g.get("cousub"),
+            "place_geoid": g.get("place"), "cbsa": g.get("cbsa"), "csa": g.get("csa"), "zcta": g.get("zcta"),
+            "tract": g.get("tract"), "geo_method": g.get("method")}})
     fc = {"type": "FeatureCollection", "updated": data["updated"], "view": data["view"], "features": feats}
     write(f"data/{slug}/projects.geojson", json.dumps(fc, ensure_ascii=False, separators=(",", ":")))
     pub = dict(data)
-    pub["projects"] = [dict(p, url=BASE_URL + project_url(slug, p)) for p in data["projects"]]
+    pub["projects"] = [dict(p, url=BASE_URL + project_url(slug, p), short_url=f"{BASE_URL}/p/{p['id']}/")
+                       for p in data["projects"]]
     write(f"data/{slug}/projects.json", json.dumps(pub, ensure_ascii=False, indent=1))
     mt = CONTENT / slug / "meetings.json"
     if mt.exists():
@@ -309,7 +355,7 @@ def project_list(slug):
 
 
 def parcel_link(pid):
-    digits = pid.replace(":", "")
+    digits = re.sub(r"^part of ", "", pid).replace(":", "")
     if not re.fullmatch(r"\d{9}", digits):
         return html.escape(pid)
     return f'<a href="https://www.utahcounty.gov/LandRecords/Property.asp?av_serial={digits}">{html.escape(pid)}</a>'
@@ -368,7 +414,7 @@ def build_project_pages():
                       f'role="region" aria-label="Map of {html.escape(p["title"])}"></div>{note}') if p.get("geometry") else ""
             body = (f'<main class="proj"><div class="wrap">'
                     f'<p class="crumbs"><a href="/{slug}/">In the Works {loc["name"]}</a> › '
-                    f'<a href="/{slug}/map/#{p["id"]}">Development map</a> › {html.escape(p["title"])}</p>'
+                    f'<a href="/{slug}/map/#{p["slug"]}">Development map</a> › {html.escape(p["title"])}</p>'
                     f'<div class="pgrid"><div>'
                     f'{status_chip(data, p["status"])}'
                     f'<h1>{html.escape(p["title"])}</h1>'
@@ -384,12 +430,43 @@ def build_project_pages():
                     f'Free, about 4 minutes, straight from city agendas.</p>'
                     f'<a class="btn dark" href="/{slug}/#subscribe">Get In the Works {loc["name"]}</a></div>'
                     f'</div></div></div></main>')
-            meta = {"out": f'{slug}/projects/{p["id"]}/index.html',
+            meta = {"out": f'{slug}/projects/{p["slug"]}/index.html',
                     "title": f'{p["title"]}, {p["city"]} · In the Works {loc["name"]}',
                     "description": f'{p["stage"]} {p["summary"]}'[:300],
                     "tag": loc["tag"], "home": f"/{slug}/", "footer": loc["footer"], "nav": nav,
                     "cta": f"/{slug}/#subscribe", "head": MAP_HEAD, "noindex": noindex}
             write(meta["out"], page(meta, body))
+    build_redirects()
+
+
+def redirect_page(to):
+    t = html.escape(to)
+    return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved</title>'
+            f'<meta name="robots" content="noindex"><link rel="canonical" href="{BASE_URL}{t}">'
+            f'<meta http-equiv="refresh" content="0; url={t}"><script>location.replace("{t}"+location.hash)</script>'
+            f'</head><body><p>This project page moved to <a href="{t}">{BASE_URL}{t}</a>.</p></body></html>')
+
+
+def build_redirects():
+    """/p/<ID>/ short links for every published project, plus old slugs and merged IDs (aliases).
+    Links in sent issues keep working whatever we rename or merge later."""
+    r = reg()
+    live = {}
+    for c in r.corridors:
+        data = load_projects(c)
+        if not data or not next((l for l in LOCATIONS if l["slug"] == c and l.get("map")), None):
+            continue
+        for p in data["projects"]:
+            live[p["id"]] = project_url(c, p)
+            write(f'p/{p["id"]}/index.html', redirect_page(live[p["id"]]))
+    for a in r.aliases:
+        target = r.resolve(a["project"])
+        if not target or target["id"] not in live:
+            continue
+        if a["kind"] == "slug":
+            write(f'{a["corridor"]}/projects/{a["alias"]}/index.html', redirect_page(live[target["id"]]))
+        else:
+            write(f'p/{a["alias"]}/index.html', redirect_page(live[target["id"]]))
 
 
 # ---------- calendar files (.ics) for public meetings ----------
