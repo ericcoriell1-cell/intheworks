@@ -1,0 +1,9 @@
+beautifulsoup4==4.15.0
+lxml==6.2.1
+ocrmypdf==17.15.1
+pypdfium2==5.15.2
+requests==2.34.2
+pillow==13.0.0
+icalendar==7.3.3
+recurring-ical-events==3.10.3
+psycopg[binary]==3.3.10

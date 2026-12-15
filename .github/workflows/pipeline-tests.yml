@@ -1,0 +1,34 @@
+name: pipeline tests
+on:
+  pull_request:
+    paths: ["pipeline/**", "supabase/**", "tools/supabase_sync.py", "content/**"]
+  push:
+    branches: [main]
+    paths: ["pipeline/**", "supabase/**", "tools/supabase_sync.py"]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: itw_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r pipeline/requirements.txt pytest
+      - name: Tests (unit, schema, and the registry round-trip gate)
+        env:
+          TEST_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/itw_test
+        run: cd pipeline && python -m pytest -q tests
+      - name: No secrets committed
+        run: |
+          ! git grep -nE '(postgres(ql)?://[^@ ]+:[^@ ]+@[a-z0-9.-]*supabase)|sb_secret_|service_role.{0,10}eyJ' -- ':!.github'

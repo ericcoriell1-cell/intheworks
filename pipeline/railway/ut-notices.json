@@ -1,0 +1,9 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "build": { "builder": "DOCKERFILE", "dockerfilePath": "Dockerfile", "watchPatterns": ["/pipeline/**"] },
+  "deploy": {
+    "startCommand": "sh -c 'python -m collectors sync-sources && python -m collectors run ut-pmn'",
+    "cronSchedule": "0 12 * * 1",
+    "restartPolicyType": "NEVER"
+  }
+}
