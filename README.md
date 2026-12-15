@@ -151,3 +151,10 @@ A future iOS/Android app should reuse the site's data and accounts, not duplicat
   app-store payments.
 - **One API.** Anything interactive goes through `src/worker.js` under `/api/*`, which an app
   can call too.
+
+## Data platform (Supabase + Railway, in progress)
+
+Approved 2026-12-15: Supabase (Postgres + PostGIS) becomes the single data store and every
+collector runs on Railway behind one standard interface. See `pipeline/README.md` (collectors),
+`supabase/README.md` (schema) and `tools/supabase_sync.py` (lossless repo JSON <-> database).
+Until cutover (~Jan 11) the JSON files in `content/` stay the source of truth.

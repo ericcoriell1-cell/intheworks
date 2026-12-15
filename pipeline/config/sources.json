@@ -1,0 +1,306 @@
+{
+  "_note": "Source catalog. The single source of truth: `python -m collectors sync-sources` writes it to ops.sources. Every source needs terms_note before it is built.",
+  "sources": [
+    {
+      "source_id": "in-apra",
+      "name": "APRA responses (Jeffersonville, Sellersburg, Charlestown)",
+      "method": "records_request",
+      "schedule": "manual",
+      "status": "active",
+      "reliability": "high",
+      "tier": "B",
+      "terms_note": "Requested 2026-12-14; loaded through the inbox.",
+      "config": {},
+      "jurisdictions": [
+        "in-charlestown",
+        "in-jeffersonville",
+        "in-sellersburg"
+      ]
+    },
+    {
+      "source_id": "in-docs",
+      "name": "Southern Indiana city documents (Jeffersonville, Sellersburg, Charlestown, River Ridge)",
+      "method": "scraper",
+      "schedule": "0 10 * * 1",
+      "status": "active",
+      "reliability": "high",
+      "tier": "A",
+      "terms_note": "Public city websites (WordPress media API, CivicPlus AgendaCenter).",
+      "config": {},
+      "jurisdictions": [
+        "in-charlestown",
+        "in-jeffersonville",
+        "in-river-ridge",
+        "in-sellersburg"
+      ]
+    },
+    {
+      "source_id": "in-events",
+      "name": "Southern Indiana events (Jeffersonville iCal, Go Southern Indiana, library feeds)",
+      "method": "feed",
+      "schedule": "30 10 * * 1",
+      "status": "active",
+      "reliability": "high",
+      "tier": "A",
+      "terms_note": "Public feeds; gosoin.com pages at 2 s spacing using sitemap lastmod.",
+      "config": {},
+      "jurisdictions": [
+        "in-charlestown",
+        "in-jeffersonville",
+        "in-sellersburg"
+      ]
+    },
+    {
+      "source_id": "in-sdf",
+      "name": "STATS Indiana sales disclosure file (Clark County)",
+      "method": "file",
+      "schedule": "0 14 * * 6",
+      "status": "active",
+      "reliability": "high",
+      "tier": "C",
+      "terms_note": "Public download. Buyer/seller contact phones and emails are never copied.",
+      "config": {},
+      "jurisdictions": [
+        "in-clark-county"
+      ]
+    },
+    {
+      "source_id": "in-sellersburg-citizenserve",
+      "name": "Sellersburg Citizenserve permit search",
+      "method": "manual",
+      "schedule": "manual",
+      "status": "manual_only",
+      "reliability": "high",
+      "tier": "B",
+      "terms_note": "Bot verification on the public search: manual only.",
+      "config": {},
+      "jurisdictions": [
+        "in-sellersburg"
+      ]
+    },
+    {
+      "source_id": "inbox",
+      "name": "Manual inbox (records responses, purchased files, manual lookups)",
+      "method": "file",
+      "schedule": "0 * * * *",
+      "status": "active",
+      "reliability": "high",
+      "tier": null,
+      "terms_note": "Files dropped in the private Storage bucket inbox/.",
+      "config": {},
+      "jurisdictions": []
+    },
+    {
+      "source_id": "ut-events-eagle-mountain",
+      "name": "Eagle Mountain events (Modern Events Calendar iCal)",
+      "method": "feed",
+      "schedule": "30 12 * * 1",
+      "status": "active",
+      "reliability": "high",
+      "tier": "A",
+      "terms_note": "Public iCal feed.",
+      "config": {
+        "url": "https://eaglemountain.gov/?mec-ical-feed=1"
+      },
+      "jurisdictions": [
+        "ut-eagle-mountain"
+      ]
+    },
+    {
+      "source_id": "ut-events-lehi",
+      "name": "Lehi city calendar",
+      "method": "manual",
+      "schedule": "manual",
+      "status": "blocked",
+      "reliability": "high",
+      "tier": "A",
+      "terms_note": "events.lehi-ut.gov returns 403 to automated access. Do not work around it; needs a feed or permission from Lehi.",
+      "config": {},
+      "jurisdictions": [
+        "ut-lehi"
+      ]
+    },
+    {
+      "source_id": "ut-events-saratoga-springs",
+      "name": "Saratoga Springs events (CivicEngage iCal)",
+      "method": "feed",
+      "schedule": "30 12 * * 1",
+      "status": "active",
+      "reliability": "high",
+      "tier": "A",
+      "terms_note": "Public iCal feeds; Public Meetings category skipped (PMN covers it).",
+      "config": {
+        "categories": [
+          25,
+          27,
+          28,
+          35,
+          29,
+          14
+        ]
+      },
+      "jurisdictions": [
+        "ut-saratoga-springs"
+      ]
+    },
+    {
+      "source_id": "ut-events-thanksgiving-point",
+      "name": "Thanksgiving Point calendar page",
+      "method": "scraper",
+      "schedule": "30 12 * * 1",
+      "status": "active",
+      "reliability": "medium",
+      "tier": "A",
+      "terms_note": "Public HTML page, no feed; about 3 weeks ahead.",
+      "config": {},
+      "jurisdictions": [
+        "ut-lehi"
+      ]
+    },
+    {
+      "source_id": "ut-gov-permits",
+      "name": "Utah.gov building permit data request ($1.05/record)",
+      "method": "file",
+      "schedule": "manual",
+      "status": "active",
+      "reliability": "high",
+      "tier": "B",
+      "terms_note": "Purchased by Eric when worth it; loaded through the inbox.",
+      "config": {},
+      "jurisdictions": [
+        "ut-eagle-mountain",
+        "ut-lehi",
+        "ut-saratoga-springs"
+      ]
+    },
+    {
+      "source_id": "ut-grama",
+      "name": "GRAMA responses (Lehi, Saratoga Springs, Eagle Mountain; later American Fork, Vineyard)",
+      "method": "records_request",
+      "schedule": "manual",
+      "status": "active",
+      "reliability": "high",
+      "tier": "B",
+      "terms_note": "Records requests filed by Eric; files loaded through the inbox.",
+      "config": {},
+      "jurisdictions": [
+        "ut-eagle-mountain",
+        "ut-lehi",
+        "ut-saratoga-springs"
+      ]
+    },
+    {
+      "source_id": "ut-lehi-iworq",
+      "name": "Lehi iWorQ permit search",
+      "method": "manual",
+      "schedule": "manual",
+      "status": "manual_only",
+      "reliability": "high",
+      "tier": "B",
+      "terms_note": "reCAPTCHA on the public search: manual lookups only, never automated.",
+      "config": {},
+      "jurisdictions": [
+        "ut-lehi"
+      ]
+    },
+    {
+      "source_id": "ut-pmn",
+      "name": "Utah Public Notice Website: all public bodies",
+      "method": "scraper",
+      "schedule": "0 12 * * 1",
+      "status": "active",
+      "reliability": "high",
+      "tier": "A",
+      "terms_note": "Public notices required by Utah law. List and notice pages only; the search page has reCAPTCHA and is never used.",
+      "config": {
+        "ocr": true,
+        "entities": [
+          {
+            "entity_id": 184,
+            "jurisdiction_id": "ut-lehi"
+          },
+          {
+            "entity_id": 263,
+            "jurisdiction_id": "ut-saratoga-springs"
+          },
+          {
+            "entity_id": 116,
+            "jurisdiction_id": "ut-eagle-mountain"
+          },
+          {
+            "entity_id": 76,
+            "jurisdiction_id": "ut-american-fork",
+            "include_bodies": [
+              180,
+              183,
+              8921,
+              2054,
+              182
+            ]
+          },
+          {
+            "entity_id": 294,
+            "jurisdiction_id": "ut-vineyard",
+            "include_bodies": [
+              530,
+              531,
+              8517,
+              2598,
+              6178
+            ]
+          },
+          {
+            "entity_id": 66,
+            "include_bodies": [
+              2731,
+              1711,
+              2676,
+              1655,
+              1614,
+              1597
+            ],
+            "jurisdiction_id": "ut-utah-county"
+          }
+        ],
+        "request_delay_seconds": 1.0,
+        "ocr_min_chars_per_page": 25,
+        "exclude_body_name_patterns": [
+          "(?i)defunct",
+          "(?i)youth council",
+          "(?i)senior citizens",
+          "(?i)historic preservation",
+          "(?i)bicycle",
+          "(?i)communities that care",
+          "(?i)criminal justice",
+          "(?i)constable",
+          "(?i)career service",
+          "(?i)emergency planning"
+        ]
+      },
+      "jurisdictions": [
+        "ut-american-fork",
+        "ut-eagle-mountain",
+        "ut-lehi",
+        "ut-saratoga-springs",
+        "ut-utah-county",
+        "ut-vineyard"
+      ]
+    },
+    {
+      "source_id": "ut-saratoga-rap",
+      "name": "Saratoga Springs active projects (RAP sheet PDF)",
+      "method": "scraper",
+      "schedule": "0 13 * * 1",
+      "status": "active",
+      "reliability": "medium_high",
+      "tier": "A",
+      "terms_note": "Public PDF, DocumentCenter/View/9855.",
+      "config": {
+        "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+      },
+      "jurisdictions": [
+        "ut-saratoga-springs"
+      ]
+    }
+  ]
+}
