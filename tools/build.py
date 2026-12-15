@@ -24,12 +24,16 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import registry  # noqa: E402  project IDs, sites, sources, aliases (see tools/registry.py)
 import corridor_calendar as ccal  # noqa: E402  merged calendar: meetings + project milestones + events
+import zoned  # noqa: E402  Zoned (Pro) site: site/zoned/ -> public/zoned/, served at zoned.intheworksnews.com
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = ROOT / "site" / "pages"
 CONTENT = ROOT / "content"
 OUT = ROOT / "public"
 BASE_URL = "https://intheworksnews.com"
+# Where the ZONED nav button points. The Worker serves public/zoned/ at the zoned. subdomain once that
+# custom domain is added; until then the same pages work at /zoned/ (all Zoned links are relative).
+ZONED_URL = zoned.HOME_URL
 
 # Every place we cover or plan to. status: live | soon
 LOCATIONS = [
@@ -94,7 +98,7 @@ def header(meta):
     # Zoned is the one highlighted nav item, in its own sub-brand style. The free signup
     # lives in each town page's hero, and signup_band() covers pages without a form.
     nav = locations_menu() + "".join(
-        f'<a class="zn" href="{h}" aria-label="Zoned, the Pro edition">ZONED<span class="zn-pro">PRO</span></a>'
+        f'<a class="zn" href="{ZONED_URL}" aria-label="Zoned, the Pro edition">ZONED<span class="zn-pro">PRO</span></a>'
         if t == "Zoned" else f'<a href="{h}">{t}</a>' for t, h in links)
     return (f'<header>\n<div class="wrap">\n{logo}\n<nav aria-label="Main">{nav}</nav>\n</div>\n</header>')
 
@@ -797,5 +801,6 @@ if __name__ == "__main__":
     build_pages()
     build_issue_pages()
     build_project_pages()
+    zoned.build(write, load_projects)
     for loc in LOCATIONS:
         write_meeting_ics(loc["slug"])

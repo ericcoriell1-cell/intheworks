@@ -1,0 +1,75 @@
+<!--{"out": "data/index.html",
+ "title": "How Zoned data works: sources, schedule and accuracy",
+ "og_title": "How the Zoned data works",
+ "description": "Where every Zoned item comes from, how often each source updates, how we check it, and what we don't promise."}-->
+<main>
+<section class="zhero small" aria-labelledby="h-d">
+<div class="wrap">
+<p class="zk">How the data works</p>
+<h1 id="h-d">Public records, read carefully.</h1>
+<p class="lede">Everything in Zoned comes from public sources you could find yourself, if you had the hours. Here's where it comes from, how often it updates, and how we keep it right.</p>
+</div>
+</section>
+
+<section class="zsec light" aria-labelledby="h-steps">
+<div class="wrap">
+<p class="zk dark">From agenda to inbox</p>
+<h2 id="h-steps">Four steps, every week.</h2>
+<ol class="zsteps">
+<li><i>1</i><h3>Collect</h3><p>We pull every council and planning commission agenda and packet in the corridor as soon as it's posted, plus city project lists and records we've requested.</p></li>
+<li><i>2</i><h3>Match</h3><p>Each item is tied to its parcel and to a permanent project ID, so the same project is tracked from first concept plan to final plat, even when its name changes.</p></li>
+<li><i>3</i><h3>Review</h3><p>An editor checks every new item and every match before it's published. Anything uncertain is held back, not guessed.</p></li>
+<li><i>4</i><h3>Publish</h3><p>Monday's issue goes out with a link to the source on every row. Pro and Team get the same rows as a spreadsheet.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="zsec" aria-labelledby="h-src">
+<div class="wrap">
+<p class="zk">Sources and schedule</p>
+<h2 id="h-src">What we use, and how fresh it is.</h2>
+<p class="intro">"In every issue" means it's in the sample and first issues. "Records requested" and "Coming" mean we're working on it and won't fill the gap with guesses.</p>
+{{sources}}
+</div>
+</section>
+
+<section class="zsec light" aria-labelledby="h-promise">
+<div class="wrap zcols">
+<div>
+<p class="zk dark">What we promise</p>
+<h2 id="h-promise">Straight answers about the data.</h2>
+<ul class="zlist check">
+<li>Every item links to the public document it came from.</li>
+<li>Agenda items appear the day the agenda is posted (Pro and Team alerts), and in the next Monday issue for everyone.</li>
+<li>Corrections are fixed in the archive and noted in the next issue. Report one at <a href="mailto:zoned@intheworksnews.com">zoned@intheworksnews.com</a>.</li>
+<li>We list companies and their public filings. We don't sell private people's contact details.</li>
+</ul>
+</div>
+<div>
+<p class="zk dark">What we don't</p>
+<h2>And where the limits are.</h2>
+<ul class="zlist">
+<li><b>Permits aren't real time.</b> Cities release them through records requests, so they come in monthly batches with a lag.</li>
+<li><b>No Utah sale prices.</b> Utah doesn't disclose them. Indiana does, so Indiana corridors will include them.</li>
+<li><b>Agendas change.</b> Items get continued or pulled. We show the latest status we've seen and the date we saw it.</li>
+<li><b>Not legal or investment advice.</b> Check the source before you bid, buy or sign.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="zsec" aria-labelledby="h-fmt">
+<div class="wrap zsplit top">
+<div>
+<p class="zk">Formats</p>
+<h2 id="h-fmt">Built to plug into your tools.</h2>
+<p class="intro">Every project carries a stable ID, coordinates and a parcel number, so the data maps and joins cleanly.</p>
+</div>
+<ol class="zwhat">
+<li><b>Email</b><span>The Monday issue, readable on a phone between job sites.</span></li>
+<li><b>Spreadsheet (CSV)</b><span>Each week's rows, for Pro and Team. Team adds CRM-ready columns.</span></li>
+<li><b>Free map data</b><span>The free In the Works map publishes major projects as <a href="{{main}}/data/lehi/projects.geojson">GeoJSON</a> and <a href="{{main}}/data/lehi/projects.json">JSON</a>, ready for GIS tools.</span></li>
+</ol>
+</div>
+</section>
+</main>

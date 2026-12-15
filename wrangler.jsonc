@@ -1,5 +1,7 @@
 {
-  // Static site in public/ plus a tiny worker (src/worker.js) for /api/* only.
+  // Static site in public/ plus a small worker (src/worker.js): /api/*, and the Zoned host
+  // (zoned.intheworksnews.com is served from public/zoned/). The worker runs first on every request
+  // so it can see the host name; plain asset requests just pass through to ASSETS.
   "name": "intheworks",
   "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
@@ -7,11 +9,20 @@
     "directory": "./public",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": true
   },
   // No database_id: wrangler creates the D1 database on first deploy and links it.
   "d1_databases": [
     { "binding": "DB", "database_name": "intheworks" }
   ],
+  "vars": {
+    // Zoned's canonical host. Requests to it are served from public/zoned/.
+    "ZONED_HOST": "zoned.intheworksnews.com",
+    // Other Zoned domains (301 to ZONED_HOST, same path). Add each as a Custom Domain on this Worker.
+    "ZONED_ALIASES": "zonedintel.com,www.zonedintel.com",
+    // "1" = intheworksnews.com/zoned/* forwards to ZONED_HOST. Turn on only after the
+    // zoned. custom domain is added and verified (also set SUBDOMAIN_LIVE in tools/zoned.py).
+    "ZONED_REDIRECT": "0"
+  },
   "observability": { "enabled": true }
 }

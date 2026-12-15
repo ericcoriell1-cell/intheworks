@@ -1,0 +1,51 @@
+<!--{"out": "pricing/index.html",
+ "title": "Zoned pricing: Brief, Pro and Team plans",
+ "og_title": "Zoned pricing",
+ "description": "Zoned plans start at $79 a month. Pro adds same-day agenda alerts and spreadsheet downloads; Team adds seats, CRM exports and invoicing. Founding Pro offer: $990 a year."}-->
+<main>
+<section class="zhero small" aria-labelledby="h-p">
+<div class="wrap">
+<p class="zk">Pricing</p>
+<h1 id="h-p">Simple plans. One corridor each.</h1>
+<p class="lede">Pick the plan that fits how many people on your team use it. Every plan covers one corridor; more corridors are coming.</p>
+<div class="zbill" role="group" aria-label="Billing period">
+<button type="button" data-bill="y" aria-pressed="true">Yearly <small>2 months free</small></button>
+<button type="button" data-bill="m" aria-pressed="false">Monthly</button>
+</div>
+</div>
+</section>
+
+<section class="zsec light zprices y" aria-label="Plans">
+<div class="wrap">
+{{plans}}
+<p class="zfine dark">Billing opens mid-January 2027 with a 14-day trial (card required, cancel anytime before it ends). Until then, <a href="{{z}}founding/">join the waitlist</a> to get sample issues and founding pricing.</p>
+{{founding}}
+</div>
+</section>
+
+<section class="zsec" aria-labelledby="h-cmp">
+<div class="wrap">
+<p class="zk">Compare</p>
+<h2 id="h-cmp">What each plan includes.</h2>
+{{compare}}
+<p class="zfine">Permits and transfers depend on public records requests to each city. They arrive in monthly batches, not in real time, and Utah does not make sale prices public. <a href="{{z}}data/">How the data works</a>.</p>
+</div>
+</section>
+
+<section class="zsec light" aria-labelledby="h-bq">
+<div class="wrap">
+<p class="zk dark">Billing questions</p>
+<h2 id="h-bq">The fine print, in plain English.</h2>
+<div class="zfaq">
+<details><summary>How does the trial work?</summary><p>Every plan starts with 14 days free. We ask for a card up front and won't charge it until the trial ends. Cancel before then and you pay nothing.</p></details>
+<details><summary>Can I switch plans or add people later?</summary><p>Yes. Upgrade, downgrade or add Pro seats ($49 a month each) anytime. Changes are prorated.</p></details>
+<details><summary>Can I cancel anytime?</summary><p>Yes. Monthly plans stop at the end of the month you're in. Yearly plans run to the end of the year you paid for.</p></details>
+<details><summary>Do you invoice?</summary><p>Team plans can pay by invoice. Other plans pay by card.</p></details>
+<details><summary>What's the founding offer?</summary><p>The first {{founding_spots}} Pro accounts pay {{founding_price}} a year instead of $1,490 and keep that rate while they stay subscribed. Spots are offered to the waitlist first, in the order people joined.</p></details>
+<details><summary>I need more than one corridor, or a custom data feed.</summary><p>Email <a href="mailto:zoned@intheworksnews.com">zoned@intheworksnews.com</a>. We're happy to talk about multi-corridor and data plans as we add markets.</p></details>
+</div>
+</div>
+</section>
+
+<section class="zsec zcta"><div class="wrap"><div><h2>Not ready to pick a plan?</h2><p>Read a full sample issue and judge for yourself.</p></div><a class="btn" href="{{z}}sample/">Read the sample</a></div></section>
+</main>

@@ -17,6 +17,16 @@ deploys every push to `main`.
   Map = `public/map.js` + vendored MapLibre GL 5.24.1 (`public/vendor/`) on OpenFreeMap tiles
   (free, no API key). `LOCATIONS[...]["map"]`: "preview" (unlisted, noindex) or "live" (in nav).
   Parcel outlines come from UGRC's free Utah parcel layer (Parcels_Utah FeatureServer).
+- **Zoned site** (`zoned.intheworksnews.com`): self-contained so it can move to its own domain
+  (Eric owns zonedintel.com). Pages `site/zoned/*.html`, data `content/zoned/plans.json` +
+  `coverage.json`, builder `tools/zoned.py` (called by build.py), output `public/zoned/` with its own
+  `zoned.css`/`zoned.js`. All Zoned-internal links are relative, so the same files work at
+  `/zoned/` and on the subdomain. `src/worker.js` serves `ZONED_HOST` from `public/zoned/`,
+  301s `ZONED_ALIASES` (zonedintel.com) to it, and (when `ZONED_REDIRECT` = "1") forwards
+  `intheworksnews.com/zoned/*` there; the worker now runs first on every request. Go-live: add
+  `zoned.intheworksnews.com` (and zonedintel.com, www.) as Custom Domains on the Worker, then set
+  `ZONED_REDIRECT` = "1" and `SUBDOMAIN_LIVE = True` in tools/zoned.py. Shared login later: one
+  session cookie scoped to `.intheworksnews.com`.
 - `src/worker.js`: runs only for `/api/*`. `POST /api/request` saves "request your city"
   votes to the D1 database `intheworks` (created automatically on first deploy).
 

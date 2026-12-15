@@ -1,6 +1,11 @@
 // In the Works site worker.
-// Static pages in public/ are served directly by Cloudflare. Only /api/* runs this code
-// (see "run_worker_first" in wrangler.jsonc).
+// Runs first on every request (wrangler.jsonc "run_worker_first": true) and otherwise passes
+// through to the static files in public/.
+//
+// Zoned host: requests to env.ZONED_HOST (zoned.intheworksnews.com) are served from public/zoned/,
+// so zoned.intheworksnews.com/pricing/ = public/zoned/pricing/index.html. Hosts in ZONED_ALIASES
+// (zonedintel.com) 301 to ZONED_HOST. With ZONED_REDIRECT = "1", intheworksnews.com/zoned/*
+// forwards to ZONED_HOST too. /api/* works on every host.
 //
 // GET  /api/calendar/<corridor>.ics?cat=..&town=..  ->  filtered calendar feed (src/calendar.js)
 // POST /api/request  ->  stores a "bring In the Works to my city" request in D1.
@@ -89,9 +94,42 @@ async function handleRequest(request, env) {
   return reply(request, 200, { ok: true, city: row.city });
 }
 
+function zonedRoute(request, env, url) {
+  const host = url.hostname.toLowerCase();
+  const zhost = (env.ZONED_HOST || '').toLowerCase();
+  const aliases = (env.ZONED_ALIASES || '').toLowerCase().split(',').map(s => s.trim()).filter(Boolean);
+  if (zhost && aliases.includes(host)) {
+    return Response.redirect(`https://${zhost}${url.pathname}${url.search}`, 301);
+  }
+  if (zhost && host === zhost && !url.pathname.startsWith('/api/')) {
+    const inner = new URL(url);
+    inner.pathname = '/zoned' + url.pathname;
+    return env.ASSETS.fetch(new Request(inner, request)).then(res => {
+      // Asset redirects (e.g. /zoned/pricing -> /zoned/pricing/) must stay on the Zoned host's paths.
+      const loc = res.headers.get('Location');
+      if (loc && res.status >= 300 && res.status < 400) {
+        const to = new URL(loc, inner);
+        if (to.pathname.startsWith('/zoned/')) {
+          to.pathname = to.pathname.slice('/zoned'.length);
+          const h = new Headers(res.headers);
+          h.set('Location', to.pathname + to.search);
+          return new Response(res.body, { status: res.status, headers: h });
+        }
+      }
+      return res;
+    });
+  }
+  if (zhost && env.ZONED_REDIRECT === '1' && (url.pathname === '/zoned' || url.pathname.startsWith('/zoned/'))) {
+    return Response.redirect(`https://${zhost}${url.pathname.slice('/zoned'.length) || '/'}${url.search}`, 301);
+  }
+  return null;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const z = await zonedRoute(request, env, url);
+    if (z) return z;
     if (url.pathname === '/api/request') {
       if (request.method !== 'POST') return new Response('Method not allowed', { status: 405, headers: { Allow: 'POST' } });
       return handleRequest(request, env);

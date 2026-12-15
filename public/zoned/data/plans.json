@@ -1,0 +1,61 @@
+{
+ "updated": "2026-12-15",
+ "note": "Zoned plans and prices, approved by Eric 2026-12-15. One source for the site (/zoned/pricing/) and the app (/data/zoned/plans.json). Prices in USD. Billing starts mid-January 2027; until then the site takes waitlist sign-ups only.",
+ "billing_status": "waitlist",
+ "launch": "January 2027",
+ "annual_note": "Pay yearly and get 2 months free.",
+ "trial_days": 14,
+ "plans": [
+  {
+   "id": "brief",
+   "name": "Brief",
+   "monthly": 79,
+   "annual": 790,
+   "seats": 1,
+   "for": "One person who wants the weekly read.",
+   "features": [
+    "The Monday Zoned issue for your corridor",
+    "Every site plan, plat, rezoning and public contract, with address, applicant and hearing date",
+    "Map and county parcel links on every item",
+    "Monthly commercial permits and property transfers, as records arrive"
+   ]
+  },
+  {
+   "id": "pro",
+   "name": "Pro",
+   "monthly": 149,
+   "annual": 1490,
+   "seats": 2,
+   "extra_seat_monthly": 49,
+   "highlight": true,
+   "for": "Estimators, brokers and business developers who act on leads.",
+   "features": [
+    "Everything in Brief, for 2 people",
+    "Same-day alerts when a rezoning or site plan hits an agenda",
+    "Permit alerts as each monthly batch comes in",
+    "Download every week as a spreadsheet (CSV)",
+    "Extra seats $49/month each"
+   ]
+  },
+  {
+   "id": "team",
+   "name": "Team",
+   "monthly": 349,
+   "annual": 3490,
+   "seats": 6,
+   "for": "Firms with a sales or preconstruction team.",
+   "features": [
+    "Everything in Pro, for up to 6 people",
+    "CRM-ready exports",
+    "Quarterly corridor briefing deck",
+    "Pay by invoice"
+   ]
+  }
+ ],
+ "founding": {
+  "plan": "pro",
+  "spots": 20,
+  "annual": 990,
+  "summary": "The first 20 Pro accounts pay $990 a year instead of $1,490, and keep that rate while they stay subscribed."
+ }
+}
