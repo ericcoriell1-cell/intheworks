@@ -103,7 +103,7 @@ def footer(meta):
     where = meta.get("footer", "Local news for fast-growing towns")
     return ('<footer>\n<div class="wrap">\n'
             f'<div><a href="/" style="text-decoration:none"><b>IN THE WORKS</b></a> &nbsp;{where}</div>\n'
-            '<div><a href="/">Home</a> &nbsp;·&nbsp; <a href="/locations/">Locations</a> &nbsp;·&nbsp; <a href="/request/">Request your city</a>'
+            '<div><a href="/">Home</a> &nbsp;·&nbsp; ' + (f'<a href="{meta["home"]}about/">About</a> &nbsp;·&nbsp; ' if meta.get("tag") else '') + '<a href="/locations/">Locations</a> &nbsp;·&nbsp; <a href="/request/">Request your city</a>'
             ' &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a> &nbsp;·&nbsp; '
             '<a href="mailto:hello@intheworksnews.com">hello@intheworksnews.com</a>'
             ' &nbsp;·&nbsp; © <span id="yr">2026</span> In the Works</div>\n'
@@ -630,9 +630,124 @@ def calendar_doc(slug):
     return doc
 
 
+
+# ---------- town front page: auto-built from issues, projects and the calendar ----------
+def _fmt_day(iso):
+    import datetime as dt
+    d = dt.date.fromisoformat(iso)
+    return d.strftime("%a, %b ") + str(d.day)
+
+
+def _project_dates(p):
+    ds = [p.get("last_seen"), p.get("first_seen")] + [m.get("date") for m in p.get("milestones") or []]
+    return max(d for d in ds if d) if any(ds) else ""
+
+
+def front_top(slug, n=4):
+    """Top stories: projects in the latest sent issue, in the order the issue covers them.
+    Before the first issue is sent, falls back to projects tagged for the upcoming issue."""
+    data = load_projects(slug)
+    if not data:
+        return ""
+    by_slug = {p["slug"]: p for p in data["projects"]}
+    idx = CONTENT / slug / "issues.json"
+    issues = sorted(json.loads(idx.read_text()), key=lambda i: i["date"]) if idx.exists() else []
+    picks, head, note = [], "", ""
+    if issues:
+        last = issues[-1]
+        frag = CONTENT / slug / "issues" / f"{last['date']}.html"
+        text = frag.read_text(encoding="utf-8") if frag.exists() else ""
+        for m in re.finditer(r"/%s/projects/([a-z0-9-]+)/" % re.escape(slug), text):
+            if m.group(1) in by_slug and by_slug[m.group(1)] not in picks:
+                picks.append(by_slug[m.group(1)])
+        if not picks:
+            picks = [p for p in data["projects"] if p.get("first_issue") == last["number"]]
+        head = f"From Issue {last['number']}, {html.escape(last['display_date'])}"
+        note = f'<a href="/{slug}/issues/{last["date"]}/">Read the full issue</a>'
+    if not picks:
+        nxt = max((p.get("first_issue") or 0 for p in data["projects"]), default=0)
+        # file order = the order the upcoming issue covers them (lead first)
+        picks = [p for p in data["projects"] if nxt and p.get("first_issue") == nxt]
+        head = "What we're watching"
+        note = "Issue 1 lands Thursday, Dec 17." if nxt == 1 else ""
+    if not picks:
+        return ""
+    cards = []
+    for p in picks[:n]:
+        cards.append(f'<li><a href="{project_url(slug, p)}">{status_chip(data, p["status"])}'
+                     f'<span class="fc-city">{html.escape(p["city"])}</span>'
+                     f'<h3>{html.escape(p["title"])}</h3><p>{html.escape(p.get("stage") or p.get("summary") or "")}</p></a></li>')
+    return (f'<div class="fhead"><h2 id="h-top">{head}</h2>'
+            f'<p>{note}{" · " if note else ""}<a href="/{slug}/map/">All {len(data["projects"])} projects on the map</a></p></div>'
+            f'<ul class="fcards">{"".join(cards)}</ul>')
+
+
+def front_upcoming(slug, days=10, limit=8):
+    """Next few days from the corridor calendar. Repeating events show once. site.js hides past days."""
+    import datetime as dt
+    doc = calendar_doc(slug)
+    today = dt.date.today()
+    end = (today + dt.timedelta(days=days)).isoformat()
+    seen, rows = set(), []
+    window = [i for i in doc["items"] if today.isoformat() <= i["date"] <= end]
+    from collections import Counter
+    runs = Counter(i.get("series") for i in window if i.get("series"))
+    for i in sorted(doc["items"], key=lambda x: (x["date"], x.get("start_utc") or "")):
+        if not (today.isoformat() <= i["date"] <= end):
+            continue
+        key = i.get("series") or i["title"]
+        if key in seen:
+            continue
+        seen.add(key)
+        url = (i["projects"][0]["url"].replace(BASE_URL, "") if i.get("projects") else i.get("url")) or f"/{slug}/calendar/"
+        ext = "" if url.startswith("/") else ' rel="noopener"'
+        repeats = runs.get(i.get("series"), 0) > 1
+        when = "" if repeats else (i.get("time_text") or "")
+        more = " · more dates" if repeats else ""
+        cat = (i.get("categories") or ["events"])[0]
+        rows.append(f'<li data-date="{i["date"]}" class="c-{cat}"><span class="d">{_fmt_day(i["date"])}</span>'
+                    f'<div><a href="{html.escape(url)}"{ext}>{html.escape(i["title"])}</a>'
+                    f'<small>{html.escape(i["city"])}{" · " + html.escape(when) if when else ""}{more}</small></div></li>')
+        if len(rows) >= limit:
+            break
+    body = "".join(rows) or '<li class="none">Nothing on the calendar in the next few days.</li>'
+    return (f'<h2 id="h-soon">Coming up</h2><ul class="flist soon">{body}</ul>'
+            f'<p class="fmore"><a href="/{slug}/calendar/">Full calendar: meetings, events and closures</a></p>')
+
+
+def front_recent(slug, limit=6, skip=()):
+    """Projects most recently updated on the map (latest sighting or milestone)."""
+    data = load_projects(slug)
+    if not data:
+        return ""
+    ps = sorted(data["projects"], key=_project_dates, reverse=True)
+    rows = []
+    for p in ps:
+        if p["slug"] in skip:
+            continue
+        d = _project_dates(p)
+        rows.append(f'<li><span class="d">{_fmt_day(d) if d else ""}</span><div><a href="{project_url(slug, p)}">'
+                    f'{html.escape(p["title"])}</a><small>{html.escape(p["city"])} · '
+                    f'{html.escape(data["statuses"][p["status"]]["label"])}</small></div></li>')
+        if len(rows) >= limit:
+            break
+    return (f'<h2 id="h-recent">Recently updated on the map</h2><ul class="flist">{"".join(rows)}</ul>'
+            f'<p class="fmore"><a href="/{slug}/map/">Open the map</a></p>')
+
+
+def front_page(slug):
+    top = front_top(slug)
+    shown = set(re.findall(r"/%s/projects/([a-z0-9-]+)/" % re.escape(slug), top))
+    return (f'<section class="front-top" aria-labelledby="h-top"><div class="wrap">{top}</div></section>'
+            f'<section class="front-week"><div class="wrap">'
+            f'<div aria-labelledby="h-soon">{front_upcoming(slug)}</div>'
+            f'<div aria-labelledby="h-recent">{front_recent(slug, skip=shown)}</div></div></section>')
+
+
 def expand(body):
     """Fill {{placeholders}} used by page files."""
     body = body.replace("{{location_cards}}", location_cards())
+    body = re.sub(r"\{\{front:([a-z-]+)\}\}", lambda m: front_page(m.group(1)), body)
     body = re.sub(r"\{\{sponsors:([a-z-]+)\}\}", lambda m: sponsors_section(m.group(1)), body)
     body = re.sub(r"\{\{projects:([a-z-]+)\}\}", lambda m: project_list(m.group(1)), body)
     body = re.sub(r"\{\{calendar:([a-z-]+)\}\}", lambda m: ccal.page_html(calendar_doc(m.group(1)), m.group(1)), body)

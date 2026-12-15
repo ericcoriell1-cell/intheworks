@@ -73,3 +73,9 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') document.querySelectorAll('details.addcal[open]').forEach(d => d.open = false);
 });
+
+// Front page "Coming up": hide days that have passed since the last build
+(function () {
+  var t = new Date(), today = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0');
+  document.querySelectorAll('.soon li[data-date]').forEach(function (li) { if (li.dataset.date < today) li.remove(); });
+})();
