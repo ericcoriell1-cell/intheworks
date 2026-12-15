@@ -91,6 +91,121 @@
       "jurisdictions": []
     },
     {
+      "source_id": "tx-salestax",
+      "name": "Texas Comptroller new sales tax permits (data.texas.gov)",
+      "method": "api",
+      "schedule": "15 11 * * 1",
+      "status": "active",
+      "reliability": "high",
+      "tier": "A",
+      "terms_note": "Texas Open Data Portal, public API. Taxpayer mailing address never kept; individual sole owners kept as trade name + city/ZIP only.",
+      "config": {
+        "lookback_days": 30,
+        "counties": {
+          "043": "tx-collin-county",
+          "061": "tx-denton-county",
+          "220": "tx-tarrant-county",
+          "101": "tx-harris-county",
+          "079": "tx-fort-bend-county",
+          "237": "tx-waller-county",
+          "246": "tx-williamson-county"
+        }
+      },
+      "jurisdictions": [
+        "tx-collin-county",
+        "tx-denton-county",
+        "tx-tarrant-county",
+        "tx-harris-county",
+        "tx-fort-bend-county",
+        "tx-waller-county",
+        "tx-williamson-county"
+      ]
+    },
+    {
+      "source_id": "tx-tabc",
+      "name": "TABC pending new liquor license applications (data.texas.gov)",
+      "method": "api",
+      "schedule": "30 11 * * 1",
+      "status": "active",
+      "reliability": "high",
+      "tier": "A",
+      "terms_note": "Texas Open Data Portal, public API. Phone numbers never kept.",
+      "config": {
+        "lookback_days": 120,
+        "counties": {
+          "Collin": "tx-collin-county",
+          "Denton": "tx-denton-county",
+          "Tarrant": "tx-tarrant-county",
+          "Harris": "tx-harris-county",
+          "Fort Bend": "tx-fort-bend-county",
+          "Waller": "tx-waller-county",
+          "Williamson": "tx-williamson-county"
+        }
+      },
+      "jurisdictions": [
+        "tx-collin-county",
+        "tx-denton-county",
+        "tx-tarrant-county",
+        "tx-harris-county",
+        "tx-fort-bend-county",
+        "tx-waller-county",
+        "tx-williamson-county"
+      ]
+    },
+    {
+      "source_id": "tx-tabs",
+      "name": "TDLR TABS commercial project registry (Texas, $50k+)",
+      "method": "scraper",
+      "schedule": "0 11 * * 1",
+      "status": "active",
+      "reliability": "high",
+      "tier": "A",
+      "terms_note": "Public TDLR search (no login, no CAPTCHA); robots.txt allows /TABS/. 1 request/s. People's names and phones on the record are never kept; owner kept as organization name only.",
+      "config": {
+        "lookback_days": 21,
+        "request_delay_seconds": 1.0,
+        "counties": [
+          {
+            "tabs_county": 2043,
+            "jurisdiction_id": "tx-collin-county"
+          },
+          {
+            "tabs_county": 2061,
+            "jurisdiction_id": "tx-denton-county"
+          },
+          {
+            "tabs_county": 2220,
+            "jurisdiction_id": "tx-tarrant-county"
+          },
+          {
+            "tabs_county": 2101,
+            "jurisdiction_id": "tx-harris-county"
+          },
+          {
+            "tabs_county": 2079,
+            "jurisdiction_id": "tx-fort-bend-county"
+          },
+          {
+            "tabs_county": 2237,
+            "jurisdiction_id": "tx-waller-county"
+          },
+          {
+            "tabs_county": 2246,
+            "jurisdiction_id": "tx-williamson-county"
+          }
+        ]
+      },
+      "jurisdictions": [
+        "tx-collin-county",
+        "tx-denton-county",
+        "tx-tarrant-county",
+        "tx-harris-county",
+        "tx-fort-bend-county",
+        "tx-waller-county",
+        "tx-williamson-county"
+      ]
+    },
+    {
       "source_id": "ut-events-eagle-mountain",
       "name": "Eagle Mountain events (Modern Events Calendar iCal)",
       "method": "feed",

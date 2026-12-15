@@ -41,10 +41,17 @@ class Http:
             raise SourceBlocked(f"bot check on {r.url}")
 
     def get(self, url, **params) -> requests.Response:
+        return self._request("GET", url, params=params or None)
+
+    def post(self, url, data: dict) -> requests.Response:
+        """Form POST, for search endpoints that only answer POST (e.g. TDLR TABS DataTables)."""
+        return self._request("POST", url, data=data)
+
+    def _request(self, method, url, **kw) -> requests.Response:
         for attempt in range(self.retries):
             self._wait(url)
             try:
-                r = self.s.get(url, params=params or None, timeout=self.timeout)
+                r = self.s.request(method, url, timeout=self.timeout, **kw)
             except requests.RequestException:
                 if attempt == self.retries - 1:
                     raise

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "build": { "builder": "DOCKERFILE", "dockerfilePath": "Dockerfile", "watchPatterns": ["/pipeline/**"] },
+  "deploy": {
+    "startCommand": "sh -c 'python -m collectors run tx-tabs; python -m collectors run tx-salestax; python -m collectors run tx-tabc'",
+    "cronSchedule": "0 11 * * 1",
+    "restartPolicyType": "NEVER"
+  }
+}

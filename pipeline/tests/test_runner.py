@@ -87,6 +87,9 @@ class FakeSession:
         self.calls += 1
         return self.responses.pop(0)
 
+    def request(self, method, url, **k):
+        return self.get(url, **k)
+
 
 @pytest.mark.parametrize("status", [401, 403, 429])
 def test_http_never_retries_a_block(status):
