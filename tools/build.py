@@ -37,7 +37,7 @@ LOCATIONS = [
         "footer": "Lehi · Saratoga Springs · Eagle Mountain, Utah",
         "status": "live",
         # Development map: "preview" = built but unlisted + noindex; "live" = linked; None = no map yet.
-        "map": "preview",
+        "map": "live",
         "blurb": "Utah County's fastest-growing corridor, from Thanksgiving Point to the Pony Express.",
     },
     {
@@ -402,7 +402,7 @@ def build_issue_pages():
                 "og_title": i["headline"],
                 "description": i["summary"],
                 "tag": loc["tag"], "home": f'/{loc["slug"]}/', "footer": loc["footer"],
-                "nav": [["Past issues", f'/{loc["slug"]}/issues/'], ["Have your say", f'/{loc["slug"]}/meetings/'], ["Zoned", f'/{loc["slug"]}/#zoned']],
+                "nav": ([["Map", f'/{loc["slug"]}/map/']] if loc.get("map") == "live" else []) + [["Past issues", f'/{loc["slug"]}/issues/'], ["Have your say", f'/{loc["slug"]}/meetings/'], ["Zoned", f'/{loc["slug"]}/#zoned']],
                 "cta": f'/{loc["slug"]}/#subscribe',
                 "body_class": "issue-page", "head": f"<style>{i.get('css', '')}</style>\n",
             }
