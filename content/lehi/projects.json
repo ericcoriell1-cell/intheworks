@@ -604,6 +604,1427 @@
     }
    ],
    "first_issue": 1
+  },
+  {
+   "id": "atec-west-lake-mountain",
+   "title": "ATEC West (Lake Mountain School District)",
+   "city": "Saratoga Springs",
+   "type": "School",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "An 18,453-square-foot building for ATEC West, a technical education center, in the Spring Heights development on Redwood Road.",
+   "address": "2433 N. Redwood Rd",
+   "parcels": [
+    "71:036:0003"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.923275,
+     40.40652
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "chamoan-grill",
+   "title": "Chamoan Grill",
+   "city": "Saratoga Springs",
+   "type": "Restaurant",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 1,786-square-foot restaurant space for Chamoan Grill in the Redwood Square center.",
+   "address": "1763 N. Redwood Rd",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9195,
+     40.3943
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed from the street address."
+  },
+  {
+   "id": "lds-chapel-wander",
+   "title": "Church of Jesus Christ of Latter-day Saints chapel, Wander",
+   "city": "Saratoga Springs",
+   "type": "Church",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 17,324-square-foot meetinghouse in the Wander neighborhood.",
+   "address": "28 N. Mezzanine Lane",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9137,
+     40.3627
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed on Mezzanine Lane."
+  },
+  {
+   "id": "core-haus-pilates",
+   "title": "Core Haus Pilates & Wellness",
+   "city": "Saratoga Springs",
+   "type": "Fitness",
+   "status": "review",
+   "stage": "Application under city staff review, per the city's Dec 8 project list.",
+   "summary": "A 4,413-square-foot pilates and wellness studio in Redwood Square.",
+   "address": "1705 N. Redwood Rd, Bldg D&E",
+   "parcels": [
+    "51:797:0002"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.919099,
+     40.393184
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "crossroads-227-wellness",
+   "title": "Degree Wellness and Sage Beauty & Wellness",
+   "city": "Saratoga Springs",
+   "type": "Health and beauty",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "Two tenant spaces at Steele Ridge Plaza: Degree Wellness (2,488 sq ft) and Sage Beauty & Wellness (4,229 sq ft).",
+   "address": "227 E. Crossroads Blvd",
+   "parcels": [
+    "71:070:0001"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.911097,
+     40.386842
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "discount-tire-exchange",
+   "title": "Discount Tire",
+   "city": "Saratoga Springs",
+   "type": "Retail",
+   "status": "review",
+   "stage": "Application under city staff review, per the city's Dec 8 project list.",
+   "summary": "A Discount Tire store near Walmart on Exchange Drive. The city lists 1,596 square feet for the application.",
+   "address": "1413 N. Exchange Drive",
+   "parcels": [
+    "66:530:0003"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.922911,
+     40.388053
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "donut-shop-redwood-square",
+   "title": "Donut shop at Redwood Square",
+   "city": "Saratoga Springs",
+   "type": "Restaurant",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 1,800-square-foot donut shop in the Redwood Square center. The city's list doesn't name the business.",
+   "address": "1739 N. Redwood Rd, Unit A",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9194,
+     40.3938
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed from the street address."
+  },
+  {
+   "id": "northshore-commerce-center",
+   "title": "Northshore Commerce Center (E-2 Optics)",
+   "city": "Saratoga Springs",
+   "type": "Office and industrial",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 73,100-square-foot building at Northshore Commerce Center, with E-2 Optics and office space listed as tenants.",
+   "address": "593 Saratoga Road",
+   "parcels": [
+    "47:408:0001"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.887461,
+     40.373615
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "The city's list gives both 593 N. and 593 S. Saratoga Road; the pin uses the parcel at 593 N."
+  },
+  {
+   "id": "emi-health-spring-heights",
+   "title": "EMI Health",
+   "city": "Saratoga Springs",
+   "type": "Office",
+   "status": "review",
+   "stage": "Application under city staff review, per the city's Dec 8 project list.",
+   "summary": "A 3,000-square-foot EMI Health office in the Spring Heights development.",
+   "address": "2433 N. Redwood Rd, Ste 1",
+   "parcels": [
+    "71:036:0003"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.923275,
+     40.40652
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "hadco-saratoga-town-center",
+   "title": "Saratoga Town Center building and CrossFit",
+   "city": "Saratoga Springs",
+   "type": "Retail",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 25,484-square-foot shell building at Saratoga Town Center is under construction. A 4,282-square-foot Saratoga Springs CrossFit space in it is under city review.",
+   "address": "1508 N. Redwood Rd",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.915047,
+     40.389682
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "harvest-point-building-2",
+   "title": "Harvest Point Commercial building 2 (Johnson Dental)",
+   "city": "Saratoga Springs",
+   "type": "Medical",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 5,029-square-foot commercial building at Harvest Point, with a 2,900-square-foot Johnson Dental office inside.",
+   "address": "2093 N. Hillcrest Road",
+   "parcels": [
+    "41:802:0002"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.921316,
+     40.400181
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "intermountain-cancer-center",
+   "title": "Intermountain clinic and cancer center",
+   "city": "Saratoga Springs",
+   "type": "Medical",
+   "status": "done",
+   "stage": "Listed as complete on the city's Dec 8 project list.",
+   "summary": "A 48,401-square-foot Intermountain Health clinic and cancer center on Medical Drive.",
+   "address": "316 W. Medical Drive",
+   "parcels": [
+    "42:107:0001"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.925659,
+     40.382585
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "jacobs-ranch-building-7",
+   "title": "Jacobs Ranch Marketplace building 7",
+   "city": "Saratoga Springs",
+   "type": "Retail",
+   "status": "approved",
+   "stage": "Application approved by the city, per the Dec 8 project list. Construction not started yet.",
+   "summary": "A 2,800-square-foot commercial building in Jacobs Ranch Marketplace, next to the new McDonald's. Tenant not named.",
+   "address": "1873 S. Redwood Rd",
+   "parcels": [
+    "43:321:0007"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.907876,
+     40.327914
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "jacobs-ranch-building-8",
+   "title": "Jacobs Ranch Marketplace building 8",
+   "city": "Saratoga Springs",
+   "type": "Retail",
+   "status": "approved",
+   "stage": "Application approved by the city, per the Dec 8 project list. Construction not started yet.",
+   "summary": "A 6,000-square-foot commercial building in Jacobs Ranch Marketplace. Tenant not named.",
+   "address": "1853 S. Redwood Rd",
+   "parcels": [
+    "43:321:0008"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.908141,
+     40.328262
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "jacobs-ranch-building-10",
+   "title": "Jacobs Ranch Marketplace building 10",
+   "city": "Saratoga Springs",
+   "type": "Retail",
+   "status": "review",
+   "stage": "Application under city staff review, per the city's Dec 8 project list.",
+   "summary": "A 6,000-square-foot commercial building in Jacobs Ranch Marketplace. Tenant not named.",
+   "address": "1805 S. Redwood Rd",
+   "parcels": [
+    "43:321:0010"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.908807,
+     40.329135
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "mail-and-more-crossings",
+   "title": "Mail and More",
+   "city": "Saratoga Springs",
+   "type": "Retail",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 1,283-square-foot shipping and mail store at The Crossings.",
+   "address": "166 W. Pioneer Crossing, Suite 106",
+   "parcels": [
+    "65:553:0203"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.921006,
+     40.374196
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "meta-vega-hub",
+   "title": "Meta-Vega at The Hub",
+   "city": "Saratoga Springs",
+   "type": "Business",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 1,728-square-foot space at The Hub at Saratoga Springs.",
+   "address": "2438 N. Stagecoach Drive",
+   "parcels": [
+    "68:054:0012"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.918982,
+     40.40662
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "mt-saratoga-vet",
+   "title": "Mt. Saratoga Veterinary Clinic",
+   "city": "Saratoga Springs",
+   "type": "Veterinary",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "An 8,183-square-foot veterinary clinic.",
+   "address": "32 N. Mt. Saratoga Blvd",
+   "parcels": [
+    "67:264:0001"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.955728,
+     40.362648
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "northern-frontier-business-park",
+   "title": "Northern Frontier Business Park building 3",
+   "city": "Saratoga Springs",
+   "type": "Business park",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 52,529-square-foot building in the Northern Frontier Business Park.",
+   "address": "2284 N. Redwood Rd",
+   "parcels": [
+    "47:422:0003"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.919468,
+     40.403918
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "plasma-source-spring-heights",
+   "title": "Plasma Source",
+   "city": "Saratoga Springs",
+   "type": "Medical",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 14,806-square-foot plasma donation center in the Spring Heights development.",
+   "address": "2433 N. Redwood Rd",
+   "parcels": [
+    "71:036:0003"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.923275,
+     40.40652
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "precision-medical-office",
+   "title": "Precision Medical office building and West Lake Pharmacy",
+   "city": "Saratoga Springs",
+   "type": "Medical",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 10,647-square-foot medical office building, with a 3,500-square-foot West Lake Pharmacy inside.",
+   "address": "31 W. Aspen Hills Blvd",
+   "parcels": [
+    "70:046:0001"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.918709,
+     40.394534
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "redwood-sports-harvest-point",
+   "title": "Redwood Sports",
+   "city": "Saratoga Springs",
+   "type": "Retail",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 15,908-square-foot Redwood Sports building at Harvest Point Commercial.",
+   "address": "2107 N. Redwood Rd",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.920531,
+     40.400497
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "riverside-crossing-spring-cove",
+   "title": "Riverside Crossing (Spring Cove), buildings 1-3",
+   "city": "Saratoga Springs",
+   "type": "Mixed use",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "Three mixed-use buildings totaling 36,926 square feet at Riverside Crossing.",
+   "address": "249 E. Thrive Drive",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9092,
+     40.3738
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed on Thrive Drive."
+  },
+  {
+   "id": "spring-heights-flex-building",
+   "title": "Spring Heights flex building 8",
+   "city": "Saratoga Springs",
+   "type": "Business park",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 53,640-square-foot flex building (office and light industrial) in the Spring Heights development.",
+   "address": "2559 N. Redwood Rd",
+   "parcels": [
+    "71:036:0004"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.923385,
+     40.408417
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "steele-ridge-building-6",
+   "title": "Steele Ridge Plaza buildings 6-8",
+   "city": "Saratoga Springs",
+   "type": "Retail",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 4,520-square-foot building at the east end of Steele Ridge Plaza. Tenants not named.",
+   "address": "377 E. Crossroads Blvd",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.907346,
+     40.386803
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "straight-up-dance",
+   "title": "Straight UP Dance Academy",
+   "city": "Saratoga Springs",
+   "type": "Fitness",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 2,100-square-foot dance studio.",
+   "address": "1453 N. 290 E.",
+   "parcels": [
+    "37:251:0003"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.909194,
+     40.388351
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "hub-24th-street-retail",
+   "title": "24th Street Retail at The Hub",
+   "city": "Saratoga Springs",
+   "type": "Retail",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 12,463-square-foot retail building at The Hub.",
+   "address": "2429 N. Stagecoach Drive",
+   "parcels": [
+    "68:054:0004"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.919826,
+     40.406416
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "learning-experience-riverside",
+   "title": "The Learning Experience",
+   "city": "Saratoga Springs",
+   "type": "Childcare",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 10,000-square-foot early childhood center at Riverside Crossing.",
+   "address": "172 E. Thrive Drive",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9112,
+     40.374
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed on Thrive Drive."
+  },
+  {
+   "id": "wasatch-lawn-funeral-home",
+   "title": "Wasatch Lawn funeral home",
+   "city": "Saratoga Springs",
+   "type": "Funeral home",
+   "status": "review",
+   "stage": "Application under city staff review, per the city's Dec 8 project list.",
+   "summary": "A 7,410-square-foot funeral home in the Wildflower area.",
+   "address": "877 W. Peony Drive",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9395,
+     40.3955
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed on Peony Drive."
+  },
+  {
+   "id": "west-coast-sourdough",
+   "title": "West Coast Sourdough",
+   "city": "Saratoga Springs",
+   "type": "Restaurant",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 1,361-square-foot sandwich shop.",
+   "address": "153 W. Crossroads Blvd",
+   "parcels": [
+    "66:786:0403"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.920159,
+     40.386984
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "westport-business-park",
+   "title": "Westport Business Park",
+   "city": "Saratoga Springs",
+   "type": "Business park",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 49,000-square-foot office and warehouse building.",
+   "address": "2078 N. Stagecoach Drive",
+   "parcels": [
+    "69:092:0004"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.917944,
+     40.398792
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "zu-ting-restaurant",
+   "title": "Zu-Ting restaurant",
+   "city": "Saratoga Springs",
+   "type": "Restaurant",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "A 2,793-square-foot restaurant at Saratoga Town Center.",
+   "address": "1457 N. Commerce Drive, Suites 4-5",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.913311,
+     40.388618
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "beacon-pointe-3-building",
+   "title": "Beacon Pointe homes, 15 units",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "Three buildings with 15 homes in Beacon Pointe.",
+   "address": "921 W. Halvorsen Pkwy",
+   "parcels": [
+    "35:896:0221"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.938207,
+     40.347315
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "dignity-care-cottage",
+   "title": "Dignity Care homes, 8 units",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "One building with 8 units.",
+   "address": "1474-1502 Utah Cottage Drive",
+   "parcels": [
+    "37:368:0033"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9327,
+     40.38888
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "fairway-townhomes",
+   "title": "Fairway Townhomes, 20 units",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "Six townhome buildings with 20 homes.",
+   "address": "79-93 Watson Drive",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8977,
+     40.3207
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed on Watson Drive."
+  },
+  {
+   "id": "highridge-townhomes",
+   "title": "Highridge, 33 units",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "Eleven buildings with 33 homes.",
+   "address": "884-898 N. Van Dyne Drive",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.95268,
+     40.37834
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "viviano-phase-1",
+   "title": "Viviano phase 1, 84 units",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "Thirty-eight buildings with 84 homes.",
+   "address": "Arches Street and Yosemite Drive",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9278,
+     40.3598
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed at Arches Street."
+  },
+  {
+   "id": "wildflower-l7-l8",
+   "title": "Wildflower plats L-7 and L-8, 38 units",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "Five buildings with 38 homes in Wildflower.",
+   "address": "1287 Sharry Baby Lane",
+   "parcels": [
+    "69:094:1250"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.949419,
+     40.396469
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "wildflower-q1-q2",
+   "title": "Wildflower plats Q-1 and Q-2, 26 units",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "building",
+   "stage": "Under construction, per the city's Dec 8 project list. Opening date not announced.",
+   "summary": "Four buildings with 26 homes in Wildflower.",
+   "address": "1582 W. Viola Lane",
+   "parcels": [
+    "69:079:3050"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.957153,
+     40.396798
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "wildflower-w1-w2",
+   "title": "Wildflower plats W-1 and W-2, 37 units",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "review",
+   "stage": "Application under city staff review, per the city's Dec 8 project list.",
+   "summary": "Six buildings with 37 homes in Wildflower, under city review.",
+   "address": "1917-1937 N. First Love Drive",
+   "parcels": [
+    "69:102:4568"
+   ],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.966037,
+     40.39699
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "fox-hollow-n4",
+   "title": "Fox Hollow N4 plat A, 103 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Plat approved March 2026.",
+   "summary": "103 single-family lots on 17.29 acres, zoned R1-10.",
+   "address": "West Village Pkwy and Swainson Ave",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89,
+     40.304
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed on Swainson Avenue."
+  },
+  {
+   "id": "meadows-north-lake-2",
+   "title": "Meadows at North Lake 2, 19 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Plat approved April 2026.",
+   "summary": "19 homes on 6 acres.",
+   "address": "145 North and 1700 West",
+   "parcels": [],
+   "decides": null,
+   "geometry": null,
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "mt-saratoga-overlook-4a",
+   "title": "Mt. Saratoga Overlook plat 4-A, 15 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Plat approved April 2026.",
+   "summary": "15 homes on 35.48 acres.",
+   "address": "Kings Lane",
+   "parcels": [],
+   "decides": null,
+   "geometry": null,
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "sierra-estates-3i",
+   "title": "Sierra Estates phase 3 plat I, 16 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Plat approved May 2026.",
+   "summary": "16 homes on 3.88 acres, zoned R3-6.",
+   "address": "Bono Blvd and Hills Drive",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.929,
+     40.3712
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed on Bono Blvd."
+  },
+  {
+   "id": "wander-k1",
+   "title": "Wander plat K-1, 73 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Plat approved June 2026.",
+   "summary": "73 homes on 10.12 acres in the Wander community.",
+   "address": "East of Riverside Drive, south of 400 South",
+   "parcels": [],
+   "decides": null,
+   "geometry": null,
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "wander-l1",
+   "title": "Wander plat L-1, 44 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Plat approved June 2026.",
+   "summary": "44 homes on 4.94 acres in the Wander community.",
+   "address": "Riverside Drive and Halls Creek Road",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.906,
+     40.3652
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed on Halls Creek Road."
+  },
+  {
+   "id": "wildflower-k2",
+   "title": "Wildflower plat K-2, 35 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Plat approved January 2026.",
+   "summary": "35 homes on 29.59 acres.",
+   "address": "East of Mountain View Corridor, west of Camp Williams",
+   "parcels": [],
+   "decides": null,
+   "geometry": null,
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "wildflower-o7",
+   "title": "Wildflower plat O-7",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Plat approved April 2026.",
+   "summary": "A 6.39-acre plat in Wildflower.",
+   "address": "West of Mountain View Corridor, north of Wild Blossom Blvd",
+   "parcels": [],
+   "decides": null,
+   "geometry": null,
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "wildflower-y1",
+   "title": "Wildflower plat Y-1, 124 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Plat approved March 2026.",
+   "summary": "124 homes on 15.95 acres.",
+   "address": "W. Wild Blossom Blvd",
+   "parcels": [],
+   "decides": null,
+   "geometry": null,
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "wildflower-y2",
+   "title": "Wildflower plat Y-2, 72 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Plat approved April 2026.",
+   "summary": "72 homes on 9.30 acres.",
+   "address": "Snapdragon Lane",
+   "parcels": [],
+   "decides": null,
+   "geometry": null,
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "beacon-pointe-village-plan-8",
+   "title": "Beacon Pointe village plan 8, 189 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Village plan approved May 2026.",
+   "summary": "A 45.3-acre neighborhood plan with 189 homes.",
+   "address": "Hallmark Drive and Mountain View Corridor",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.947,
+     40.3452
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, placed near the west end of Hallmark Drive."
+  },
+  {
+   "id": "cliff-lake-neighborhood",
+   "title": "Cliff Lake neighborhood, 725 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "approved",
+   "stage": "Neighborhood plan approved January 2024.",
+   "summary": "A 123.82-acre mixed residential and commercial neighborhood plan with 725 homes.",
+   "address": "2900 W. Pioneer Crossing",
+   "parcels": [],
+   "decides": null,
+   "geometry": null,
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "three-canyons",
+   "title": "Three Canyons community plan, 2,950 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "review",
+   "stage": "Community plan under city review since March 2024. The city council has the final say.",
+   "summary": "A 1,210-acre master-planned community with up to 2,950 homes, submitted in March 2024.",
+   "address": "Southwest Saratoga Springs",
+   "parcels": [],
+   "decides": "ss-council",
+   "geometry": null,
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ]
+  },
+  {
+   "id": "west-lake-commons",
+   "title": "West Lake Commons community plan, 186 homes",
+   "city": "Saratoga Springs",
+   "type": "Housing",
+   "status": "review",
+   "stage": "Community plan under city review since April 2026. The city council has the final say.",
+   "summary": "A 41.8-acre plan with 186 homes, submitted in April 2026, at the same intersection as the West Lake Market shopping center. It may be the same land as West Lake Market in an earlier form; we're asking the city.",
+   "address": "W. Pony Express Pkwy and S. Redwood Rd",
+   "parcels": [],
+   "decides": "ss-council",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9205,
+     40.3612
+    ]
+   },
+   "sources": [
+    {
+     "label": "Saratoga Springs active projects list (Dec 8, 2026)",
+     "url": "https://www.saratogasprings-ut.gov/DocumentCenter/View/9855"
+    }
+   ],
+   "location_note": "Approximate, near Pony Express Pkwy and Redwood Rd."
+  },
+  {
+   "id": "lake-mountain-support-services",
+   "title": "School district support services building",
+   "city": "Saratoga Springs",
+   "type": "School",
+   "status": "review",
+   "stage": "Planning commission reviewed it Dec 10. The city council is the land use authority.",
+   "summary": "Lake Mountain School District's plan for a support services building and bus lot on 21.13 acres. The planning commission reviewed the site plan and plat on Dec 10.",
+   "address": "303 W. 400 N.",
+   "parcels": [
+    "66:290:0008"
+   ],
+   "decides": "ss-council",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.923668,
+     40.3683
+    ]
+   },
+   "sources": [
+    {
+     "label": "Planning commission staff report (Dec 10)",
+     "url": "https://www.utah.gov/pmn/files/1527187.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ss-fire-station-3",
+   "title": "Saratoga Springs Fire Station 3",
+   "city": "Saratoga Springs",
+   "type": "Public safety",
+   "status": "building",
+   "stage": "Access road grading underway. Bond hearing held Dec 8.",
+   "summary": "The city's third fire station, at the Public Works site. On Dec 8 the city held a hearing on borrowing up to $25 million for the station, a fire truck and an ambulance, and considered a $1.17 million change order to grade the access roads using free fill from contractors.",
+   "address": "Seaside Drive and Flotsam Way, at Public Works",
+   "parcels": [],
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8945,
+     40.3665
+    ]
+   },
+   "sources": [
+    {
+     "label": "Bond notice",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1122647.html"
+    },
+    {
+     "label": "City council packet, Dec 8",
+     "url": "https://www.utah.gov/pmn/files/1529409.pdf"
+    }
+   ],
+   "location_note": "Approximate, between Seaside Drive and Flotsam Way."
   }
  ]
 }

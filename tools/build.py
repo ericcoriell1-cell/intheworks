@@ -256,15 +256,20 @@ def status_chip(data, st):
 
 def write_project_data(slug, data):
     """Publish the same data the pages use at stable URLs for the future app."""
-    feats = []
+    feats, seen = [], {}
     for p in data["projects"]:
         if not p.get("geometry"):
             continue
+        pin = pin_for(p["geometry"])
+        k = (round(pin[0], 5), round(pin[1], 5))
+        n = seen[k] = seen.get(k, -1) + 1
+        if n:  # several projects at one address: fan the pins out a little so each can be clicked
+            pin = [round(pin[0] + 0.00018 * n, 6), round(pin[1] - 0.00008 * n, 6)]
         feats.append({"type": "Feature", "id": p["id"], "geometry": p["geometry"], "properties": {
             "id": p["id"], "title": p["title"], "city": p["city"], "type": p["type"],
             "status": p["status"], "status_label": data["statuses"][p["status"]]["label"],
             "stage": p["stage"], "url": project_url(slug, p), "approximate": bool(p.get("location_note")),
-            "pin": pin_for(p["geometry"])}})
+            "pin": pin}})
     fc = {"type": "FeatureCollection", "updated": data["updated"], "view": data["view"], "features": feats}
     write(f"data/{slug}/projects.geojson", json.dumps(fc, ensure_ascii=False, separators=(",", ":")))
     pub = dict(data)
@@ -293,7 +298,8 @@ def project_list(slug):
             f'<li data-id="{p["id"]}" data-status="{p["status"]}" data-city="{html.escape(p["city"])}">'
             f'<a href="{project_url(slug, p)}"><span class="dot st-{p["status"]}" aria-hidden="true"></span>'
             f'<div><h3>{html.escape(p["title"])}</h3>'
-            f'<p class="m">{html.escape(p["city"])} · {html.escape(p["type"])} · {html.escape(data["statuses"][p["status"]]["label"])}</p>'
+            f'<p class="m">{html.escape(p["city"])} · {html.escape(p["type"])} · {html.escape(data["statuses"][p["status"]]["label"])}'
+            f'{"" if p.get("geometry") else " · not on the map yet"}</p>'
             f'<p>{html.escape(p["stage"])}</p></div></a></li>')
     upd = __import__("datetime").date.fromisoformat(data["updated"]).strftime("%b %-d, %Y")
     return (f'<div class="pfilters" role="group" aria-label="Filter projects">{chips}{sel}</div>'
@@ -341,6 +347,9 @@ def build_project_pages():
             details.append('<dt>Sources</dt><dd>' + "<br>".join(
                 f'<a href="{html.escape(s["url"])}">{html.escape(s["label"])}</a>' for s in p["sources"]) + '</dd>')
             note = f'<p class="locnote">{html.escape(p["location_note"])}</p>' if p.get("location_note") else ""
+            if not p.get("geometry"):
+                note = ('<div class="pmap small nomap"><p>Not on the map yet. The city hasn\'t published an exact location; '
+                        'we\'ll add it when it does.</p></div>')
             mapdiv = (f'<div class="pmap small" id="map" data-src="/data/{slug}/projects.geojson" data-focus="{p["id"]}" '
                       f'role="region" aria-label="Map of {html.escape(p["title"])}"></div>{note}') if p.get("geometry") else ""
             body = (f'<main class="proj"><div class="wrap">'
@@ -356,7 +365,7 @@ def build_project_pages():
                     f'<dl class="pdl">{"".join(details)}</dl>'
                     f'<p class="updated">Updated {upd}. Spot something wrong? Email '
                     f'<a href="mailto:tips@intheworksnews.com">tips@intheworksnews.com</a>.</p>'
-                    f'</div><div>{mapdiv}'
+                    f'</div><div>{mapdiv or note}'
                     f'<div class="pcta"><p><b>Follow projects like this every Thursday.</b> '
                     f'Free, about 4 minutes, straight from city agendas.</p>'
                     f'<a class="btn dark" href="/{slug}/#subscribe">Get In the Works {loc["name"]}</a></div>'

@@ -76,8 +76,9 @@
     // List: clicking a row shows it on the map (the link still works with modifier keys or without JS).
     list.addEventListener('click', e => {
       const a = e.target.closest('a'); if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
-      e.preventDefault();
       const id = a.parentElement.dataset.id;
+      if (!byId[id]) return; // not mapped yet: open its page
+      e.preventDefault();
       history.replaceState(null, '', '#' + id);
       show(id, true);
       if (window.innerWidth < 900) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
