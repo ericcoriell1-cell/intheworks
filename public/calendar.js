@@ -160,9 +160,9 @@
       const add = '/calendar/0/addfromweb?url=' + encodeURIComponent(url) + '&name=' + encodeURIComponent(doc.name);
       document.getElementById('csub-outlook').href = 'https://outlook.live.com' + add;
       document.getElementById('csub-o365').href = 'https://outlook.office.com' + add;
-      panel.querySelectorAll('.csubgo a').forEach(a => a.classList.toggle('off', none));
+      panel.querySelectorAll('.calapp').forEach(a => a.classList.toggle('off', none));
     };
-    panel.addEventListener('change', update);
+    panel.addEventListener('change', () => { document.getElementById('csub-copied').hidden = true; update(); });
     open.addEventListener('click', () => {
       const show = panel.hidden;
       if (show) { // start from what they're looking at
@@ -174,10 +174,12 @@
       open.setAttribute('aria-expanded', String(show));
       if (show) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
-    document.getElementById('csub-copy').addEventListener('click', e => {
-      const v = document.getElementById('csub-url').value;
+    document.getElementById('csub-copy').addEventListener('click', () => {
+      const v = document.getElementById('csub-url').value, note = document.getElementById('csub-copied');
       if (!v) return;
-      navigator.clipboard.writeText(v).then(() => { e.target.textContent = 'Copied'; setTimeout(() => e.target.textContent = 'Copy', 1800); });
+      const done = () => { note.hidden = false; };
+      if (navigator.clipboard) navigator.clipboard.writeText(v).then(done, () => { note.hidden = false; note.textContent = 'Your browser blocked copying. The link is: ' + v; });
+      else { note.hidden = false; note.textContent = 'The link is: ' + v; }
     });
     update();
   }).catch(() => { /* keep the server-rendered list */ });

@@ -369,3 +369,12 @@ nav a.zn:hover{background:#000;color:#F6C460}
 .pro .zoned .zn-pro{color:var(--ink);font-weight:500;font-size:11px}
 @media(min-width:761px) and (max-width:900px){header nav{flex-wrap:nowrap;gap:0}.logo{white-space:nowrap}nav a:not(.zn){padding:8px 6px;font-size:14px;white-space:nowrap}.menu summary{padding:8px 6px;font-size:14px}header .wrap{gap:10px}}
 .csubother{margin-top:14px}.csubother summary{cursor:pointer;font-size:14px;color:var(--muted);font-weight:600}
+.csubh{font-size:17px;margin:18px 0 0}
+.csub fieldset .fchip input{accent-color:var(--st,var(--green))}
+.csubgo{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:10px}
+.calapp{display:flex;align-items:center;gap:12px;min-height:60px;padding:10px 14px;background:#fff;border:1.5px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;font:600 15px/1.25 Inter,Arial,sans-serif;text-align:left;cursor:pointer}
+.calapp:hover{border-color:var(--green);background:#F4FAF7}
+.calapp:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.calapp svg{flex:none;width:28px;height:28px}
+.calapp small{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:2px}
+.calapp.off{opacity:.4;pointer-events:none}
