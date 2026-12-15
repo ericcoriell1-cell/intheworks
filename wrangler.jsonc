@@ -22,7 +22,7 @@
     "ZONED_ALIASES": "zonedintel.com,www.zonedintel.com",
     // "1" = intheworksnews.com/zoned/* forwards to ZONED_HOST. Turn on only after the
     // zoned. custom domain is added and verified (also set SUBDOMAIN_LIVE in tools/zoned.py).
-    "ZONED_REDIRECT": "0"
+    "ZONED_REDIRECT": "1"
   },
   "observability": { "enabled": true }
 }

@@ -28,7 +28,7 @@ CONTENT = ROOT / "content" / "zoned"
 MAIN = "https://intheworksnews.com"
 # Flip to True once zoned.intheworksnews.com is added as a Custom Domain on the Worker (and set
 # ZONED_REDIRECT in wrangler.jsonc so intheworksnews.com/zoned/* forwards there).
-SUBDOMAIN_LIVE = False
+SUBDOMAIN_LIVE = True
 SITE_URL = "https://zoned.intheworksnews.com" if SUBDOMAIN_LIVE else MAIN + "/zoned"
 HOME_URL = SITE_URL + "/" if SUBDOMAIN_LIVE else "/zoned/"  # used by the free site's ZONED button
 
