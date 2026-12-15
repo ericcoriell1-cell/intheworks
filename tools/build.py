@@ -88,8 +88,11 @@ def header(meta):
         logo += f'<span class="tag">{tag}</span>'
     logo += '</a>'
     links = meta.get("nav") or [["About", "/#about"], ["Zoned", "/#zoned"]]
-    nav = locations_menu() + "".join(f'<a href="{h}">{t}</a>' for t, h in links)
-    nav += f'<a class="cta" href="{meta.get("cta", "/lehi/#subscribe")}">{meta.get("cta_text", 'Subscribe<span class="long"> free</span>')}</a>'
+    # Zoned is the one highlighted nav item, in its own sub-brand style. The free signup
+    # lives in each town page's hero, and signup_band() covers pages without a form.
+    nav = locations_menu() + "".join(
+        f'<a class="zn" href="{h}" aria-label="Zoned, the Pro edition">ZONED<span class="zn-pro">PRO</span></a>'
+        if t == "Zoned" else f'<a href="{h}">{t}</a>' for t, h in links)
     return (f'<header>\n<div class="wrap">\n{logo}\n<nav aria-label="Main">{nav}</nav>\n</div>\n</header>')
 
 
@@ -102,6 +105,16 @@ def footer(meta):
             '<a href="mailto:hello@intheworksnews.com">hello@intheworksnews.com</a>'
             ' &nbsp;·&nbsp; © <span id="yr">2026</span> In the Works</div>\n'
             '</div>\n</footer>')
+
+
+def signup_band(meta, body):
+    """Town pages with no signup form or subscribe button get an obvious one before the footer."""
+    if not meta.get("tag") or "#subscribe" in body or 'id="subscribe"' in body:
+        return ""
+    name = meta["tag"].title()
+    return ('<section class="signup-band" aria-label="Subscribe"><div class="wrap">'
+            f'<p><b>Get In the Works {name} free every Thursday.</b> What\'s opening, building and happening, in a 4-minute email.</p>'
+            f'<a class="btn" href="{meta.get("cta", "/lehi/#subscribe")}">Subscribe free</a></div></section>')
 
 
 def page(meta, body):
@@ -136,7 +149,7 @@ def page(meta, body):
 {header(meta)}
 
 {body.strip()}
-
+{signup_band(meta, body)}
 {footer(meta)}
 
 <script src="/site.js"></script>
