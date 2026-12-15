@@ -293,11 +293,54 @@ def item_html(i):
                     for p in i.get("projects") or [])
     links = [f'<a href="{html.escape(l["url"].split("intheworksnews.com", 1)[-1])}">{html.escape(l["label"])}</a>'
              for l in i.get("links") or [] if not l["label"] == "Project details"]
-    links.append(f'<a href="{html.escape(i["ics"].split("intheworksnews.com", 1)[-1])}">Add to calendar</a>')
+    links.append(addcal_html(i))
     summ = f'<p>{html.escape(i["summary"])}</p>' if i.get("summary") else ""
     return (f'<li class="citem cc-{cat}" data-id="{i["id"]}" data-cats="{" ".join(i["categories"])}" data-town="{i["town"]}"'
             f'{" data-series=" + chr(34) + i["series"] + chr(34) if i.get("series") else ""}>'
             f'<span class="ct">{when}</span><div><div class="ctags">{tags}</div>'
             f'<h4>{html.escape(i["title"])}</h4><p class="m">{meta}</p>{summ}'
             f'{("<p class=" + chr(34) + "cprojs" + chr(34) + ">" + projs + "</p>") if projs else ""}'
-            f'<p class="clinks">{" · ".join(links)}</p></div></li>')
+            f'<div class="clinks">{" · ".join(links)}</div></div></li>')
+
+
+# ---------- one-item "Add to calendar" chooser ----------
+def _rel(u):
+    return (u or "").split("intheworksnews.com", 1)[-1] if (u or "").startswith("https://intheworksnews.com") else u
+
+
+def add_links(i):
+    """Google, Outlook (personal + work) and .ics links for one item. Mirrors addLinks() in public/calendar.js."""
+    from urllib.parse import urlencode, quote
+    details = _description(i)
+    if i["all_day"]:
+        d0 = dt.date.fromisoformat(i["start"][:10])
+        d1 = (dt.date.fromisoformat(i["end"][:10]) if i.get("end") else d0) + dt.timedelta(days=1)
+        g_dates = f"{d0.strftime('%Y%m%d')}/{d1.strftime('%Y%m%d')}"
+        o_start, o_end = d0.isoformat(), d1.isoformat()
+    else:
+        s = dt.datetime.strptime(i["start_utc"], "%Y%m%dT%H%M%SZ")
+        e = dt.datetime.strptime(i["end_utc"], "%Y%m%dT%H%M%SZ") if i.get("end_utc") else s + dt.timedelta(hours=1)
+        g_dates = f"{i['start_utc']}/{e.strftime('%Y%m%dT%H%M%SZ')}"
+        o_start, o_end = s.strftime("%Y-%m-%dT%H:%M:%SZ"), e.strftime("%Y-%m-%dT%H:%M:%SZ")
+    g = "https://calendar.google.com/calendar/render?" + urlencode(
+        {"action": "TEMPLATE", "text": i["title"], "dates": g_dates, "details": details, "location": i.get("location") or ""},
+        quote_via=quote)
+    o_q = urlencode({"path": "/calendar/action/compose", "rru": "addevent", "subject": i["title"],
+                     "startdt": o_start, "enddt": o_end, "allday": "true" if i["all_day"] else "false",
+                     "location": i.get("location") or "", "body": details}, quote_via=quote)
+    return {"google": g,
+            "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?" + o_q,
+            "office": "https://outlook.office.com/calendar/0/deeplink/compose?" + o_q,
+            "ics": _rel(i["ics"])}
+
+
+def addcal_html(i, label="Add to calendar", cls=""):
+    """A small menu: pick Google, Apple (or other) or Outlook. Plain HTML, works without JavaScript."""
+    L = add_links(i)
+    e = html.escape
+    return (f'<details class="addcal {cls}"><summary>{e(label)}</summary><div class="addcal-menu">'
+            f'<a href="{e(L["google"])}" target="_blank" rel="noopener">Google Calendar</a>'
+            f'<a href="{e(L["ics"])}">Apple Calendar<small>or other apps (.ics file)</small></a>'
+            f'<a href="{e(L["outlook"])}" target="_blank" rel="noopener">Outlook.com</a>'
+            f'<a href="{e(L["office"])}" target="_blank" rel="noopener">Outlook (work or school)</a>'
+            f'</div></details>')

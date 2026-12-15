@@ -43,11 +43,47 @@
       const meta = [i.city, i.location].filter(Boolean).map(esc).join(' · ');
       const projs = (i.projects || []).map(p => `<a class="cproj" href="${esc(rel(p.url))}">${esc(p.title)} →</a>`).join('');
       const links = (i.links || []).filter(l => l.label !== 'Project details').map(l => `<a href="${esc(rel(l.url))}">${esc(l.label)}</a>`);
-      links.push(`<a href="${esc(rel(i.ics))}">Add to calendar</a>`);
+      links.push(addcalHtml(i));
       return `<li class="citem cc-${i.categories[0]}"><span class="ct">${i.all_day ? 'All day' : esc(i.time_text || '')}</span><div>` +
         `<div class="ctags">${tags}</div><h4>${esc(i.title)}</h4><p class="m">${meta}</p>` +
         (i.summary ? `<p>${esc(i.summary)}</p>` : '') + (more ? `<p class="crep">${more}</p>` : '') +
-        (projs ? `<p class="cprojs">${projs}</p>` : '') + `<p class="clinks">${links.join(' · ')}</p></div></li>`;
+        (projs ? `<p class="cprojs">${projs}</p>` : '') + `<div class="clinks">${links.join(' · ')}</div></div></li>`;
+    };
+
+    // One-item "Add to calendar" menu. Mirrors add_links() in tools/corridor_calendar.py.
+    const description = i => {
+      const p = [];
+      if (i.time_text) p.push(i.time_text + '.');
+      if (i.summary) p.push(i.summary);
+      (i.projects || []).forEach(x => p.push(`Project: ${x.title} ${x.url}`));
+      (i.links || []).forEach(l => p.push(`${l.label}: ${l.url}`));
+      if (i.categories.includes('meetings') && !i.confirmed) p.push('Date follows the regular schedule; confirm when the agenda posts.');
+      return p.join(' ');
+    };
+    const q = o => Object.entries(o).map(([k, v]) => k + '=' + encodeURIComponent(v)).join('&');
+    const ymd = s => s.slice(0, 10).replace(/-/g, '');
+    const plusDay = s => { const d = new Date(s.slice(0, 10) + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10); };
+    const addcalHtml = i => {
+      let gd, os, oe;
+      if (i.all_day) {
+        const end = plusDay(i.end || i.start);
+        gd = `${ymd(i.start)}/${ymd(end)}`; os = i.start.slice(0, 10); oe = end;
+      } else {
+        const p = s => new Date(Date.UTC(+s.slice(0, 4), +s.slice(4, 6) - 1, +s.slice(6, 8), +s.slice(9, 11), +s.slice(11, 13)));
+        const s = p(i.start_utc), e = i.end_utc ? p(i.end_utc) : new Date(s.getTime() + 3600e3);
+        const z = d => d.toISOString().replace(/\.\d{3}Z$/, 'Z');
+        gd = `${i.start_utc}/${z(e).replace(/[-:]/g, '')}`; os = z(s); oe = z(e);
+      }
+      const d = description(i), loc = i.location || '';
+      const g = 'https://calendar.google.com/calendar/render?' + q({ action: 'TEMPLATE', text: i.title, dates: gd, details: d, location: loc });
+      const oq = q({ path: '/calendar/action/compose', rru: 'addevent', subject: i.title, startdt: os, enddt: oe,
+        allday: i.all_day ? 'true' : 'false', location: loc, body: d });
+      return `<details class="addcal"><summary>Add to calendar</summary><div class="addcal-menu">` +
+        `<a href="${esc(g)}" target="_blank" rel="noopener">Google Calendar</a>` +
+        `<a href="${esc(rel(i.ics))}">Apple Calendar<small>or other apps (.ics file)</small></a>` +
+        `<a href="${esc('https://outlook.live.com/calendar/0/deeplink/compose?' + oq)}" target="_blank" rel="noopener">Outlook.com</a>` +
+        `<a href="${esc('https://outlook.office.com/calendar/0/deeplink/compose?' + oq)}" target="_blank" rel="noopener">Outlook (work or school)</a>` +
+        `</div></details>`;
     };
 
     // Repeating events (same series) show once, at their next date, with the other dates listed.

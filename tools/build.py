@@ -224,9 +224,9 @@ def meetings_table(slug):
             '<span class="ok">On the adopted schedule</span>' if m.get("confirmed") else
             '<span class="tbc">Regular schedule; confirm when the agenda posts</span>')
         hi = f'<small>{html.escape(m["highlights"])}</small>' if m.get("highlights") else ""
-        status += f' · <a class="cal" href="{meeting_ics_path(slug, m)}">Add to calendar</a>'
+        status += " · " + meeting_addcal(slug, m)
         rows.append(f'<li><span class="d">{day.strftime("%a, %b %-d")}<br><b>{html.escape(m["time"])}</b></span>'
-                    f'<div><h3>{html.escape(m["city"])} {html.escape(m["body"])}</h3>{hi}<p>{status}</p></div></li>')
+                    f'<div><h3>{html.escape(m["city"])} {html.escape(m["body"])}</h3>{hi}<div class="mstat">{status}</div></div></li>')
     upd = dt.date.fromisoformat(data["updated"]).strftime("%b %-d, %Y")
     return f'<ul class="meetings">{"".join(rows)}</ul><p class="updated">Updated {upd}. Agendas are posted at least 24 hours ahead, usually several days, on the <a href="https://www.utah.gov/pmn/">Utah Public Notice Website</a>.</p>'
 
@@ -400,7 +400,7 @@ def build_project_pages():
                 nm = next_meeting(slug, d["city"], body_name)
                 if nm:
                     when = dt.date.fromisoformat(nm["date"]).strftime("%a, %b %-d")
-                    acts.append(f'<a class="btn small" href="{meeting_ics_path(slug, nm)}">Add {when} meeting to calendar</a>')
+                    acts.append(meeting_addcal(slug, nm, f"Add {when} meeting to calendar", "btnlike"))
                 if d.get("email"):
                     q = up.urlencode({"subject": f'Public comment: {p["title"]}',
                                       "body": f'Regarding: {p["title"]} ({p["address"]}, {p["city"]})\n\n'
@@ -493,6 +493,15 @@ CITY_HALLS = {"Lehi": "Lehi City Hall, 131 N. 100 E., Lehi, UT",
 
 def _slug(t):
     return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+
+
+def meeting_addcal(slug, m, label="Add to calendar", cls=""):
+    """Google / Apple / Outlook chooser for a meeting, from the corridor calendar (plain .ics link as a fallback)."""
+    mid = f"m-{m['date']}-{_slug(m['city'])}-{_slug(m['body'])}"
+    it = next((i for i in calendar_doc(slug)["items"] if i["id"] == mid), None)
+    if not it:
+        return f'<a class="cal" href="{meeting_ics_path(slug, m)}">{html.escape(label)}</a>'
+    return ccal.addcal_html(it, label, cls)
 
 
 def meeting_ics_path(slug, m):
