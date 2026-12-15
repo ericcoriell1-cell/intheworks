@@ -1,0 +1,52 @@
+{
+  "draw": 1,
+  "recordsTotal": 68,
+  "recordsFiltered": 68,
+  "data": [
+    {
+      "ProjectId": "e1f670d0-5d20-41a1-8ae3-6d60e1e1069c",
+      "ProjectNumber": "TABS2027008138",
+      "DataVersionId": 900001,
+      "ProjectName": "CLH | Royse City",
+      "ProjectStatus": 3008,
+      "ProjectCreatedOn": "2026-12-15T15:20:50.727",
+      "FacilityName": "Children's Lighthouse",
+      "City": 1513,
+      "County": 2043,
+      "TypeOfWork": 9001,
+      "EstimatedCost": 3500000.0000,
+      "EstimatedStartDate": "2027-02-01T00:00:00",
+      "EstimatedEndDate": "2027-10-31T00:00:00"
+    },
+    {
+      "ProjectId": "a729bd4f-4f86-4ffd-b571-8d777f5c98e3",
+      "ProjectNumber": "TABS2027008123",
+      "DataVersionId": 900001,
+      "ProjectName": "AutoZone #11097",
+      "ProjectStatus": 3008,
+      "ProjectCreatedOn": "2026-12-15T12:52:09.607",
+      "FacilityName": "AutoZone Parts, Inc",
+      "City": 1362,
+      "County": 2043,
+      "TypeOfWork": 9002,
+      "EstimatedCost": 549148.0000,
+      "EstimatedStartDate": "2027-07-02T00:00:00",
+      "EstimatedEndDate": "2027-09-02T00:00:00"
+    },
+    {
+      "ProjectId": "462c3907-a640-4e37-a7ac-fff593ede04f",
+      "ProjectNumber": "TABS2027008114",
+      "DataVersionId": 900001,
+      "ProjectName": "Jupiter Mobil Addition",
+      "ProjectStatus": 3008,
+      "ProjectCreatedOn": "2026-12-15T12:22:29.413",
+      "FacilityName": "Jupiter Mobil Addition",
+      "City": 1362,
+      "County": 2043,
+      "TypeOfWork": 9001,
+      "EstimatedCost": 500000.0000,
+      "EstimatedStartDate": "2027-01-07T00:00:00",
+      "EstimatedEndDate": "2029-01-10T00:00:00"
+    }
+  ]
+}

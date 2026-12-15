@@ -45,6 +45,7 @@ pooler). Cron times are UTC; `0 12 * * 1` is Monday 5 AM Mountain.
 | Service | Config | Runs |
 | --- | --- | --- |
 | ut-notices | `railway/ut-notices.json` | Utah PMN, Mondays 5 AM MT |
+| tx-state | `railway/tx-state.json` | Texas statewide layer (TDLR TABS, sales tax permits, TABC applications), Mondays 5 AM MT, ~10 min |
 | health | `railway/health.json` | daily 8 AM MT; fails (and Railway emails) if a source needs a look |
 
 More services are added as each collector is ported (ut-events, ut-permits, in-docs, in-events,
