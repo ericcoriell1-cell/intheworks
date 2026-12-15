@@ -1,0 +1,26 @@
+<!--{"out": "lehi/map/index.html",
+ "title": "Development map: what's being built in Lehi, Saratoga Springs and Eagle Mountain · In the Works",
+ "og_title": "What's being built in Lehi, Saratoga Springs and Eagle Mountain",
+ "description": "A free map of the biggest projects in the Lehi corridor: new stores, restaurants, roads and rezonings, where each one stands, and how to weigh in. Updated every Thursday.",
+ "tag": "LEHI", "home": "/lehi/", "footer": "Lehi · Saratoga Springs · Eagle Mountain, Utah",
+ "nav": [["Past issues", "/lehi/issues/"], ["Have your say", "/lehi/meetings/"], ["Zoned", "/lehi/#zoned"]],
+ "cta": "/lehi/#subscribe", "noindex": true,
+ "head": "<link rel=\"stylesheet\" href=\"/vendor/maplibre-gl-5.24.1/maplibre-gl.css\">\n<script defer src=\"/vendor/maplibre-gl-5.24.1/maplibre-gl.js\"></script>\n<script defer src=\"/map.js\"></script>\n"}-->
+<main class="mappage">
+<section class="map-hero" aria-labelledby="h-map">
+<div class="wrap">
+<p class="crumbs"><a href="/lehi/">In the Works Lehi</a> › Development map</p>
+<h1 id="h-map">What's being built near you.</h1>
+<p class="intro">The biggest projects in Lehi, Saratoga Springs and Eagle Mountain, in plain English: what's planned, where it stands, and who decides next. Tap a project for details and how to weigh in.</p>
+</div>
+</section>
+<section class="map-band" aria-label="Development map and project list">
+<div class="mapgrid">
+<div class="pmap" id="map" data-src="/data/lehi/projects.geojson" role="region" aria-label="Map of projects"></div>
+<div class="side">
+{{projects:lehi}}
+<p class="fine2">This free map covers major projects from city agendas, staff reports and public notices. Pins marked approximate show the general area. Want every site plan, permit and rezoning with applicant details? That's <a href="/lehi/#zoned">Zoned</a>.</p>
+</div>
+</div>
+</section>
+</main>

@@ -1,0 +1,104 @@
+/* In the Works development map. Reads /data/<corridor>/projects.geojson (shared with the future app).
+   Basemap: OpenFreeMap (free, no key). Library: MapLibre GL (vendored in /vendor). */
+(() => {
+  const el = document.getElementById('map');
+  if (!el) return;
+  const COLORS = { review: '#D2601A', approved: '#2B6CB0', building: '#0F5C45', done: '#6B7280' };
+  const focus = el.dataset.focus || '';
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const list = document.getElementById('plist');
+  const fail = msg => { el.classList.add('nomap'); el.innerHTML = '<p>' + msg + '</p>'; };
+  if (!window.maplibregl) return fail('The map could not load in this browser. The project list still works.');
+
+  fetch(el.dataset.src).then(r => r.json()).then(fc => {
+    const pins = { type: 'FeatureCollection', features: fc.features.map(f => ({
+      type: 'Feature', id: f.id, properties: f.properties, geometry: { type: 'Point', coordinates: f.properties.pin } })) };
+    const color = ['match', ['get', 'status'], ...Object.entries(COLORS).flat(), '#333'];
+    let map;
+    try {
+      map = new maplibregl.Map({
+        container: el, style: 'https://tiles.openfreemap.org/styles/positron',
+        center: fc.view.center, zoom: fc.view.zoom, attributionControl: { compact: true },
+        cooperativeGestures: !!focus
+      });
+    } catch (e) { return fail('The map could not load in this browser. The project list still works.'); }
+    new ResizeObserver(() => map.resize()).observe(el);
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+    const popup = new maplibregl.Popup({ closeButton: true, maxWidth: '300px', offset: 10 });
+    const byId = Object.fromEntries(fc.features.map(f => [f.id, f]));
+
+    const bounds = f => {
+      const b = new maplibregl.LngLatBounds();
+      const walk = c => typeof c[0] === 'number' ? b.extend(c) : c.forEach(walk);
+      walk(f.geometry.coordinates); return b;
+    };
+    const show = (id, fly) => {
+      const f = byId[id]; if (!f) return;
+      const p = f.properties;
+      if (fly) map.fitBounds(bounds(f), { padding: 80, maxZoom: f.geometry.type === 'Point' ? 15 : 16.5, duration: 600 });
+      if (focus) return;
+      popup.setLngLat(p.pin).setHTML(
+        '<span class="chip st-' + esc(p.status) + '">' + esc(p.status_label) + '</span>' +
+        '<h3>' + esc(p.title) + '</h3><p class="m">' + esc(p.city) + ' · ' + esc(p.type) + (p.approximate ? ' · approximate location' : '') + '</p>' +
+        '<p>' + esc(p.stage) + '</p><a href="' + esc(p.url) + '">Details and how to weigh in →</a>').addTo(map);
+      if (list) list.querySelectorAll('li').forEach(li => li.classList.toggle('on', li.dataset.id === id));
+    };
+
+    map.on('load', () => {
+      map.addSource('shapes', { type: 'geojson', data: fc });
+      map.addSource('pins', { type: 'geojson', data: pins });
+      const notFocus = focus ? ['!=', ['get', 'id'], focus] : ['==', 1, 0];
+      const op = (a, b) => focus ? ['case', notFocus, b, a] : a;
+      map.addLayer({ id: 'fill', type: 'fill', source: 'shapes', filter: ['==', ['geometry-type'], 'Polygon'],
+        paint: { 'fill-color': color, 'fill-opacity': op(0.3, 0.12) } });
+      map.addLayer({ id: 'outline', type: 'line', source: 'shapes', filter: ['==', ['geometry-type'], 'Polygon'],
+        paint: { 'line-color': color, 'line-width': 2, 'line-opacity': op(1, 0.4) } });
+      map.addLayer({ id: 'road', type: 'line', source: 'shapes', filter: ['==', ['geometry-type'], 'LineString'],
+        layout: { 'line-cap': 'round' }, paint: { 'line-color': color, 'line-width': 6, 'line-opacity': op(0.85, 0.35) } });
+      map.addLayer({ id: 'pin', type: 'circle', source: 'pins',
+        paint: { 'circle-color': color, 'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 6, 14, 9],
+                 'circle-stroke-color': '#fff', 'circle-stroke-width': 2, 'circle-opacity': op(1, 0.45), 'circle-stroke-opacity': op(1, 0.45) } });
+      ['pin', 'fill', 'road'].forEach(l => {
+        map.on('click', l, e => {
+          const id = e.features[0].properties.id;
+          if (focus && id !== focus) { location.href = byId[id].properties.url; return; }
+          show(id, false);
+        });
+        map.on('mouseenter', l, () => map.getCanvas().style.cursor = 'pointer');
+        map.on('mouseleave', l, () => map.getCanvas().style.cursor = '');
+      });
+      if (focus) { const f = byId[focus]; if (f) map.fitBounds(bounds(f), { padding: 60, maxZoom: f.geometry.type === 'Point' ? 14 : 16, duration: 0 }); }
+      else if (location.hash.length > 1 && byId[decodeURIComponent(location.hash.slice(1))]) show(decodeURIComponent(location.hash.slice(1)), true);
+      else { const all = new maplibregl.LngLatBounds(); fc.features.forEach(f => all.extend(bounds(f))); map.fitBounds(all, { padding: 40, duration: 0 }); }
+    });
+
+    if (!list) return;
+    // List: clicking a row shows it on the map (the link still works with modifier keys or without JS).
+    list.addEventListener('click', e => {
+      const a = e.target.closest('a'); if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      const id = a.parentElement.dataset.id;
+      history.replaceState(null, '', '#' + id);
+      show(id, true);
+      if (window.innerWidth < 900) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    window.addEventListener('hashchange', () => show(decodeURIComponent(location.hash.slice(1)), true));
+    // Filters
+    const boxes = [...document.querySelectorAll('.pfilters input')];
+    const city = document.getElementById('pcity');
+    const apply = () => {
+      const on = boxes.filter(b => b.checked).map(b => b.value), c = city ? city.value : '';
+      list.querySelectorAll('li').forEach(li => li.hidden = !(on.includes(li.dataset.status) && (!c || li.dataset.city === c)));
+      const filt = ['all', ['in', ['get', 'status'], ['literal', on]]].concat(c ? [['==', ['get', 'city'], c]] : []);
+      if (map.getLayer('pin')) {
+        map.setFilter('pin', filt);
+        map.setFilter('fill', ['all', ['==', ['geometry-type'], 'Polygon'], filt]);
+        map.setFilter('outline', ['all', ['==', ['geometry-type'], 'Polygon'], filt]);
+        map.setFilter('road', ['all', ['==', ['geometry-type'], 'LineString'], filt]);
+      }
+      popup.remove();
+    };
+    boxes.forEach(b => b.addEventListener('change', apply));
+    if (city) city.addEventListener('change', apply);
+  }).catch(() => fail('The map could not load right now. The project list still works.'));
+})();

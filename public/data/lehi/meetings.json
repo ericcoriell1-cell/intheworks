@@ -1,0 +1,21 @@
+{
+ "updated": "2026-12-14",
+ "note": "Refresh weekly with the issue. 'confirmed' = on an adopted 2027 schedule or a posted agenda; otherwise the date follows the body's regular schedule.",
+ "meetings": [
+  {"date": "2026-12-15", "time": "4 PM work session · 7 PM meeting", "city": "Eagle Mountain", "body": "City Council", "confirmed": true,
+   "agenda": "https://www.utah.gov/pmn/sitemap/notice/1130251.html",
+   "highlights": "Vote on adding about 240 acres to the Stadion data center agreement; storm water master plan hearing; power plant zoning rules; water rights code"},
+  {"date": "2027-01-05", "time": "6 PM", "city": "Saratoga Springs", "body": "City Council", "confirmed": true},
+  {"date": "2027-01-05", "time": "4 PM work session · 7 PM meeting", "city": "Eagle Mountain", "body": "City Council", "confirmed": true},
+  {"date": "2027-01-12", "time": "7 PM", "city": "Lehi", "body": "City Council", "confirmed": false},
+  {"date": "2027-01-12", "time": "5:30 PM · hearings 6:30 PM", "city": "Eagle Mountain", "body": "Planning Commission", "confirmed": false},
+  {"date": "2027-01-14", "time": "7 PM", "city": "Lehi", "body": "Planning Commission", "confirmed": false},
+  {"date": "2027-01-14", "time": "6 PM", "city": "Saratoga Springs", "body": "Planning Commission", "confirmed": false},
+  {"date": "2027-01-19", "time": "6 PM", "city": "Saratoga Springs", "body": "City Council", "confirmed": true},
+  {"date": "2027-01-19", "time": "4 PM work session · 7 PM meeting", "city": "Eagle Mountain", "body": "City Council", "confirmed": true},
+  {"date": "2027-01-26", "time": "7 PM", "city": "Lehi", "body": "City Council", "confirmed": false},
+  {"date": "2027-01-26", "time": "5:30 PM · hearings 6:30 PM", "city": "Eagle Mountain", "body": "Planning Commission", "confirmed": false},
+  {"date": "2027-01-28", "time": "7 PM", "city": "Lehi", "body": "Planning Commission", "confirmed": false},
+  {"date": "2027-01-28", "time": "6 PM", "city": "Saratoga Springs", "body": "Planning Commission", "confirmed": false}
+ ]
+}

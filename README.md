@@ -11,6 +11,12 @@ deploys every push to `main`.
 - `tools/publish_issue.py`: adds a sent issue to the archive (see its docstring).
 - `public/`: what gets served. Generated HTML is committed, so Cloudflare needs no build step.
   `site.css`, `site.js`, `og.png` are edited by hand.
+- `content/<location>/projects.json`: the free development map (major projects only). `build.py`
+  writes the map's list, one page per project at `/<location>/projects/<id>/`, and the app-ready
+  data at `/data/<location>/projects.json` + `projects.geojson` (+ `meetings.json`).
+  Map = `public/map.js` + vendored MapLibre GL 5.24.1 (`public/vendor/`) on OpenFreeMap tiles
+  (free, no API key). `LOCATIONS[...]["map"]`: "preview" (unlisted, noindex) or "live" (in nav).
+  Parcel outlines come from UGRC's free Utah parcel layer (Parcels_Utah FeatureServer).
 - `src/worker.js`: runs only for `/api/*`. `POST /api/request` saves "request your city"
   votes to the D1 database `intheworks` (created automatically on first deploy).
 
@@ -20,7 +26,7 @@ deploys every push to `main`.
 
 ## Roadmap (agreed with Eric, Dec 2026)
 1. **Done:** brand home, Locations, /lehi, issue archive, request-your-city, Have your say (meetings).
-2. **Phase 2 (Feb 2027):** project tracker pages + interactive development map per corridor
+2. **Phase 2 (moved up to Dec 2026):** project tracker pages + interactive development map per corridor
    (parcel outlines, popups with details, next hearing and how to comment).
 3. **Phase 3:** Zoned members area: searchable rezonings/permits/transfers, CSV export.
 4. **Later:** phone app.

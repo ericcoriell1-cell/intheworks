@@ -36,6 +36,8 @@ LOCATIONS = [
         "towns": "Lehi · Saratoga Springs · Eagle Mountain",
         "footer": "Lehi · Saratoga Springs · Eagle Mountain, Utah",
         "status": "live",
+        # Development map: "preview" = built but unlisted + noindex; "live" = linked; None = no map yet.
+        "map": "preview",
         "blurb": "Utah County's fastest-growing corridor, from Thanksgiving Point to the Pony Express.",
     },
     {
@@ -208,9 +210,169 @@ def meetings_table(slug):
     return f'<ul class="meetings">{"".join(rows)}</ul><p class="updated">Updated {upd}. Agendas are posted at least 24 hours ahead, usually several days, on the <a href="https://www.utah.gov/pmn/">Utah Public Notice Website</a>.</p>'
 
 
+# ---------- development map + project pages ----------
+STATUS_ORDER = ["review", "approved", "building", "done"]
+MAP_HEAD = ('<link rel="stylesheet" href="/vendor/maplibre-gl-5.24.1/maplibre-gl.css">\n'
+            '<script defer src="/vendor/maplibre-gl-5.24.1/maplibre-gl.js"></script>\n'
+            '<script defer src="/map.js"></script>\n')
+
+
+def load_projects(slug):
+    f = CONTENT / slug / "projects.json"
+    return json.loads(f.read_text()) if f.exists() else None
+
+
+def _coords(geom):
+    t, c = geom["type"], geom["coordinates"]
+    if t == "Point":
+        return [c]
+    if t in ("LineString", "MultiPoint"):
+        return c
+    if t == "Polygon":
+        return c[0]
+    if t == "MultiPolygon":
+        return [p for poly in c for p in poly[0]]
+    raise ValueError(t)
+
+
+def pin_for(geom):
+    """A representative point: the point itself, the middle vertex of a line, or the bbox centre."""
+    pts = _coords(geom)
+    if geom["type"] == "Point":
+        return pts[0]
+    if geom["type"] == "LineString":
+        return pts[len(pts) // 2]
+    xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+    return [round((min(xs) + max(xs)) / 2, 6), round((min(ys) + max(ys)) / 2, 6)]
+
+
+def project_url(slug, p):
+    return f"/{slug}/projects/{p['id']}/"
+
+
+def status_chip(data, st):
+    return f'<span class="chip st-{st}">{html.escape(data["statuses"][st]["label"])}</span>'
+
+
+def write_project_data(slug, data):
+    """Publish the same data the pages use at stable URLs for the future app."""
+    feats = []
+    for p in data["projects"]:
+        if not p.get("geometry"):
+            continue
+        feats.append({"type": "Feature", "id": p["id"], "geometry": p["geometry"], "properties": {
+            "id": p["id"], "title": p["title"], "city": p["city"], "type": p["type"],
+            "status": p["status"], "status_label": data["statuses"][p["status"]]["label"],
+            "stage": p["stage"], "url": project_url(slug, p), "approximate": bool(p.get("location_note")),
+            "pin": pin_for(p["geometry"])}})
+    fc = {"type": "FeatureCollection", "updated": data["updated"], "view": data["view"], "features": feats}
+    write(f"data/{slug}/projects.geojson", json.dumps(fc, ensure_ascii=False, separators=(",", ":")))
+    pub = dict(data)
+    pub["projects"] = [dict(p, url=BASE_URL + project_url(slug, p)) for p in data["projects"]]
+    write(f"data/{slug}/projects.json", json.dumps(pub, ensure_ascii=False, indent=1))
+    mt = CONTENT / slug / "meetings.json"
+    if mt.exists():
+        write(f"data/{slug}/meetings.json", mt.read_text(encoding="utf-8"))
+
+
+def project_list(slug):
+    """Server-rendered list beside the map (works without JavaScript)."""
+    data = load_projects(slug)
+    items = sorted(data["projects"], key=lambda p: (STATUS_ORDER.index(p["status"]), p["city"], p["title"]))
+    counts = {st: sum(1 for p in items if p["status"] == st) for st in STATUS_ORDER}
+    chips = "".join(
+        f'<label class="fchip st-{st}"><input type="checkbox" value="{st}" checked> '
+        f'{html.escape(data["statuses"][st]["label"])} <b>{counts[st]}</b></label>'
+        for st in STATUS_ORDER if counts[st])
+    cities = sorted({p["city"] for p in items})
+    sel = ('<select id="pcity" aria-label="Filter by city"><option value="">All towns</option>' +
+           "".join(f'<option>{html.escape(c)}</option>' for c in cities) + '</select>')
+    rows = []
+    for p in items:
+        rows.append(
+            f'<li data-id="{p["id"]}" data-status="{p["status"]}" data-city="{html.escape(p["city"])}">'
+            f'<a href="{project_url(slug, p)}"><span class="dot st-{p["status"]}" aria-hidden="true"></span>'
+            f'<div><h3>{html.escape(p["title"])}</h3>'
+            f'<p class="m">{html.escape(p["city"])} · {html.escape(p["type"])} · {html.escape(data["statuses"][p["status"]]["label"])}</p>'
+            f'<p>{html.escape(p["stage"])}</p></div></a></li>')
+    upd = __import__("datetime").date.fromisoformat(data["updated"]).strftime("%b %-d, %Y")
+    return (f'<div class="pfilters" role="group" aria-label="Filter projects">{chips}{sel}</div>'
+            f'<ul class="plist" id="plist">{"".join(rows)}</ul>'
+            f'<p class="updated">Updated {upd}, with each Thursday issue.</p>')
+
+
+def parcel_link(pid):
+    digits = pid.replace(":", "")
+    if not re.fullmatch(r"\d{9}", digits):
+        return html.escape(pid)
+    return f'<a href="https://www.utahcounty.gov/LandRecords/Property.asp?av_serial={digits}">{html.escape(pid)}</a>'
+
+
+def build_project_pages():
+    import datetime as dt
+    for loc in LOCATIONS:
+        data = load_projects(loc["slug"])
+        if not data or not loc.get("map"):
+            continue
+        slug = loc["slug"]
+        write_project_data(slug, data)
+        noindex = loc["map"] != "live"
+        nav = [["Map", f"/{slug}/map/"], ["Past issues", f"/{slug}/issues/"], ["Have your say", f"/{slug}/meetings/"], ["Zoned", f"/{slug}/#zoned"]]
+        if noindex:
+            nav = nav[1:]
+        upd = dt.date.fromisoformat(data["updated"]).strftime("%b %-d, %Y")
+        for p in data["projects"]:
+            d = data["deciders"].get(p.get("decides") or "")
+            if d:
+                extra = f' <a href="{html.escape(d["link"])}">Agendas and comment form</a>' if d.get("link") else ""
+                say = (f'<div class="say-box"><p class="sec" style="color:#7A5410">Who decides and how to weigh in</p>'
+                       f'<h2>{html.escape(d["body"])}</h2>'
+                       f'<p><b>Next meetings:</b> {html.escape(d["next"])}, {html.escape(d["where"])}. '
+                       f'Check the agenda to see if this item is on it.</p>'
+                       f'<p><b>To comment:</b> {html.escape(d["comment"])}{extra}</p>'
+                       f'<p class="fine2">More on meetings and contacts: <a href="/{slug}/meetings/">Have your say</a></p></div>')
+            else:
+                say = ('<div class="say-box quiet"><p><b>No public vote ahead.</b> This one is in staff review, '
+                       'permitting or construction. We\'ll update this page when something changes.</p></div>')
+            details = [f'<dt>Where</dt><dd>{html.escape(p["address"])}, {html.escape(p["city"])}</dd>',
+                       f'<dt>Type</dt><dd>{html.escape(p["type"])}</dd>']
+            if p.get("parcels"):
+                details.append('<dt>Parcels</dt><dd>' + ", ".join(parcel_link(x) for x in p["parcels"]) + '</dd>')
+            details.append('<dt>Sources</dt><dd>' + "<br>".join(
+                f'<a href="{html.escape(s["url"])}">{html.escape(s["label"])}</a>' for s in p["sources"]) + '</dd>')
+            note = f'<p class="locnote">{html.escape(p["location_note"])}</p>' if p.get("location_note") else ""
+            mapdiv = (f'<div class="pmap small" id="map" data-src="/data/{slug}/projects.geojson" data-focus="{p["id"]}" '
+                      f'role="region" aria-label="Map of {html.escape(p["title"])}"></div>{note}') if p.get("geometry") else ""
+            body = (f'<main class="proj"><div class="wrap">'
+                    f'<p class="crumbs"><a href="/{slug}/">In the Works {loc["name"]}</a> › '
+                    f'<a href="/{slug}/map/#{p["id"]}">Development map</a> › {html.escape(p["title"])}</p>'
+                    f'<div class="pgrid"><div>'
+                    f'{status_chip(data, p["status"])}'
+                    f'<h1>{html.escape(p["title"])}</h1>'
+                    f'<p class="where">{html.escape(p["address"])}, {html.escape(p["city"])}</p>'
+                    f'<p class="stage"><b>Where it stands:</b> {html.escape(p["stage"])}</p>'
+                    f'<p class="sum">{html.escape(p["summary"])}</p>'
+                    f'{say}'
+                    f'<dl class="pdl">{"".join(details)}</dl>'
+                    f'<p class="updated">Updated {upd}. Spot something wrong? Email '
+                    f'<a href="mailto:tips@intheworksnews.com">tips@intheworksnews.com</a>.</p>'
+                    f'</div><div>{mapdiv}'
+                    f'<div class="pcta"><p><b>Follow projects like this every Thursday.</b> '
+                    f'Free, about 4 minutes, straight from city agendas.</p>'
+                    f'<a class="btn dark" href="/{slug}/#subscribe">Get In the Works {loc["name"]}</a></div>'
+                    f'</div></div></div></main>')
+            meta = {"out": f'{slug}/projects/{p["id"]}/index.html',
+                    "title": f'{p["title"]}, {p["city"]} · In the Works {loc["name"]}',
+                    "description": f'{p["stage"]} {p["summary"]}'[:300],
+                    "tag": loc["tag"], "home": f"/{slug}/", "footer": loc["footer"], "nav": nav,
+                    "cta": f"/{slug}/#subscribe", "head": MAP_HEAD, "noindex": noindex}
+            write(meta["out"], page(meta, body))
+
+
 def expand(body):
     """Fill {{placeholders}} used by page files."""
     body = body.replace("{{location_cards}}", location_cards())
+    body = re.sub(r"\{\{projects:([a-z-]+)\}\}", lambda m: project_list(m.group(1)), body)
     body = re.sub(r"\{\{meetings:([a-z-]+)\}\}", lambda m: meetings_table(m.group(1)), body)
     body = re.sub(r"\{\{issues:([a-z-]+)(?::(\d+))?\}\}",
                   lambda m: issue_list(m.group(1), int(m.group(2)) if m.group(2) else None), body)
@@ -256,3 +418,4 @@ def build_issue_pages():
 if __name__ == "__main__":
     build_pages()
     build_issue_pages()
+    build_project_pages()
