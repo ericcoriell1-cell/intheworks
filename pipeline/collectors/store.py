@@ -66,6 +66,7 @@ class PostgresStore:
     def __init__(self, dsn: str | None = None):
         import psycopg
         self.conn = psycopg.connect(dsn or os.environ["DATABASE_URL"], autocommit=True)
+        self.conn.execute("set search_path = public, extensions")  # PostGIS, wherever it is installed
 
     def source(self, source_id):
         row = self.conn.execute("select config, status from ops.sources where source_id = %s", (source_id,)).fetchone()
@@ -113,7 +114,7 @@ class PostgresStore:
             geom_sql = ""
             if "geom" in extras and extras["geom"]:
                 lon, lat = extras["geom"]
-                geom_sql = f", geom = extensions.st_setsrid(extensions.st_makepoint({float(lon)}, {float(lat)}), 4326)"
+                geom_sql = f", geom = st_setsrid(st_makepoint({float(lon)}, {float(lat)}), 4326)"
             if row:
                 sets = ", ".join(f"{c} = %s" for c in cols)
                 self.conn.execute(f"update raw.{rec.table} set {sets}{geom_sql} where id = %s", (*cols.values(), row[0]))

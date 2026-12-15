@@ -17,6 +17,7 @@ MIGRATIONS = sorted((pathlib.Path(__file__).resolve().parents[2] / "supabase" / 
 def db():
     import psycopg
     conn = psycopg.connect(DSN, autocommit=True)
+    conn.execute("set search_path = public, extensions")
     conn.execute("drop schema if exists ops, raw, registry cascade")
     conn.execute("drop view if exists public.pub_projects, public.pub_coverage")
     for m in MIGRATIONS:

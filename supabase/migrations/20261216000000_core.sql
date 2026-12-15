@@ -6,6 +6,9 @@
 create schema if not exists extensions;   -- already present on Supabase
 create extension if not exists postgis with schema extensions;
 create extension if not exists pg_trgm with schema extensions;
+-- PostGIS may live in 'extensions' (Supabase default) or 'public' (if enabled earlier), so names are
+-- left unqualified and resolved through the search path.
+set search_path = public, extensions;
 
 create schema if not exists ops;
 create schema if not exists raw;
@@ -128,8 +131,8 @@ begin
   end loop;
 end $$;
 
-alter table raw.permits add column geom extensions.geometry(Point, 4326);
-alter table raw.filings add column geom extensions.geometry(Point, 4326);    -- NOIs, FAA, air permits
+alter table raw.permits add column geom geometry(Point, 4326);
+alter table raw.filings add column geom geometry(Point, 4326);    -- NOIs, FAA, air permits
 alter table raw.recordings add column parcel_no text;
 alter table raw.sales add column parcel_no text;
 
@@ -159,8 +162,8 @@ create table registry.sites (
   state           text,
   county          text,
   precision       text,
-  anchor_pt       extensions.geometry(Point, 4326),
-  geom            extensions.geometry(MultiPolygon, 4326),
+  anchor_pt       geometry(Point, 4326),
+  geom            geometry(MultiPolygon, 4326),
   note            text,
   geo             json,                          -- census codes (json keeps key order for exact export): state, county, cousub, place, cbsa, csa, zcta, tract
   place_geoid     text generated always as (geo->>'place') stored,
@@ -205,7 +208,7 @@ create table registry.projects (
   cycle_key       text not null,                 -- 'app:<jurisdiction>:<number>' or 'seen:<date>'
   application_no  text,
   scope           text not null default '',
-  geom            extensions.geometry(Geometry, 4326),   -- own shape for roads and linear projects only
+  geom            geometry(Geometry, 4326),   -- own shape for roads and linear projects only
   first_seen      date,
   last_seen       date,
   reviewed        boolean not null default false,
@@ -350,7 +353,7 @@ select p.corridor,
          'decides', p.decides, 'location_note', p.location_note, 'first_issue', p.first_issue,
          'site', p.site_id, 'cycle_key', p.cycle_key, 'application_no', p.application_no,
          'scope', p.scope, 'first_seen', p.first_seen, 'last_seen', p.last_seen, 'reviewed', p.reviewed,
-         'geometry', extensions.st_asgeojson(coalesce(p.geom, s.geom, s.anchor_pt))::jsonb,
+         'geometry', st_asgeojson(coalesce(p.geom, s.geom, s.anchor_pt))::jsonb,
          'milestones', (select jsonb_agg(jsonb_strip_nulls(jsonb_build_object('date', m.date, 'kind', m.kind, 'label', m.label, 'body', m.body)) || m.extra
                                          order by m.ord, m.date)
                         from registry.milestones m where m.project_id = p.project_id)

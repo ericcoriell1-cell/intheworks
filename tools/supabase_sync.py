@@ -35,7 +35,9 @@ CORRIDOR_FILES = ("meetings", "sponsors")  # hand-edited content kept whole
 
 def connect():
     import psycopg
-    return psycopg.connect(os.environ["DATABASE_URL"])
+    conn = psycopg.connect(os.environ["DATABASE_URL"], autocommit=True)  # load() runs in its own transaction
+    conn.execute("set search_path = public, extensions")  # PostGIS functions, wherever it is installed
+    return conn
 
 
 def read_json(path):
@@ -73,7 +75,7 @@ def load(conn, content=CONTENT):
             conn.execute(
                 """insert into registry.sites (site_id, state, county, precision, anchor_pt, note, geo, ord)
                    values (%s, %s, %s, %s, case when %s::float8 is null then null
-                           else extensions.st_setsrid(extensions.st_makepoint(%s, %s), 4326) end, %s, %s, %s)""",
+                           else st_setsrid(st_makepoint(%s, %s), 4326) end, %s, %s, %s)""",
                 (s["id"], s.get("state"), s.get("county"), s.get("precision"), pt and pt[0], pt and pt[0], pt and pt[1],
                  s.get("note"), JS(s["geo"]) if "geo" in s else None, i))
             for j, p in enumerate(s.get("parcels", [])):
@@ -109,7 +111,7 @@ def load(conn, content=CONTENT):
                     f"""insert into registry.projects (corridor, {', '.join(cols)}, geom, extra, ord)
                         values (%s, {', '.join(['%s'] * len(cols))},
                                 case when %s::text is null then null
-                                     else extensions.st_setsrid(extensions.st_geomfromgeojson(%s), 4326) end, %s, %s)""",
+                                     else st_setsrid(st_geomfromgeojson(%s), 4326) end, %s, %s)""",
                     (corridor, *[v if v is not None or c != "scope" else "" for c, v in cols.items()],
                      own and json.dumps(own), own and json.dumps(own), J(extra), i))
                 if p.get("site"):
@@ -167,7 +169,7 @@ def export(conn, out=CONTENT):
 
     sites = []
     for sid, state, county, prec, lon, lat, note, geo in conn.execute(
-            """select site_id, state, county, precision, extensions.st_x(anchor_pt), extensions.st_y(anchor_pt), note, geo
+            """select site_id, state, county, precision, st_x(anchor_pt), st_y(anchor_pt), note, geo
                from registry.sites order by ord, site_id"""):
         parcels = [{k: v for k, v in (("parcel_no", pn), ("first_seen", fs.isoformat()), ("partial", part)) if v is not None}
                    for pn, fs, part in conn.execute(
@@ -201,8 +203,8 @@ def export(conn, out=CONTENT):
             "select corridor, data from registry.corridor_files where file = 'projects.meta' order by corridor").fetchall():
         projects = []
         for row in conn.execute(
-                f"""select {', '.join(PROJECT_COLS.values())}, extensions.st_asgeojson(p.geom, 15)::jsonb,
-                           extensions.st_asgeojson(s.anchor_pt, 15)::jsonb, p.extra
+                f"""select {', '.join(PROJECT_COLS.values())}, st_asgeojson(p.geom, 15)::jsonb,
+                           st_asgeojson(s.anchor_pt, 15)::jsonb, p.extra
                     from registry.projects p left join registry.sites s using (site_id)
                     where corridor = %s order by p.ord, project_id""", (corridor,)).fetchall():
             *vals, own, pin, extra = row
