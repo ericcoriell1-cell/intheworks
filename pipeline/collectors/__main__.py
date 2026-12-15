@@ -57,6 +57,9 @@ def main(argv=None):
                order by 1""", (a.days,)).fetchall()
         bad = 0
         for sid, sstatus, rstatus, at, seen, failed in rows:
+            if sid not in SOURCES:   # in the catalog, collector not built yet: listed, not counted
+                print(f"{sid:32} source={sstatus:8} not built yet")
+                continue
             flag = "" if rstatus in ("ok",) else "  <-- check"
             bad += bool(flag)
             print(f"{sid:32} source={sstatus:8} last_run={rstatus or 'none':8} {at or '':32} seen={seen} failed={failed}{flag}")
