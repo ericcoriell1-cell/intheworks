@@ -23,8 +23,8 @@
         {"what": "Finished subdivisions (bond releases)", "from": "City council consent agendas", "cadence": "Weekly", "status": "live"},
         {"what": "Commercial project status list", "from": "Saratoga Springs commercial project report (RAP sheet)", "cadence": "Each time the city updates it", "status": "live"},
         {"what": "Parcel numbers and outlines", "from": "Utah County land records and the state's UGRC parcel layer", "cadence": "On every item", "status": "live"},
-        {"what": "Commercial building permits", "from": "Records requests filed with all three cities, Dec 14, 2026", "cadence": "Monthly batches once filled", "status": "requested"},
-        {"what": "Property transfers", "from": "County recorder filings. Utah is a non-disclosure state, so sale prices are not public", "cadence": "Monthly", "status": "planned"}
+        {"what": "Commercial building permits", "from": "Records requests filed with all three cities, Dec 14, 2026", "cadence": "Added as city records arrive", "status": "requested"},
+        {"what": "Property transfers", "from": "County recorder filings. Utah is a non-disclosure state, so sale prices are not public", "cadence": "Added when available", "status": "planned"}
       ]
     },
     {
@@ -46,7 +46,7 @@
         {"what": "Site plans, plats, rezonings, variances", "from": "City and town council, plan commission and BZA agendas and staff reports", "cadence": "Weekly", "status": "planned"},
         {"what": "River Ridge land sales and new tenants", "from": "River Ridge Development Authority board packets", "cadence": "Monthly", "status": "planned"},
         {"what": "Property transfers, with sale prices", "from": "Indiana sales disclosure filings (STATS Indiana)", "cadence": "Weekly, about 2 to 3 weeks behind", "status": "planned"},
-        {"what": "Commercial building permits", "from": "Public records requests filed with all three cities, Dec 14, 2026", "cadence": "Monthly batches once filled", "status": "requested"}
+        {"what": "Commercial building permits", "from": "Public records requests filed with all three cities, Dec 14, 2026", "cadence": "Added as city records arrive", "status": "requested"}
       ]
     }
   ]

@@ -63,13 +63,13 @@
     {
      "what": "Commercial building permits",
      "from": "Records requests filed with all three cities, Dec 14, 2026",
-     "cadence": "Monthly batches once filled",
+     "cadence": "Added as city records arrive",
      "status": "requested"
     },
     {
      "what": "Property transfers",
      "from": "County recorder filings. Utah is a non-disclosure state, so sale prices are not public",
-     "cadence": "Monthly",
+     "cadence": "Added when available",
      "status": "planned"
     }
    ]
@@ -119,7 +119,7 @@
     {
      "what": "Commercial building permits",
      "from": "Public records requests filed with all three cities, Dec 14, 2026",
-     "cadence": "Monthly batches once filled",
+     "cadence": "Added as city records arrive",
      "status": "requested"
     }
    ]

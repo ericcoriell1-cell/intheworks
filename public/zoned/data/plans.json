@@ -17,7 +17,7 @@
     "The Monday Zoned issue for your corridor",
     "Every site plan, plat, rezoning and public contract, with address, applicant and hearing date",
     "Map and county parcel links on every item",
-    "Monthly commercial permits and property transfers, as records arrive"
+    "Every project tracked from first concept plan to final approval"
    ]
   },
   {
@@ -31,8 +31,8 @@
    "for": "Estimators, brokers and business developers who act on leads.",
    "features": [
     "Everything in Brief, for 2 people",
+    "Commercial permits and property transfers, added as city records arrive",
     "Same-day alerts when a rezoning or site plan hits an agenda",
-    "Permit alerts as each monthly batch comes in",
     "Download every week as a spreadsheet (CSV)",
     "Extra seats $49/month each"
    ]
