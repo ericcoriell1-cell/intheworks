@@ -418,8 +418,10 @@ def write_meeting_ics(slug):
     if not f.exists():
         return
     tz, utc = ZoneInfo("America/Denver"), dt.timezone.utc
-    stamp = dt.datetime.now(utc).strftime("%Y%m%dT%H%M%SZ")
-    for m in json.loads(f.read_text())["meetings"]:
+    data = json.loads(f.read_text())
+    # DTSTAMP from the data's "updated" date so rebuilds don't churn the files
+    stamp = (data.get("updated") or dt.date.today().isoformat()).replace("-", "") + "T000000Z"
+    for m in data["meetings"]:
         day = dt.date.fromisoformat(m["date"])
         if day < dt.date.today():
             continue
