@@ -44,7 +44,7 @@
 <div class="wrap" style="display:block">
 <div class="csubcard">
 <h2 id="h-csub">Subscribe in your calendar app</h2>
-<p>Pick what you want. Your calendar app checks back on its own, so new meetings and events appear without you doing anything. You can change it anytime by subscribing again.</p>
+<p>Pick what you want, then tap your calendar. It opens your calendar's own "add calendar" screen (sign in or pick your account if it asks), and you approve it there. After that, new meetings and events show up on their own.</p>
 <div class="csubgrid">
 <fieldset><legend>What to include</legend><div id="csub-cats"></div></fieldset>
 <fieldset><legend>Towns</legend><div id="csub-towns"></div></fieldset>
@@ -52,10 +52,12 @@
 <div class="csubgo">
 <a class="btn small" id="csub-google" href="#" target="_blank" rel="noopener">Google Calendar</a>
 <a class="btn small ghost2" id="csub-apple" href="#">Apple Calendar</a>
-<a class="btn small ghost2" id="csub-outlook" href="#" target="_blank" rel="noopener">Outlook</a>
+<a class="btn small ghost2" id="csub-outlook" href="#" target="_blank" rel="noopener">Outlook.com</a>
+<a class="btn small ghost2" id="csub-o365" href="#" target="_blank" rel="noopener">Outlook (work or school)</a>
 </div>
-<p class="fine2">Other apps: copy this address and use “subscribe” or “add calendar from URL”.</p>
-<div class="csuburl"><input id="csub-url" readonly aria-label="Calendar feed address"><button type="button" class="btn small ghost2" id="csub-copy">Copy</button></div>
+<details class="csubother"><summary>Using a different calendar app?</summary>
+<p class="fine2">Copy this address and paste it where your app says “subscribe” or “add calendar from URL”.</p>
+<div class="csuburl"><input id="csub-url" readonly aria-label="Calendar feed address"><button type="button" class="btn small ghost2" id="csub-copy">Copy</button></div></details>
 <p class="fine2">Google can take up to a day to pull in new dates; Apple and Outlook usually update within a few hours.</p>
 </div>
 </div>

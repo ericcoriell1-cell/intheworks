@@ -157,8 +157,9 @@
       document.getElementById('csub-url').value = none ? '' : url;
       document.getElementById('csub-google').href = 'https://calendar.google.com/calendar/render?cid=' + encodeURIComponent(webcal);
       document.getElementById('csub-apple').href = webcal;
-      document.getElementById('csub-outlook').href = 'https://outlook.live.com/calendar/0/addfromweb?url=' +
-        encodeURIComponent(url) + '&name=' + encodeURIComponent(doc.name);
+      const add = '/calendar/0/addfromweb?url=' + encodeURIComponent(url) + '&name=' + encodeURIComponent(doc.name);
+      document.getElementById('csub-outlook').href = 'https://outlook.live.com' + add;
+      document.getElementById('csub-o365').href = 'https://outlook.office.com' + add;
       panel.querySelectorAll('.csubgo a').forEach(a => a.classList.toggle('off', none));
     };
     panel.addEventListener('change', update);

@@ -368,3 +368,4 @@ nav a.zn:hover{background:#000;color:#F6C460}
 .maphead .btn.small{margin-top:10px}
 .pro .zoned .zn-pro{color:var(--ink);font-weight:500;font-size:11px}
 @media(min-width:761px) and (max-width:900px){header nav{flex-wrap:nowrap;gap:0}.logo{white-space:nowrap}nav a:not(.zn){padding:8px 6px;font-size:14px;white-space:nowrap}.menu summary{padding:8px 6px;font-size:14px}header .wrap{gap:10px}}
+.csubother{margin-top:14px}.csubother summary{cursor:pointer;font-size:14px;color:var(--muted);font-weight:600}
