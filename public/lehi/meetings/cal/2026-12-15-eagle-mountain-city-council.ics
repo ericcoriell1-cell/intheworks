@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-15-eagle-mountain-city-council@intheworksnews.com
+DTSTAMP:20261215T040517Z
+DTSTART:20261215T230000Z
+DTEND:20261216T040000Z
+SUMMARY:Eagle Mountain City Council
+LOCATION:Eagle Mountain City Hall\, 1650 E. Stagecoach Run\, Eagle Mountai
+ n\, UT
+DESCRIPTION:4 PM work session · 7 PM meeting. Open to the public. On the 
+ agenda: Vote on adding about 240 acres to the Stadion data center agreeme
+ nt\; storm water master plan hearing\; power plant zoning rules\; water r
+ ights code. Agenda: https://www.utah.gov/pmn/sitemap/notice/1130251.html 
+ Meetings and how to comment: https://intheworksnews.com/lehi/meetings/
+URL:https://www.utah.gov/pmn/sitemap/notice/1130251.html
+END:VEVENT
+END:VCALENDAR

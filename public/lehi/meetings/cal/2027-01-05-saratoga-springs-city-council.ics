@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-05-saratoga-springs-city-council@intheworksnews.com
+DTSTAMP:20261215T040517Z
+DTSTART:20270106T010000Z
+DTEND:20270106T030000Z
+SUMMARY:Saratoga Springs City Council
+LOCATION:Saratoga Springs City Hall\, 319 S. Saratoga Road\, Saratoga Spri
+ ngs\, UT
+DESCRIPTION:6 PM. Open to the public. Meetings and how to comment: https:/
+ /intheworksnews.com/lehi/meetings/
+URL:https://intheworksnews.com/lehi/meetings/
+END:VEVENT
+END:VCALENDAR

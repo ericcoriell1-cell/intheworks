@@ -204,6 +204,7 @@ def meetings_table(slug):
             '<span class="ok">On the adopted schedule</span>' if m.get("confirmed") else
             '<span class="tbc">Regular schedule; confirm when the agenda posts</span>')
         hi = f'<small>{html.escape(m["highlights"])}</small>' if m.get("highlights") else ""
+        status += f' · <a class="cal" href="{meeting_ics_path(slug, m)}">Add to calendar</a>'
         rows.append(f'<li><span class="d">{day.strftime("%a, %b %-d")}<br><b>{html.escape(m["time"])}</b></span>'
                     f'<div><h3>{html.escape(m["city"])} {html.escape(m["body"])}</h3>{hi}<p>{status}</p></div></li>')
     upd = dt.date.fromisoformat(data["updated"]).strftime("%b %-d, %Y")
@@ -331,11 +332,24 @@ def build_project_pages():
             d = data["deciders"].get(p.get("decides") or "")
             if d:
                 extra = f' <a href="{html.escape(d["link"])}">Agendas and comment form</a>' if d.get("link") else ""
+                import urllib.parse as up
+                acts = []
+                body_name = d["body"].replace(d["city"] + " ", "")
+                nm = next_meeting(slug, d["city"], body_name)
+                if nm:
+                    when = dt.date.fromisoformat(nm["date"]).strftime("%a, %b %-d")
+                    acts.append(f'<a class="btn small" href="{meeting_ics_path(slug, nm)}">Add {when} meeting to calendar</a>')
+                if d.get("email"):
+                    q = up.urlencode({"subject": f'Public comment: {p["title"]}',
+                                      "body": f'Regarding: {p["title"]} ({p["address"]}, {p["city"]})\n\n'
+                                              f'[Your comment]\n\nName:\nAddress or neighborhood:\n'}, quote_via=up.quote)
+                    acts.append(f'<a class="btn small ghost2" href="mailto:{d["email"]}?{q}">Email the {html.escape(body_name.lower())}</a>')
+                actions = f'<div class="acts">{"".join(acts)}</div>' if acts else ""
                 say = (f'<div class="say-box"><p class="sec" style="color:#7A5410">Who decides and how to weigh in</p>'
                        f'<h2>{html.escape(d["body"])}</h2>'
                        f'<p><b>Next meetings:</b> {html.escape(d["next"])}, {html.escape(d["where"])}. '
                        f'Check the agenda to see if this item is on it.</p>'
-                       f'<p><b>To comment:</b> {html.escape(d["comment"])}{extra}</p>'
+                       f'<p><b>To comment:</b> {html.escape(d["comment"])}{extra}</p>{actions}'
                        f'<p class="fine2">More on meetings and contacts: <a href="/{slug}/meetings/">Have your say</a></p></div>')
             else:
                 say = ('<div class="say-box quiet"><p><b>No public vote ahead.</b> This one is in staff review, '
@@ -378,9 +392,118 @@ def build_project_pages():
             write(meta["out"], page(meta, body))
 
 
+# ---------- calendar files (.ics) for public meetings ----------
+CITY_HALLS = {"Lehi": "Lehi City Hall, 131 N. 100 E., Lehi, UT",
+              "Saratoga Springs": "Saratoga Springs City Hall, 319 S. Saratoga Road, Saratoga Springs, UT",
+              "Eagle Mountain": "Eagle Mountain City Hall, 1650 E. Stagecoach Run, Eagle Mountain, UT"}
+
+
+def _slug(t):
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+
+
+def meeting_ics_path(slug, m):
+    return f"/{slug}/meetings/cal/{m['date']}-{_slug(m['city'])}-{_slug(m['body'])}.ics"
+
+
+def _ics_escape(t):
+    return t.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def write_meeting_ics(slug):
+    """One .ics per upcoming meeting, times converted to UTC so every calendar app reads them the same."""
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    f = CONTENT / slug / "meetings.json"
+    if not f.exists():
+        return
+    tz, utc = ZoneInfo("America/Denver"), dt.timezone.utc
+    stamp = dt.datetime.now(utc).strftime("%Y%m%dT%H%M%SZ")
+    for m in json.loads(f.read_text())["meetings"]:
+        day = dt.date.fromisoformat(m["date"])
+        if day < dt.date.today():
+            continue
+        times = [(int(h) % 12 + (12 if ap == "PM" else 0), int(mm or 0))
+                 for h, mm, ap in re.findall(r"(\d{1,2})(?::(\d\d))?\s*(AM|PM)", m["time"])]
+        if not times:
+            continue
+        start = dt.datetime.combine(day, dt.time(*times[0]), tz)
+        end = dt.datetime.combine(day, dt.time(*times[-1]), tz) + dt.timedelta(hours=2)
+        desc = f"{m['time']}. Open to the public."
+        if m.get("highlights"):
+            desc += f" On the agenda: {m['highlights']}."
+        if m.get("agenda"):
+            desc += f" Agenda: {m['agenda']}"
+        elif not m.get("confirmed"):
+            desc += " Date follows the regular schedule; confirm when the agenda posts."
+        desc += f" Meetings and how to comment: {BASE_URL}/{slug}/meetings/"
+        lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//In the Works//Meetings//EN", "CALSCALE:GREGORIAN",
+                 "METHOD:PUBLISH", "BEGIN:VEVENT",
+                 f"UID:{m['date']}-{_slug(m['city'])}-{_slug(m['body'])}@intheworksnews.com",
+                 f"DTSTAMP:{stamp}",
+                 f"DTSTART:{start.astimezone(utc).strftime('%Y%m%dT%H%M%SZ')}",
+                 f"DTEND:{end.astimezone(utc).strftime('%Y%m%dT%H%M%SZ')}",
+                 f"SUMMARY:{_ics_escape(m['city'] + ' ' + m['body'])}",
+                 f"LOCATION:{_ics_escape(CITY_HALLS.get(m['city'], m['city']))}",
+                 f"DESCRIPTION:{_ics_escape(desc)}",
+                 f"URL:{m.get('agenda') or BASE_URL + '/' + slug + '/meetings/'}",
+                 "END:VEVENT", "END:VCALENDAR"]
+        folded = []
+        for ln in lines:  # RFC 5545: fold lines longer than 75 octets
+            b = ln.encode()
+            while len(b) > 74:
+                cut = 74
+                while (b[cut] & 0xC0) == 0x80:
+                    cut -= 1
+                folded.append(b[:cut].decode()); b = b" " + b[cut:]
+            folded.append(b.decode())
+        write(meeting_ics_path(slug, m).lstrip("/"), "\r\n".join(folded) + "\r\n")
+
+
+def next_meeting(slug, city, body):
+    import datetime as dt
+    f = CONTENT / slug / "meetings.json"
+    if not f.exists():
+        return None
+    up = [m for m in json.loads(f.read_text())["meetings"]
+          if m["city"] == city and m["body"] == body and dt.date.fromisoformat(m["date"]) >= dt.date.today()]
+    return min(up, key=lambda m: m["date"]) if up else None
+
+
+# ---------- local sponsors directory ----------
+def sponsors_section(slug):
+    """'Local sponsors' band for a town page. Hidden when empty unless empty_state is true."""
+    import datetime as dt
+    f = CONTENT / slug / "sponsors.json"
+    if not f.exists():
+        return ""
+    data = json.loads(f.read_text())
+    today = dt.date.today().isoformat()
+    active = [s for s in data["sponsors"] if s.get("start", "") <= today <= s.get("end", "9999")]
+    write(f"data/{slug}/sponsors.json", json.dumps({"sponsors": active}, ensure_ascii=False, indent=1))
+    if not active and not data.get("empty_state"):
+        return ""
+    cards = "".join(
+        f'<a class="spon" href="{html.escape(s["url"])}" rel="sponsored noopener" target="_blank">'
+        f'<span class="lbl">Sponsor</span><h3>{html.escape(s["name"])}</h3>'
+        + (f'<p>{html.escape(s["blurb"])}</p>' if s.get("blurb") else "")
+        + (f'<p class="offer">{html.escape(s["offer"])}</p>' if s.get("offer") else "")
+        + '</a>' for s in active)
+    if not active:
+        cards = ('<div class="spon ask"><h3>Your business here</h3><p>Founding sponsor spots are open: two per town, '
+                 'with a locked-in rate. Sponsors appear in every Thursday issue and are listed here for the length of '
+                 'their sponsorship.</p><a href="mailto:sponsor@intheworksnews.com">sponsor@intheworksnews.com</a></div>')
+    return ('<section id="sponsors" class="sponsors" aria-labelledby="h-spon"><div class="wrap" style="display:block">'
+            '<p class="kicker">Local sponsors</p><h2 id="h-spon">The businesses that keep this free.</h2>'
+            '<p class="intro">In the Works is free for residents because these local businesses sponsor it. '
+            'Sponsors never pick or shape our coverage.</p>'
+            f'<div class="spons">{cards}</div></div></section>')
+
+
 def expand(body):
     """Fill {{placeholders}} used by page files."""
     body = body.replace("{{location_cards}}", location_cards())
+    body = re.sub(r"\{\{sponsors:([a-z-]+)\}\}", lambda m: sponsors_section(m.group(1)), body)
     body = re.sub(r"\{\{projects:([a-z-]+)\}\}", lambda m: project_list(m.group(1)), body)
     body = re.sub(r"\{\{meetings:([a-z-]+)\}\}", lambda m: meetings_table(m.group(1)), body)
     body = re.sub(r"\{\{issues:([a-z-]+)(?::(\d+))?\}\}",
@@ -428,3 +551,5 @@ if __name__ == "__main__":
     build_pages()
     build_issue_pages()
     build_project_pages()
+    for loc in LOCATIONS:
+        write_meeting_ics(loc["slug"])

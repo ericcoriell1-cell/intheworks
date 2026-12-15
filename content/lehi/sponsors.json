@@ -1,0 +1,5 @@
+{
+ "note": "Active local sponsors shown on /lehi/ (and at /data/lehi/sponsors.json). Add one object per sponsor for the length of their contract: name, url, offer (one line), blurb (optional, one sentence), start and end (YYYY-MM-DD). Entries past 'end' drop off at build. Links get rel=\"sponsored\". No political or conflict-of-interest sponsors.",
+ "empty_state": true,
+ "sponsors": []
+}

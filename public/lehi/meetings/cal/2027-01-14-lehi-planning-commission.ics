@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-lehi-planning-commission@intheworksnews.com
+DTSTAMP:20261215T040517Z
+DTSTART:20270115T020000Z
+DTEND:20270115T040000Z
+SUMMARY:Lehi Planning Commission
+LOCATION:Lehi City Hall\, 131 N. 100 E.\, Lehi\, UT
+DESCRIPTION:7 PM. Open to the public. Date follows the regular schedule\; 
+ confirm when the agenda posts. Meetings and how to comment: https://inthe
+ worksnews.com/lehi/meetings/
+URL:https://intheworksnews.com/lehi/meetings/
+END:VEVENT
+END:VCALENDAR
