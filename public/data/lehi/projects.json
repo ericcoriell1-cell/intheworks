@@ -82,6 +82,14 @@
    "scope": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
+   "milestones": [
+    {
+     "date": "2026-12-10",
+     "kind": "hearing",
+     "label": "Planning commission hearing",
+     "body": "Planning Commission"
+    }
+   ],
    "parcels": [
     "58:039:0042"
    ],
@@ -552,6 +560,14 @@
    "scope": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
+   "milestones": [
+    {
+     "date": "2026-12-10",
+     "kind": "review",
+     "label": "Planning commission review",
+     "body": "Planning Commission"
+    }
+   ],
    "parcels": [
     "66:931:0610"
    ],
@@ -606,6 +622,14 @@
    "scope": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "kind": "vote",
+     "label": "City council consideration",
+     "body": "City Council"
+    }
+   ],
    "parcels": [],
    "sources": [
     {
@@ -696,6 +720,14 @@
    "scope": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "kind": "agenda",
+     "label": "Funding agreements on the city council agenda",
+     "body": "City Council"
+    }
+   ],
    "parcels": [],
    "sources": [
     {
@@ -748,6 +780,14 @@
    "scope": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
+   "milestones": [
+    {
+     "date": "2026-12-10",
+     "kind": "hearing",
+     "label": "Planning commission hearing",
+     "body": "Planning Commission"
+    }
+   ],
    "parcels": [],
    "sources": [
     {
@@ -846,6 +886,14 @@
    "scope": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-15",
+   "milestones": [
+    {
+     "date": "2026-12-15",
+     "kind": "vote",
+     "label": "City council vote on adding about 240 acres",
+     "body": "City Council"
+    }
+   ],
    "parcels": [
     "59:068:0004",
     "59:068:0005",
@@ -3618,6 +3666,14 @@
    "scope": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
+   "milestones": [
+    {
+     "date": "2026-12-10",
+     "kind": "review",
+     "label": "Planning commission review of site plan and plat",
+     "body": "Planning Commission"
+    }
+   ],
    "parcels": [
     "66:290:0008"
    ],
@@ -3671,6 +3727,13 @@
    "scope": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "kind": "hearing",
+     "label": "Hearing on borrowing up to $25 million for the station"
+    }
+   ],
    "parcels": [],
    "sources": [
     {

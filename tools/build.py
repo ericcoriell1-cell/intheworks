@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import registry  # noqa: E402  project IDs, sites, sources, aliases (see tools/registry.py)
+import corridor_calendar as ccal  # noqa: E402  merged calendar: meetings + project milestones + events
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = ROOT / "site" / "pages"
@@ -42,6 +43,8 @@ LOCATIONS = [
         "status": "live",
         # Development map: "preview" = built but unlisted + noindex; "live" = linked; None = no map yet.
         "map": "live",
+        # Calendar page /<slug>/calendar/: "preview" = built but unlisted + noindex; "live" = linked.
+        "calendar": "preview",
         "blurb": "Utah County's fastest-growing corridor, from Thanksgiving Point to the Pony Express.",
     },
     {
@@ -579,11 +582,38 @@ def sponsors_section(slug):
             f'<div class="spons">{cards}</div></div></section>')
 
 
+# ---------- corridor calendar ----------
+CAL = {}
+
+
+def calendar_doc(slug):
+    """Merged calendar for a corridor, built once per run; writes the JSON, the full .ics and one-item .ics files."""
+    if slug in CAL:
+        return CAL[slug]
+    import datetime as dt
+    loc = next(l for l in LOCATIONS if l["slug"] == slug)
+    data = load_projects(slug)
+    items = ccal.build_items(CONTENT, slug, BASE_URL, data["projects"] if data else [])
+    sources = [CONTENT / slug / n for n in ("meetings.json", "events.json")]
+    dates = [json.loads(f.read_text()).get("updated") for f in sources if f.exists()] + ([data["updated"]] if data else [])
+    updated = max(d for d in dates if d) if any(dates) else dt.date.today().isoformat()
+    doc = ccal.calendar_doc(slug, loc["name"], items, BASE_URL, updated)
+    write(f"data/{slug}/calendar.json", json.dumps(doc, ensure_ascii=False, indent=1))
+    write(f"data/{slug}/calendar.ics", ccal.ics(doc["name"], items, updated))
+    import shutil
+    shutil.rmtree(OUT / slug / "calendar" / "i", ignore_errors=True)  # items that left the window
+    for i in items:
+        write(f"{slug}/calendar/i/{i['id']}.ics", ccal.ics(doc["name"], [i], updated))
+    CAL[slug] = doc
+    return doc
+
+
 def expand(body):
     """Fill {{placeholders}} used by page files."""
     body = body.replace("{{location_cards}}", location_cards())
     body = re.sub(r"\{\{sponsors:([a-z-]+)\}\}", lambda m: sponsors_section(m.group(1)), body)
     body = re.sub(r"\{\{projects:([a-z-]+)\}\}", lambda m: project_list(m.group(1)), body)
+    body = re.sub(r"\{\{calendar:([a-z-]+)\}\}", lambda m: ccal.page_html(calendar_doc(m.group(1)), m.group(1)), body)
     body = re.sub(r"\{\{meetings:([a-z-]+)\}\}", lambda m: meetings_table(m.group(1)), body)
     body = re.sub(r"\{\{issues:([a-z-]+)(?::(\d+))?\}\}",
                   lambda m: issue_list(m.group(1), int(m.group(2)) if m.group(2) else None), body)

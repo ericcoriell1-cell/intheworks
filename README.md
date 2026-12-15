@@ -97,6 +97,26 @@ empty until the business-entity enrichment (Utah Division of Corporations, India
 
 Follow-ups: data audit schedule; hosted PostGIS when permit records arrive.
 
+## Corridor calendar (`/<corridor>/calendar/`)
+One dated feed per corridor, merged at build time by `tools/corridor_calendar.py` from:
+- `content/<corridor>/meetings.json` → **Public meetings** (a meeting may list `"projects": ["P-…"]`);
+- each project's optional `milestones` in `projects.json`
+  (`{"date", "kind": hearing|vote|review|agenda|opening|deadline, "label", "body"?, "time"?, "source"?}`)
+  → **Project milestones**. A milestone on the same day/city/body as a listed meeting folds into it;
+- `content/<corridor>/events.json` → **Community events** / **Closures**. Generated, don't edit: run
+  `python3 tools/import_events.py <corridor> <events_upcoming.json>` with the events scraper's output.
+
+Published: `/data/<corridor>/calendar.json` (schema `intheworks.calendar/1`, field notes in `schema_doc`;
+window = past 31 days to 120 days ahead), `/data/<corridor>/calendar.ics` (all public items), one-item
+files at `/<corridor>/calendar/i/<id>.ics`, and filtered subscription feeds from the worker:
+`/api/calendar/<corridor>.ics?cat=meetings,projects&town=lehi,eagle-mountain` (`src/calendar.js`;
+output matches the static .ics when unfiltered). The page's "Add to my calendar" builder turns a
+choice of categories and towns into Google / Apple (webcal) / Outlook links.
+Tiers: each item has `access` (`public` today). Zoned Brief/Pro feeds will add `&token=` per subscriber
+once the members area exists, and the worker will include items up to that subscriber's tier.
+`LOCATIONS[...]["calendar"]`: "preview" (unlisted, noindex) or "live" (add "Calendar" to the nav).
+Weekly with the issue: run the events scraper, import events, update meetings + milestones, build.
+
 ## Workflow
     python3 tools/build.py        # after editing site/pages or content (validates the project registry)
     python3 tools/geo.py          # after adding sites: tag Census geography

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-15792b0e10abff01@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T140000Z
+DTEND:20270102T010000Z
+SUMMARY:City Offices Closed
+LOCATION:City offices closed for New Year's Day - Saratoga Springs UT 8404
+ 5
+DESCRIPTION:7 AM to 6 PM. City offices closed for New Year's Day. Details:
+  https://www.saratogasprings-ut.gov/calendar.aspx?EID=6702
+CATEGORIES:Closures
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6702
+END:VEVENT
+END:VCALENDAR

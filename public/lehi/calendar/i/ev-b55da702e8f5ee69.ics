@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-b55da702e8f5ee69@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Luminaria New Year's Eve Celebration
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:Count down to 2027 together\, even your little ones! Details: 
+ https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebration/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebrati
+ on/
+END:VEVENT
+END:VCALENDAR

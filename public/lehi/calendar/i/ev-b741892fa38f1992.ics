@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-b741892fa38f1992@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Noon Year's Eve
+LOCATION:Thanksgiving Point (Museum Of Natural Curiosity)
+DESCRIPTION:Ring in 2027 before bedtime at Noon Year’s Eve! Join us at M
+ useum of Natural Curiosity on December 31 from 10 AM to 1 PM for festive 
+ crafts\, balloon animals\, a 2027 photo booth\, and self-inflating… Det
+ ails: https://thanksgivingpoint.org/events/noon-years-eve/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/noon-years-eve/
+END:VEVENT
+END:VCALENDAR

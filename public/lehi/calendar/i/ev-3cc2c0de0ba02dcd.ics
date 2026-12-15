@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-3cc2c0de0ba02dcd@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261223T230000Z
+SUMMARY:Toy Closet Closes
+LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
+DESCRIPTION:4 PM. The library is pleased to offer a Holiday Toy Closet to 
+ support families in need this season. Details: https://eaglemountain.gov/
+ events/toy-closet-closes-2/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/toy-closet-closes-2/
+END:VEVENT
+END:VCALENDAR

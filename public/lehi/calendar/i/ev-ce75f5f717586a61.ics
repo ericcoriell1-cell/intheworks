@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-ce75f5f717586a61@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261219T160000Z
+SUMMARY:Breakfast with Santa
+LOCATION:Thanksgiving Point (Other)
+DESCRIPTION:9 AM. Make holiday memories with the man in the red suit! Deta
+ ils: https://thanksgivingpoint.org/events/breakfast-with-santa/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/breakfast-with-santa/
+END:VEVENT
+END:VCALENDAR

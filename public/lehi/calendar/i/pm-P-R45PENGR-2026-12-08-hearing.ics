@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-R45PENGR-2026-12-08-hearing@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Saratoga Springs Fire Station 3: hearing on borrowing up to $25 mi
+ llion for the station
+DESCRIPTION:Access road grading underway. Bond hearing held Dec 8. Project
+ : Saratoga Springs Fire Station 3 https://intheworksnews.com/lehi/project
+ s/ss-fire-station-3/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/ss-fire-station-3/
+END:VEVENT
+END:VCALENDAR

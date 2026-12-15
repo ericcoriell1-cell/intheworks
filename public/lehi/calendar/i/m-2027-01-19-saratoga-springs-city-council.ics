@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:m-2027-01-19-saratoga-springs-city-council@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270120T010000Z
+DTEND:20270120T030000Z
+SUMMARY:Saratoga Springs City Council
+LOCATION:Saratoga Springs City Hall\, 319 S. Saratoga Road\, Saratoga Spri
+ ngs\, UT
+DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ /
+CATEGORIES:Public meetings
+END:VEVENT
+END:VCALENDAR

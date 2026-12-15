@@ -1,0 +1,1816 @@
+{
+ "schema": "intheworks.calendar/1",
+ "corridor": "lehi",
+ "name": "In the Works Lehi",
+ "timezone": "America/Denver",
+ "updated": "2026-12-15",
+ "window": {
+  "past_days": 31,
+  "future_days": 120
+ },
+ "categories": {
+  "meetings": {
+   "label": "Public meetings",
+   "help": "City council and planning commission meetings, open to the public"
+  },
+  "projects": {
+   "label": "Project milestones",
+   "help": "Hearings, votes and other dates for projects on our map"
+  },
+  "events": {
+   "label": "Community events",
+   "help": "City, library and community events"
+  },
+  "closures": {
+   "label": "Closures",
+   "help": "City offices and library closures"
+  }
+ },
+ "towns": [
+  {
+   "slug": "eagle-mountain",
+   "name": "Eagle Mountain"
+  },
+  {
+   "slug": "lehi",
+   "name": "Lehi"
+  },
+  {
+   "slug": "saratoga-springs",
+   "name": "Saratoga Springs"
+  }
+ ],
+ "feeds": {
+  "all": "https://intheworksnews.com/data/lehi/calendar.ics",
+  "filtered": "https://intheworksnews.com/api/calendar/lehi.ics?cat={categories}&town={towns}",
+  "note": "cat and town take comma-separated slugs; leave either out for all. Reserved for Zoned: &token= (per-subscriber; adds the items their tier can see)."
+ },
+ "schema_doc": "items[]: id (stable; also the iCal UID prefix), date (YYYY-MM-DD, local), start/end (local ISO date-time, or date for all-day), all_day, start_utc/end_utc (iCal-ready, null for all-day), time_text, city, town (slug), categories[] (first = primary), title, summary, location, url (official source), links[] {label,url}, projects[] {id,title,url}, confirmed, series (repeating events share it), access (tier that can see it: 'public' now; 'brief' / 'pro' reserved for Zoned items. A feed includes items at or below the subscriber's tier), ics (one-item file).",
+ "items": [
+  {
+   "id": "pm-P-KDNXJ302-2026-12-08-agenda",
+   "date": "2026-12-08",
+   "start": "2026-12-08",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "projects"
+   ],
+   "title": "2300 West widening: funding agreements on the city council agenda",
+   "summary": "Two funding agreements with Utah County were on the Lehi City Council's Dec 8 agenda. Construction timing not announced.",
+   "location": "Lehi City Council",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-KDNXJ302",
+     "title": "2300 West widening",
+     "url": "https://intheworksnews.com/lehi/projects/2300-west-widening/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-KDNXJ302-2026-12-08-agenda.ics"
+  },
+  {
+   "id": "pm-P-ERKGEHE6-2026-12-08-vote",
+   "date": "2026-12-08",
+   "start": "2026-12-08",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "projects"
+   ],
+   "title": "Holiday gas station and car wash, Wildflower: city council consideration",
+   "summary": "Went to the city council Dec 8 after a unanimous planning commission recommendation. We'll confirm the vote when minutes post.",
+   "location": "Saratoga Springs City Council",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-ERKGEHE6",
+     "title": "Holiday gas station and car wash, Wildflower",
+     "url": "https://intheworksnews.com/lehi/projects/holiday-wildflower/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-ERKGEHE6-2026-12-08-vote.ics"
+  },
+  {
+   "id": "pm-P-R45PENGR-2026-12-08-hearing",
+   "date": "2026-12-08",
+   "start": "2026-12-08",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "projects"
+   ],
+   "title": "Saratoga Springs Fire Station 3: hearing on borrowing up to $25 million for the station",
+   "summary": "Access road grading underway. Bond hearing held Dec 8.",
+   "location": null,
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-R45PENGR",
+     "title": "Saratoga Springs Fire Station 3",
+     "url": "https://intheworksnews.com/lehi/projects/ss-fire-station-3/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-R45PENGR-2026-12-08-hearing.ics"
+  },
+  {
+   "id": "pm-P-B64MKK6B-2026-12-10-hearing",
+   "date": "2026-12-10",
+   "start": "2026-12-10",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "projects"
+   ],
+   "title": "Accessory apartments in Hidden Canyon: planning commission hearing",
+   "summary": "Planning commission hearing held Dec 10. The city council decides.",
+   "location": "Lehi Planning Commission",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-B64MKK6B",
+     "title": "Accessory apartments in Hidden Canyon",
+     "url": "https://intheworksnews.com/lehi/projects/hidden-canyon-adus/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-B64MKK6B-2026-12-10-hearing.ics"
+  },
+  {
+   "id": "pm-P-P3WEZ04N-2026-12-10-review",
+   "date": "2026-12-10",
+   "start": "2026-12-10",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "projects"
+   ],
+   "title": "School district support services building: planning commission review of site plan and plat",
+   "summary": "Planning commission reviewed it Dec 10. The city council is the land use authority.",
+   "location": "Saratoga Springs Planning Commission",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-P3WEZ04N",
+     "title": "School district support services building",
+     "url": "https://intheworksnews.com/lehi/projects/lake-mountain-support-services/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-P3WEZ04N-2026-12-10-review.ics"
+  },
+  {
+   "id": "pm-P-QFS0RSQJ-2026-12-10-review",
+   "date": "2026-12-10",
+   "start": "2026-12-10",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "projects"
+   ],
+   "title": "Tesla Superchargers by Home Depot: planning commission review",
+   "summary": "Planning commission reviewed it Dec 10. The city council has the final say.",
+   "location": "Saratoga Springs Planning Commission",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-QFS0RSQJ",
+     "title": "Tesla Superchargers by Home Depot",
+     "url": "https://intheworksnews.com/lehi/projects/tesla-supercharger-west-lake/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-QFS0RSQJ-2026-12-10-review.ics"
+  },
+  {
+   "id": "pm-P-T17G2GH1-2026-12-10-hearing",
+   "date": "2026-12-10",
+   "start": "2026-12-10",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "projects"
+   ],
+   "title": "West Lake Market shopping center: planning commission hearing",
+   "summary": "Planning commission hearing held Dec 10. Next stop: the city council.",
+   "location": "Saratoga Springs Planning Commission",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-T17G2GH1",
+     "title": "West Lake Market shopping center",
+     "url": "https://intheworksnews.com/lehi/projects/west-lake-market/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-T17G2GH1-2026-12-10-hearing.ics"
+  },
+  {
+   "id": "m-2026-12-15-eagle-mountain-city-council",
+   "date": "2026-12-15",
+   "start": "2026-12-15T16:00",
+   "end": "2026-12-15T21:00",
+   "all_day": false,
+   "start_utc": "20261215T230000Z",
+   "end_utc": "20261216T040000Z",
+   "time_text": "4 PM work session · 7 PM meeting",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "meetings",
+    "projects"
+   ],
+   "title": "Eagle Mountain City Council",
+   "summary": "On the agenda: Vote on adding about 240 acres to the Stadion data center agreement; storm water master plan hearing; power plant zoning rules; water rights code",
+   "location": "Eagle Mountain City Hall, 1650 E. Stagecoach Run, Eagle Mountain, UT",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130251.html",
+   "links": [
+    {
+     "label": "Agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130251.html"
+    },
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [
+    {
+     "id": "P-DDP153JQ",
+     "title": "More land for Stadion data centers",
+     "url": "https://intheworksnews.com/lehi/projects/stadion-data-centers/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2026-12-15-eagle-mountain-city-council.ics"
+  },
+  {
+   "id": "ev-8344480b1582e298",
+   "date": "2026-12-15",
+   "start": "2026-12-15T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261215T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-8344480b1582e298.ics"
+  },
+  {
+   "id": "ev-11199e3f7ac4f5fa",
+   "date": "2026-12-16",
+   "start": "2026-12-16T09:00",
+   "end": "2026-12-16T15:00",
+   "all_day": false,
+   "start_utc": "20261216T160000Z",
+   "end_utc": "20261216T220000Z",
+   "time_text": "9 AM to 3 PM",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "events"
+   ],
+   "title": "American Red Cross Blood Drive",
+   "summary": null,
+   "location": "1650 E. Stagecoach Run, Eagle Mountain, UT 84005",
+   "url": "https://eaglemountain.gov/events/american-red-cross-blood-drive/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://eaglemountain.gov/events/american-red-cross-blood-drive/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-38dd2b4df7",
+   "source": "Eagle Mountain city calendar",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-11199e3f7ac4f5fa.ics"
+  },
+  {
+   "id": "ev-58562d6d66cad04d",
+   "date": "2026-12-16",
+   "start": "2026-12-16T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261216T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-58562d6d66cad04d.ics"
+  },
+  {
+   "id": "ev-e18040fa1fb9cb95",
+   "date": "2026-12-16",
+   "start": "2026-12-16T19:30",
+   "end": "2026-12-16T20:00",
+   "all_day": false,
+   "start_utc": "20261217T023000Z",
+   "end_utc": "20261217T030000Z",
+   "time_text": "7:30 PM to 8 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "events"
+   ],
+   "title": "Celebrate in Saratoga - Letters to Santa Due",
+   "summary": null,
+   "location": "City Hall - 319 S SARATOGA RD Saratoga Springs UT 84045-9600",
+   "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=6736",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=6736"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-f0bf1ccb55",
+   "source": "Saratoga Springs: Community Events",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-e18040fa1fb9cb95.ics"
+  },
+  {
+   "id": "ev-6be9d987b7607ba6",
+   "date": "2026-12-17",
+   "start": "2026-12-17T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261217T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-6be9d987b7607ba6.ics"
+  },
+  {
+   "id": "ev-50448d97b4668152",
+   "date": "2026-12-18",
+   "start": "2026-12-18",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "events"
+   ],
+   "title": "Bag the Leaf",
+   "summary": "Eagle Mountain City’s Stormwater Department is bringing back the Bag the Leaf program this fall to help residents properly dispose of leaves and keep them out of the stormwater system.",
+   "location": null,
+   "url": "https://eaglemountain.gov/events/bag-the-leaf/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://eaglemountain.gov/events/bag-the-leaf/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-089e11d122",
+   "source": "Eagle Mountain city calendar",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-50448d97b4668152.ics"
+  },
+  {
+   "id": "ev-1ac470d83f230d33",
+   "date": "2026-12-18",
+   "start": "2026-12-18T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261218T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-1ac470d83f230d33.ics"
+  },
+  {
+   "id": "ev-ce75f5f717586a61",
+   "date": "2026-12-19",
+   "start": "2026-12-19T09:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261219T160000Z",
+   "end_utc": null,
+   "time_text": "9 AM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Breakfast with Santa",
+   "summary": "Make holiday memories with the man in the red suit!",
+   "location": "Thanksgiving Point (Other)",
+   "url": "https://thanksgivingpoint.org/events/breakfast-with-santa/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/breakfast-with-santa/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-fa13ff6d8c",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-ce75f5f717586a61.ics"
+  },
+  {
+   "id": "ev-60588c30cc5f192e",
+   "date": "2026-12-19",
+   "start": "2026-12-19T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261219T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-60588c30cc5f192e.ics"
+  },
+  {
+   "id": "ev-20880410cf3d5a30",
+   "date": "2026-12-21",
+   "start": "2026-12-21T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261221T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-20880410cf3d5a30.ics"
+  },
+  {
+   "id": "ev-eb646ef1a9ae52fa",
+   "date": "2026-12-22",
+   "start": "2026-12-22T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261222T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-eb646ef1a9ae52fa.ics"
+  },
+  {
+   "id": "ev-7db1712c0b437ede",
+   "date": "2026-12-23",
+   "start": "2026-12-23T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261223T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-7db1712c0b437ede.ics"
+  },
+  {
+   "id": "ev-3cc2c0de0ba02dcd",
+   "date": "2026-12-23",
+   "start": "2026-12-23T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261223T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "events"
+   ],
+   "title": "Toy Closet Closes",
+   "summary": "The library is pleased to offer a Holiday Toy Closet to support families in need this season.",
+   "location": "1650 E Stagecoach Run Eagle Mountain, UT 84005",
+   "url": "https://eaglemountain.gov/events/toy-closet-closes-2/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://eaglemountain.gov/events/toy-closet-closes-2/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-1bc13a64ad",
+   "source": "Eagle Mountain city calendar",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-3cc2c0de0ba02dcd.ics"
+  },
+  {
+   "id": "ev-be1c269abe6f982f",
+   "date": "2026-12-23",
+   "start": "2026-12-23T17:30",
+   "end": "2026-12-26T20:00",
+   "all_day": false,
+   "start_utc": "20261224T003000Z",
+   "end_utc": "20261227T030000Z",
+   "time_text": "5:30 PM",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "closures"
+   ],
+   "title": "Library Closed",
+   "summary": "The Eagle Mountain Public Library will close early (5:30 PM) on December 23 and remain closed through December 26 in holiday observance.",
+   "location": "1650 E Stagecoach Run Eagle Mountain, UT 84005",
+   "url": "https://eaglemountain.gov/events/library-closed-24/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://eaglemountain.gov/events/library-closed-24/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-d2629a93f5",
+   "source": "Eagle Mountain city calendar",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-be1c269abe6f982f.ics"
+  },
+  {
+   "id": "ev-67aaa708dbcee692",
+   "date": "2026-12-24",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "closures"
+   ],
+   "title": "City Offices Closed",
+   "summary": null,
+   "location": null,
+   "url": "https://eaglemountain.gov/events/city-offices-closed/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://eaglemountain.gov/events/city-offices-closed/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-e9765cc878",
+   "source": "Eagle Mountain city calendar",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-67aaa708dbcee692.ics"
+  },
+  {
+   "id": "ev-a258b650107a15ed",
+   "date": "2026-12-24",
+   "start": "2026-12-24T13:00",
+   "end": "2026-12-24T18:00",
+   "all_day": false,
+   "start_utc": "20261224T200000Z",
+   "end_utc": "20261225T010000Z",
+   "time_text": "1 PM to 6 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "closures"
+   ],
+   "title": "City Offices Closed at 1 PM",
+   "summary": "City offices closing early at 1 PM.",
+   "location": "Saratoga Springs UT 84045",
+   "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=6803",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=6803"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-4527d54b35",
+   "source": "Saratoga Springs: City Hall Closures",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-a258b650107a15ed.ics"
+  },
+  {
+   "id": "ev-fb10a48cd6a92d25",
+   "date": "2026-12-25",
+   "start": "2026-12-25T07:00",
+   "end": "2026-12-25T18:00",
+   "all_day": false,
+   "start_utc": "20261225T140000Z",
+   "end_utc": "20261226T010000Z",
+   "time_text": "7 AM to 6 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "closures"
+   ],
+   "title": "City Offices Closed",
+   "summary": "City offices closed for Christmas Day.",
+   "location": "City offices Closed for Christmas Day - Saratoga Springs UT 84045",
+   "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=6701",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=6701"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-d35f4517ff",
+   "source": "Saratoga Springs: City Hall Closures",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-fb10a48cd6a92d25.ics"
+  },
+  {
+   "id": "ev-13bcc955c2199306",
+   "date": "2026-12-26",
+   "start": "2026-12-26T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261226T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-13bcc955c2199306.ics"
+  },
+  {
+   "id": "ev-7e154f493fd8b00c",
+   "date": "2026-12-28",
+   "start": "2026-12-28T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261228T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-7e154f493fd8b00c.ics"
+  },
+  {
+   "id": "ev-7995b6141e0355e8",
+   "date": "2026-12-29",
+   "start": "2026-12-29T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261229T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-7995b6141e0355e8.ics"
+  },
+  {
+   "id": "ev-aaf5d556db0c44e4",
+   "date": "2026-12-30",
+   "start": "2026-12-30T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261230T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-aaf5d556db0c44e4.ics"
+  },
+  {
+   "id": "ev-b55da702e8f5ee69",
+   "date": "2026-12-31",
+   "start": "2026-12-31",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria New Year's Eve Celebration",
+   "summary": "Count down to 2027 together, even your little ones!",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebration/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebration/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-88e7de9982",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-b55da702e8f5ee69.ics"
+  },
+  {
+   "id": "ev-b741892fa38f1992",
+   "date": "2026-12-31",
+   "start": "2026-12-31",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Noon Year's Eve",
+   "summary": "Ring in 2027 before bedtime at Noon Year’s Eve! Join us at Museum of Natural Curiosity on December 31 from 10 AM to 1 PM for festive crafts, balloon animals, a 2027 photo booth, and self-inflating…",
+   "location": "Thanksgiving Point (Museum Of Natural Curiosity)",
+   "url": "https://thanksgivingpoint.org/events/noon-years-eve/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/noon-years-eve/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-c7765270bc",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-b741892fa38f1992.ics"
+  },
+  {
+   "id": "ev-57397fee8fb6752c",
+   "date": "2026-12-31",
+   "start": "2026-12-31T11:30",
+   "end": "2026-12-31T12:30",
+   "all_day": false,
+   "start_utc": "20261231T183000Z",
+   "end_utc": "20261231T193000Z",
+   "time_text": "11:30 AM to 12:30 PM",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "events"
+   ],
+   "title": "Noon Year’s Eve",
+   "summary": "Noon Year’s Eve Party (All Ages) Come ring in 2027 early with an easy craft, silly dance party, noise makers, and count down to noon!",
+   "location": "1650 E. Stagecoach Run, Eagle Mountain, UT 84005",
+   "url": "https://eaglemountain.gov/events/noon-years-eve-3/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://eaglemountain.gov/events/noon-years-eve-3/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-82328520e9",
+   "source": "Eagle Mountain city calendar",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-57397fee8fb6752c.ics"
+  },
+  {
+   "id": "ev-ac4c96f1dde691d2",
+   "date": "2026-12-31",
+   "start": "2026-12-31T15:00",
+   "end": "2026-12-31T18:00",
+   "all_day": false,
+   "start_utc": "20261231T220000Z",
+   "end_utc": "20270101T010000Z",
+   "time_text": "3 PM to 6 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "closures"
+   ],
+   "title": "City Offices Closed at 3 PM",
+   "summary": "City offices will close early at 3 PM.",
+   "location": "Saratoga Springs UT 84045",
+   "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=6804",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=6804"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-5572681bb0",
+   "source": "Saratoga Springs: City Hall Closures",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-ac4c96f1dde691d2.ics"
+  },
+  {
+   "id": "ev-776029fc847c95f1",
+   "date": "2026-12-31",
+   "start": "2026-12-31T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20261231T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-776029fc847c95f1.ics"
+  },
+  {
+   "id": "ev-b09945a003f4086e",
+   "date": "2026-12-31",
+   "start": "2026-12-31T17:30",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20270101T003000Z",
+   "end_utc": null,
+   "time_text": "5:30 PM",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "closures"
+   ],
+   "title": "Library Closes Early",
+   "summary": null,
+   "location": "1650 E Stagecoach Run Eagle Mountain, UT 84005",
+   "url": "https://eaglemountain.gov/events/library-closes-early-6/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://eaglemountain.gov/events/library-closes-early-6/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-26908562de",
+   "source": "Eagle Mountain city calendar",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-b09945a003f4086e.ics"
+  },
+  {
+   "id": "ev-88c32ec0fd310576",
+   "date": "2027-01-01",
+   "start": "2027-01-01",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria New Year's Eve Celebration",
+   "summary": "Count down to 2027 together, even your little ones!",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebration/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebration/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-88e7de9982",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-88c32ec0fd310576.ics"
+  },
+  {
+   "id": "ev-15792b0e10abff01",
+   "date": "2027-01-01",
+   "start": "2027-01-01T07:00",
+   "end": "2027-01-01T18:00",
+   "all_day": false,
+   "start_utc": "20270101T140000Z",
+   "end_utc": "20270102T010000Z",
+   "time_text": "7 AM to 6 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "closures"
+   ],
+   "title": "City Offices Closed",
+   "summary": "City offices closed for New Year's Day.",
+   "location": "City offices closed for New Year's Day - Saratoga Springs UT 84045",
+   "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=6702",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=6702"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-e8dceebfb1",
+   "source": "Saratoga Springs: City Hall Closures",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-15792b0e10abff01.ics"
+  },
+  {
+   "id": "ev-52b4a5c55445b5f6",
+   "date": "2027-01-01",
+   "start": "2027-01-01T08:00",
+   "end": "2027-01-01T09:00",
+   "all_day": false,
+   "start_utc": "20270101T150000Z",
+   "end_utc": "20270101T160000Z",
+   "time_text": "8 AM to 9 AM",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "closures"
+   ],
+   "title": "City Office Closure",
+   "summary": null,
+   "location": null,
+   "url": "https://eaglemountain.gov/events/city-office-closure/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://eaglemountain.gov/events/city-office-closure/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-3a280ca83f",
+   "source": "Eagle Mountain city calendar",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-52b4a5c55445b5f6.ics"
+  },
+  {
+   "id": "ev-142539b077e4d6dd",
+   "date": "2027-01-01",
+   "start": "2027-01-01T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20270101T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-142539b077e4d6dd.ics"
+  },
+  {
+   "id": "ev-51b8d5fa1aca1c09",
+   "date": "2027-01-02",
+   "start": "2027-01-02T16:00",
+   "end": null,
+   "all_day": false,
+   "start_utc": "20270102T230000Z",
+   "end_utc": null,
+   "time_text": "4 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "events"
+   ],
+   "title": "Luminaria",
+   "summary": "Thanksgiving Point Ashton Gardens transforms into a glowing wonderland where the lights are only the beginning.",
+   "location": "Thanksgiving Point (Ashton Gardens)",
+   "url": "https://thanksgivingpoint.org/events/luminaria/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://thanksgivingpoint.org/events/luminaria/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-342cec1db0",
+   "source": "Thanksgiving Point",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-51b8d5fa1aca1c09.ics"
+  },
+  {
+   "id": "ev-e65f647ed93fdf87",
+   "date": "2027-01-02",
+   "start": "2027-01-02T18:00",
+   "end": "2027-01-02T20:00",
+   "all_day": false,
+   "start_utc": "20270103T010000Z",
+   "end_utc": "20270103T030000Z",
+   "time_text": "6 PM to 8 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "events"
+   ],
+   "title": "Thir-Tea Celebration",
+   "summary": "Event for kids 12 and under.",
+   "location": "City Hall > City Council Chamber - 319 S. Saratoga Rd Saratoga Springs UT 84045",
+   "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=7238",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=7238"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-129b2a6418",
+   "source": "Saratoga Springs: Community Events",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-e65f647ed93fdf87.ics"
+  },
+  {
+   "id": "m-2027-01-05-eagle-mountain-city-council",
+   "date": "2027-01-05",
+   "start": "2027-01-05T16:00",
+   "end": "2027-01-05T21:00",
+   "all_day": false,
+   "start_utc": "20270105T230000Z",
+   "end_utc": "20270106T040000Z",
+   "time_text": "4 PM work session · 7 PM meeting",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Eagle Mountain City Council",
+   "summary": null,
+   "location": "Eagle Mountain City Hall, 1650 E. Stagecoach Run, Eagle Mountain, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-05-eagle-mountain-city-council.ics"
+  },
+  {
+   "id": "m-2027-01-05-saratoga-springs-city-council",
+   "date": "2027-01-05",
+   "start": "2027-01-05T18:00",
+   "end": "2027-01-05T20:00",
+   "all_day": false,
+   "start_utc": "20270106T010000Z",
+   "end_utc": "20270106T030000Z",
+   "time_text": "6 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Saratoga Springs City Council",
+   "summary": null,
+   "location": "Saratoga Springs City Hall, 319 S. Saratoga Road, Saratoga Springs, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-05-saratoga-springs-city-council.ics"
+  },
+  {
+   "id": "m-2027-01-12-eagle-mountain-planning-commission",
+   "date": "2027-01-12",
+   "start": "2027-01-12T17:30",
+   "end": "2027-01-12T20:30",
+   "all_day": false,
+   "start_utc": "20270113T003000Z",
+   "end_utc": "20270113T033000Z",
+   "time_text": "5:30 PM · hearings 6:30 PM",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Eagle Mountain Planning Commission",
+   "summary": null,
+   "location": "Eagle Mountain City Hall, 1650 E. Stagecoach Run, Eagle Mountain, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-12-eagle-mountain-planning-commission.ics"
+  },
+  {
+   "id": "m-2027-01-12-lehi-city-council",
+   "date": "2027-01-12",
+   "start": "2027-01-12T19:00",
+   "end": "2027-01-12T21:00",
+   "all_day": false,
+   "start_utc": "20270113T020000Z",
+   "end_utc": "20270113T040000Z",
+   "time_text": "7 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Lehi City Council",
+   "summary": null,
+   "location": "Lehi City Hall, 131 N. 100 E., Lehi, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-12-lehi-city-council.ics"
+  },
+  {
+   "id": "m-2027-01-14-saratoga-springs-planning-commission",
+   "date": "2027-01-14",
+   "start": "2027-01-14T18:00",
+   "end": "2027-01-14T20:00",
+   "all_day": false,
+   "start_utc": "20270115T010000Z",
+   "end_utc": "20270115T030000Z",
+   "time_text": "6 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Saratoga Springs Planning Commission",
+   "summary": null,
+   "location": "Saratoga Springs City Hall, 319 S. Saratoga Road, Saratoga Springs, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-14-saratoga-springs-planning-commission.ics"
+  },
+  {
+   "id": "m-2027-01-14-lehi-planning-commission",
+   "date": "2027-01-14",
+   "start": "2027-01-14T19:00",
+   "end": "2027-01-14T21:00",
+   "all_day": false,
+   "start_utc": "20270115T020000Z",
+   "end_utc": "20270115T040000Z",
+   "time_text": "7 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Lehi Planning Commission",
+   "summary": null,
+   "location": "Lehi City Hall, 131 N. 100 E., Lehi, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-14-lehi-planning-commission.ics"
+  },
+  {
+   "id": "ev-fb111644a05a4547",
+   "date": "2027-01-18",
+   "start": "2027-01-18T07:00",
+   "end": "2027-01-18T18:00",
+   "all_day": false,
+   "start_utc": "20270118T140000Z",
+   "end_utc": "20270119T010000Z",
+   "time_text": "7 AM to 6 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "closures"
+   ],
+   "title": "City Offices Closed",
+   "summary": "City offices will be closed for Martin Luther King Jr. Day",
+   "location": "Saratoga Springs UT 84045",
+   "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=7209",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=7209"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-6fec3e32e4",
+   "source": "Saratoga Springs: City Hall Closures",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-fb111644a05a4547.ics"
+  },
+  {
+   "id": "m-2027-01-19-eagle-mountain-city-council",
+   "date": "2027-01-19",
+   "start": "2027-01-19T16:00",
+   "end": "2027-01-19T21:00",
+   "all_day": false,
+   "start_utc": "20270119T230000Z",
+   "end_utc": "20270120T040000Z",
+   "time_text": "4 PM work session · 7 PM meeting",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Eagle Mountain City Council",
+   "summary": null,
+   "location": "Eagle Mountain City Hall, 1650 E. Stagecoach Run, Eagle Mountain, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-19-eagle-mountain-city-council.ics"
+  },
+  {
+   "id": "m-2027-01-19-saratoga-springs-city-council",
+   "date": "2027-01-19",
+   "start": "2027-01-19T18:00",
+   "end": "2027-01-19T20:00",
+   "all_day": false,
+   "start_utc": "20270120T010000Z",
+   "end_utc": "20270120T030000Z",
+   "time_text": "6 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Saratoga Springs City Council",
+   "summary": null,
+   "location": "Saratoga Springs City Hall, 319 S. Saratoga Road, Saratoga Springs, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-19-saratoga-springs-city-council.ics"
+  },
+  {
+   "id": "ev-f8c47e23d899b2ac",
+   "date": "2027-01-21",
+   "start": "2027-01-21T19:00",
+   "end": "2027-01-21T21:00",
+   "all_day": false,
+   "start_utc": "20270122T020000Z",
+   "end_utc": "20270122T040000Z",
+   "time_text": "7 PM to 9 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "events"
+   ],
+   "title": "Miss Saratoga Springs - Mandatory Parent Meeting",
+   "summary": "For participants in the Miss Saratoga Springs Pageant.",
+   "location": "Public Safety Building - 367 S. Saratoga Road Suite 120 Saratoga Springs UT 84045",
+   "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=7241",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=7241"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-843e145d8a",
+   "source": "Saratoga Springs: Community Events",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-f8c47e23d899b2ac.ics"
+  },
+  {
+   "id": "m-2027-01-26-eagle-mountain-planning-commission",
+   "date": "2027-01-26",
+   "start": "2027-01-26T17:30",
+   "end": "2027-01-26T20:30",
+   "all_day": false,
+   "start_utc": "20270127T003000Z",
+   "end_utc": "20270127T033000Z",
+   "time_text": "5:30 PM · hearings 6:30 PM",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Eagle Mountain Planning Commission",
+   "summary": null,
+   "location": "Eagle Mountain City Hall, 1650 E. Stagecoach Run, Eagle Mountain, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-26-eagle-mountain-planning-commission.ics"
+  },
+  {
+   "id": "m-2027-01-26-lehi-city-council",
+   "date": "2027-01-26",
+   "start": "2027-01-26T19:00",
+   "end": "2027-01-26T21:00",
+   "all_day": false,
+   "start_utc": "20270127T020000Z",
+   "end_utc": "20270127T040000Z",
+   "time_text": "7 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Lehi City Council",
+   "summary": null,
+   "location": "Lehi City Hall, 131 N. 100 E., Lehi, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-26-lehi-city-council.ics"
+  },
+  {
+   "id": "m-2027-01-28-saratoga-springs-planning-commission",
+   "date": "2027-01-28",
+   "start": "2027-01-28T18:00",
+   "end": "2027-01-28T20:00",
+   "all_day": false,
+   "start_utc": "20270129T010000Z",
+   "end_utc": "20270129T030000Z",
+   "time_text": "6 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Saratoga Springs Planning Commission",
+   "summary": null,
+   "location": "Saratoga Springs City Hall, 319 S. Saratoga Road, Saratoga Springs, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-28-saratoga-springs-planning-commission.ics"
+  },
+  {
+   "id": "m-2027-01-28-lehi-planning-commission",
+   "date": "2027-01-28",
+   "start": "2027-01-28T19:00",
+   "end": "2027-01-28T21:00",
+   "all_day": false,
+   "start_utc": "20270129T020000Z",
+   "end_utc": "20270129T040000Z",
+   "time_text": "7 PM",
+   "city": "Lehi",
+   "town": "lehi",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Lehi Planning Commission",
+   "summary": null,
+   "location": "Lehi City Hall, 131 N. 100 E., Lehi, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-28-lehi-planning-commission.ics"
+  },
+  {
+   "id": "ev-3b2728b97d6eb3da",
+   "date": "2027-02-05",
+   "start": "2027-02-05T17:00",
+   "end": "2027-02-05T19:00",
+   "all_day": false,
+   "start_utc": "20270206T000000Z",
+   "end_utc": "20270206T020000Z",
+   "time_text": "5 PM to 7 PM",
+   "city": "Saratoga Springs",
+   "town": "saratoga-springs",
+   "categories": [
+    "events"
+   ],
+   "title": "Senior Social - We love Our Seniors",
+   "summary": "Join us for dinner, mingling, live music and dancing!",
+   "location": "City Hall > City Council Chamber - 319 S. Saratoga Rd Saratoga Springs UT 84045",
+   "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=7239",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://www.saratogasprings-ut.gov/calendar.aspx?EID=7239"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-680952541c",
+   "source": "Saratoga Springs: Community Events",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-3b2728b97d6eb3da.ics"
+  },
+  {
+   "id": "ev-f895aab1a22a26ab",
+   "date": "2027-02-06",
+   "start": "2027-02-06T19:00",
+   "end": "2027-02-06T21:30",
+   "all_day": false,
+   "start_utc": "20270207T020000Z",
+   "end_utc": "20270207T043000Z",
+   "time_text": "7 PM to 9:30 PM",
+   "city": "Eagle Mountain",
+   "town": "eagle-mountain",
+   "categories": [
+    "events"
+   ],
+   "title": "Youth Council Sweethearts Dance",
+   "summary": "Youth Council Sweethearts Dance Teens, grab your friends and get ready for a fun night out!",
+   "location": "1713 Erickson Knoll Ln, Eagle Mountain, UT 84005",
+   "url": "https://eaglemountain.gov/events/2027-youth-council-sweethearts-dance/",
+   "links": [
+    {
+     "label": "Details",
+     "url": "https://eaglemountain.gov/events/2027-youth-council-sweethearts-dance/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": "s-4f6fabbd01",
+   "source": "Eagle Mountain city calendar",
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/ev-f895aab1a22a26ab.ics"
+  }
+ ]
+}

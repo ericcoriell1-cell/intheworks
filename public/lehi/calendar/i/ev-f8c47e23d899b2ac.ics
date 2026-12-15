@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-f8c47e23d899b2ac@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270122T020000Z
+DTEND:20270122T040000Z
+SUMMARY:Miss Saratoga Springs - Mandatory Parent Meeting
+LOCATION:Public Safety Building - 367 S. Saratoga Road Suite 120 Saratoga 
+ Springs UT 84045
+DESCRIPTION:7 PM to 9 PM. For participants in the Miss Saratoga Springs Pa
+ geant. Details: https://www.saratogasprings-ut.gov/calendar.aspx?EID=7241
+CATEGORIES:Community events
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7241
+END:VEVENT
+END:VCALENDAR

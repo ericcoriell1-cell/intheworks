@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-ac4c96f1dde691d2@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261231T220000Z
+DTEND:20270101T010000Z
+SUMMARY:City Offices Closed at 3 PM
+LOCATION:Saratoga Springs UT 84045
+DESCRIPTION:3 PM to 6 PM. City offices will close early at 3 PM. Details: 
+ https://www.saratogasprings-ut.gov/calendar.aspx?EID=6804
+CATEGORIES:Closures
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6804
+END:VEVENT
+END:VCALENDAR

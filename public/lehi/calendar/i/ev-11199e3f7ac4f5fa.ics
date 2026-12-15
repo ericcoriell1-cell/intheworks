@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-11199e3f7ac4f5fa@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261216T160000Z
+DTEND:20261216T220000Z
+SUMMARY:American Red Cross Blood Drive
+LOCATION:1650 E. Stagecoach Run\, Eagle Mountain\, UT 84005
+DESCRIPTION:9 AM to 3 PM. Details: https://eaglemountain.gov/events/americ
+ an-red-cross-blood-drive/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/american-red-cross-blood-drive/
+END:VEVENT
+END:VCALENDAR

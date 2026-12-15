@@ -2,10 +2,13 @@
 // Static pages in public/ are served directly by Cloudflare. Only /api/* runs this code
 // (see "run_worker_first" in wrangler.jsonc).
 //
+// GET  /api/calendar/<corridor>.ics?cat=..&town=..  ->  filtered calendar feed (src/calendar.js)
 // POST /api/request  ->  stores a "bring In the Works to my city" request in D1.
 // View requests in the Cloudflare dashboard: Storage & Databases → D1 → intheworks → Console:
 //   SELECT lower(city) AS city, upper(state) AS state, count(*) AS n
 //   FROM city_requests GROUP BY 1, 2 ORDER BY n DESC;
+
+import { calendarFeed } from './calendar.js';
 
 const SCHEMA = `CREATE TABLE IF NOT EXISTS city_requests (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -92,6 +95,11 @@ export default {
     if (url.pathname === '/api/request') {
       if (request.method !== 'POST') return new Response('Method not allowed', { status: 405, headers: { Allow: 'POST' } });
       return handleRequest(request, env);
+    }
+    const cal = url.pathname.match(/^\/api\/calendar\/([a-z0-9-]+)\.ics$/);
+    if (cal) {
+      if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('Method not allowed', { status: 405, headers: { Allow: 'GET' } });
+      return calendarFeed(request, env, cal[1]);
     }
     if (url.pathname.startsWith('/api/')) return new Response('Not found', { status: 404 });
     return env.ASSETS.fetch(request);

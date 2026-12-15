@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-f895aab1a22a26ab@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270207T020000Z
+DTEND:20270207T043000Z
+SUMMARY:Youth Council Sweethearts Dance
+LOCATION:1713 Erickson Knoll Ln\, Eagle Mountain\, UT 84005
+DESCRIPTION:7 PM to 9:30 PM. Youth Council Sweethearts Dance Teens\, grab 
+ your friends and get ready for a fun night out! Details: https://eaglemou
+ ntain.gov/events/2027-youth-council-sweethearts-dance/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/2027-youth-council-sweethearts-dance/
+END:VEVENT
+END:VCALENDAR

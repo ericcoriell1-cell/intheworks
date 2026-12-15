@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-3b2728b97d6eb3da@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270206T000000Z
+DTEND:20270206T020000Z
+SUMMARY:Senior Social - We love Our Seniors
+LOCATION:City Hall > City Council Chamber - 319 S. Saratoga Rd Saratoga Sp
+ rings UT 84045
+DESCRIPTION:5 PM to 7 PM. Join us for dinner\, mingling\, live music and d
+ ancing! Details: https://www.saratogasprings-ut.gov/calendar.aspx?EID=723
+ 9
+CATEGORIES:Community events
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7239
+END:VEVENT
+END:VCALENDAR

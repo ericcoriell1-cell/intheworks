@@ -4,6 +4,7 @@
  "meetings": [
   {"date": "2026-12-15", "time": "4 PM work session · 7 PM meeting", "city": "Eagle Mountain", "body": "City Council", "confirmed": true,
    "agenda": "https://www.utah.gov/pmn/sitemap/notice/1130251.html",
+   "projects": ["P-DDP153JQ"],
    "highlights": "Vote on adding about 240 acres to the Stadion data center agreement; storm water master plan hearing; power plant zoning rules; water rights code"},
   {"date": "2027-01-05", "time": "6 PM", "city": "Saratoga Springs", "body": "City Council", "confirmed": true},
   {"date": "2027-01-05", "time": "4 PM work session · 7 PM meeting", "city": "Eagle Mountain", "body": "City Council", "confirmed": true},

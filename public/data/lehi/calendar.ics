@@ -1,0 +1,718 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-KDNXJ302-2026-12-08-agenda@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:2300 West widening: funding agreements on the city council agenda
+LOCATION:Lehi City Council
+DESCRIPTION:Two funding agreements with Utah County were on the Lehi City 
+ Council's Dec 8 agenda. Construction timing not announced. Project: 2300 
+ West widening https://intheworksnews.com/lehi/projects/2300-west-widening
+ /
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/2300-west-widening/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-ERKGEHE6-2026-12-08-vote@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Holiday gas station and car wash\, Wildflower: city council consid
+ eration
+LOCATION:Saratoga Springs City Council
+DESCRIPTION:Went to the city council Dec 8 after a unanimous planning comm
+ ission recommendation. We'll confirm the vote when minutes post. Project:
+  Holiday gas station and car wash\, Wildflower https://intheworksnews.com
+ /lehi/projects/holiday-wildflower/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/holiday-wildflower/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-R45PENGR-2026-12-08-hearing@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Saratoga Springs Fire Station 3: hearing on borrowing up to $25 mi
+ llion for the station
+DESCRIPTION:Access road grading underway. Bond hearing held Dec 8. Project
+ : Saratoga Springs Fire Station 3 https://intheworksnews.com/lehi/project
+ s/ss-fire-station-3/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/ss-fire-station-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-B64MKK6B-2026-12-10-hearing@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Accessory apartments in Hidden Canyon: planning commission hearing
+LOCATION:Lehi Planning Commission
+DESCRIPTION:Planning commission hearing held Dec 10. The city council deci
+ des. Project: Accessory apartments in Hidden Canyon https://intheworksnew
+ s.com/lehi/projects/hidden-canyon-adus/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/hidden-canyon-adus/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-P3WEZ04N-2026-12-10-review@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:School district support services building: planning commission rev
+ iew of site plan and plat
+LOCATION:Saratoga Springs Planning Commission
+DESCRIPTION:Planning commission reviewed it Dec 10. The city council is th
+ e land use authority. Project: School district support services building 
+ https://intheworksnews.com/lehi/projects/lake-mountain-support-services/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/lake-mountain-support-service
+ s/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-QFS0RSQJ-2026-12-10-review@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Tesla Superchargers by Home Depot: planning commission review
+LOCATION:Saratoga Springs Planning Commission
+DESCRIPTION:Planning commission reviewed it Dec 10. The city council has t
+ he final say. Project: Tesla Superchargers by Home Depot https://inthewor
+ ksnews.com/lehi/projects/tesla-supercharger-west-lake/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/tesla-supercharger-west-lake/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-T17G2GH1-2026-12-10-hearing@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:West Lake Market shopping center: planning commission hearing
+LOCATION:Saratoga Springs Planning Commission
+DESCRIPTION:Planning commission hearing held Dec 10. Next stop: the city c
+ ouncil. Project: West Lake Market shopping center https://intheworksnews.
+ com/lehi/projects/west-lake-market/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/west-lake-market/
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2026-12-15-eagle-mountain-city-council@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T230000Z
+DTEND:20261216T040000Z
+SUMMARY:Eagle Mountain City Council
+LOCATION:Eagle Mountain City Hall\, 1650 E. Stagecoach Run\, Eagle Mountai
+ n\, UT
+DESCRIPTION:4 PM work session · 7 PM meeting. On the agenda: Vote on addi
+ ng about 240 acres to the Stadion data center agreement\; storm water mas
+ ter plan hearing\; power plant zoning rules\; water rights code Project: 
+ More land for Stadion data centers https://intheworksnews.com/lehi/projec
+ ts/stadion-data-centers/ Agenda: https://www.utah.gov/pmn/sitemap/notice/
+ 1130251.html How to comment: https://intheworksnews.com/lehi/meetings/
+CATEGORIES:Public meetings,Project milestones
+URL:https://www.utah.gov/pmn/sitemap/notice/1130251.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8344480b1582e298@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-11199e3f7ac4f5fa@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261216T160000Z
+DTEND:20261216T220000Z
+SUMMARY:American Red Cross Blood Drive
+LOCATION:1650 E. Stagecoach Run\, Eagle Mountain\, UT 84005
+DESCRIPTION:9 AM to 3 PM. Details: https://eaglemountain.gov/events/americ
+ an-red-cross-blood-drive/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/american-red-cross-blood-drive/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-58562d6d66cad04d@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261216T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e18040fa1fb9cb95@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261217T023000Z
+DTEND:20261217T030000Z
+SUMMARY:Celebrate in Saratoga - Letters to Santa Due
+LOCATION:City Hall - 319 S SARATOGA RD Saratoga Springs UT 84045-9600
+DESCRIPTION:7:30 PM to 8 PM. Details: https://www.saratogasprings-ut.gov/c
+ alendar.aspx?EID=6736
+CATEGORIES:Community events
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6be9d987b7607ba6@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261217T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-50448d97b4668152@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bag the Leaf
+DESCRIPTION:Eagle Mountain City’s Stormwater Department is bringing back
+  the Bag the Leaf program this fall to help residents properly dispose of
+  leaves and keep them out of the stormwater system. Details: https://eagl
+ emountain.gov/events/bag-the-leaf/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/bag-the-leaf/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1ac470d83f230d33@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261218T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ce75f5f717586a61@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261219T160000Z
+SUMMARY:Breakfast with Santa
+LOCATION:Thanksgiving Point (Other)
+DESCRIPTION:9 AM. Make holiday memories with the man in the red suit! Deta
+ ils: https://thanksgivingpoint.org/events/breakfast-with-santa/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/breakfast-with-santa/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-60588c30cc5f192e@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261219T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20880410cf3d5a30@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261221T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-eb646ef1a9ae52fa@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261222T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7db1712c0b437ede@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261223T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3cc2c0de0ba02dcd@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261223T230000Z
+SUMMARY:Toy Closet Closes
+LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
+DESCRIPTION:4 PM. The library is pleased to offer a Holiday Toy Closet to 
+ support families in need this season. Details: https://eaglemountain.gov/
+ events/toy-closet-closes-2/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/toy-closet-closes-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-be1c269abe6f982f@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261224T003000Z
+DTEND:20261227T030000Z
+SUMMARY:Library Closed
+LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
+DESCRIPTION:5:30 PM. The Eagle Mountain Public Library will close early (5
+ :30 PM) on December 23 and remain closed through December 26 in holiday o
+ bservance. Details: https://eaglemountain.gov/events/library-closed-24/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/library-closed-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-67aaa708dbcee692@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261226
+SUMMARY:City Offices Closed
+DESCRIPTION:Details: https://eaglemountain.gov/events/city-offices-closed/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/city-offices-closed/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a258b650107a15ed@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261224T200000Z
+DTEND:20261225T010000Z
+SUMMARY:City Offices Closed at 1 PM
+LOCATION:Saratoga Springs UT 84045
+DESCRIPTION:1 PM to 6 PM. City offices closing early at 1 PM. Details: htt
+ ps://www.saratogasprings-ut.gov/calendar.aspx?EID=6803
+CATEGORIES:Closures
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6803
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fb10a48cd6a92d25@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261225T140000Z
+DTEND:20261226T010000Z
+SUMMARY:City Offices Closed
+LOCATION:City offices Closed for Christmas Day - Saratoga Springs UT 84045
+DESCRIPTION:7 AM to 6 PM. City offices closed for Christmas Day. Details: 
+ https://www.saratogasprings-ut.gov/calendar.aspx?EID=6701
+CATEGORIES:Closures
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6701
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-13bcc955c2199306@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261226T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7e154f493fd8b00c@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261228T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7995b6141e0355e8@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261229T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-aaf5d556db0c44e4@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261230T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b55da702e8f5ee69@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Luminaria New Year's Eve Celebration
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:Count down to 2027 together\, even your little ones! Details: 
+ https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebration/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebrati
+ on/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b741892fa38f1992@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Noon Year's Eve
+LOCATION:Thanksgiving Point (Museum Of Natural Curiosity)
+DESCRIPTION:Ring in 2027 before bedtime at Noon Year’s Eve! Join us at M
+ useum of Natural Curiosity on December 31 from 10 AM to 1 PM for festive 
+ crafts\, balloon animals\, a 2027 photo booth\, and self-inflating… Det
+ ails: https://thanksgivingpoint.org/events/noon-years-eve/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/noon-years-eve/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-57397fee8fb6752c@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261231T183000Z
+DTEND:20261231T193000Z
+SUMMARY:Noon Year’s Eve
+LOCATION:1650 E. Stagecoach Run\, Eagle Mountain\, UT 84005
+DESCRIPTION:11:30 AM to 12:30 PM. Noon Year’s Eve Party (All Ages) Come 
+ ring in 2027 early with an easy craft\, silly dance party\, noise makers\
+ , and count down to noon! Details: https://eaglemountain.gov/events/noon-
+ years-eve-3/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/noon-years-eve-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ac4c96f1dde691d2@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261231T220000Z
+DTEND:20270101T010000Z
+SUMMARY:City Offices Closed at 3 PM
+LOCATION:Saratoga Springs UT 84045
+DESCRIPTION:3 PM to 6 PM. City offices will close early at 3 PM. Details: 
+ https://www.saratogasprings-ut.gov/calendar.aspx?EID=6804
+CATEGORIES:Closures
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6804
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-776029fc847c95f1@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20261231T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b09945a003f4086e@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T003000Z
+SUMMARY:Library Closes Early
+LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
+DESCRIPTION:5:30 PM. Details: https://eaglemountain.gov/events/library-clo
+ ses-early-6/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/library-closes-early-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-88c32ec0fd310576@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Luminaria New Year's Eve Celebration
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:Count down to 2027 together\, even your little ones! Details: 
+ https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebration/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebrati
+ on/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-15792b0e10abff01@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T140000Z
+DTEND:20270102T010000Z
+SUMMARY:City Offices Closed
+LOCATION:City offices closed for New Year's Day - Saratoga Springs UT 8404
+ 5
+DESCRIPTION:7 AM to 6 PM. City offices closed for New Year's Day. Details:
+  https://www.saratogasprings-ut.gov/calendar.aspx?EID=6702
+CATEGORIES:Closures
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6702
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-52b4a5c55445b5f6@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T150000Z
+DTEND:20270101T160000Z
+SUMMARY:City Office Closure
+DESCRIPTION:8 AM to 9 AM. Details: https://eaglemountain.gov/events/city-o
+ ffice-closure/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/city-office-closure/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-142539b077e4d6dd@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-51b8d5fa1aca1c09@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270102T230000Z
+SUMMARY:Luminaria
+LOCATION:Thanksgiving Point (Ashton Gardens)
+DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
+ ing wonderland where the lights are only the beginning. Details: https://
+ thanksgivingpoint.org/events/luminaria/
+CATEGORIES:Community events
+URL:https://thanksgivingpoint.org/events/luminaria/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e65f647ed93fdf87@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270103T010000Z
+DTEND:20270103T030000Z
+SUMMARY:Thir-Tea Celebration
+LOCATION:City Hall > City Council Chamber - 319 S. Saratoga Rd Saratoga Sp
+ rings UT 84045
+DESCRIPTION:6 PM to 8 PM. Event for kids 12 and under. Details: https://ww
+ w.saratogasprings-ut.gov/calendar.aspx?EID=7238
+CATEGORIES:Community events
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7238
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-05-eagle-mountain-city-council@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270105T230000Z
+DTEND:20270106T040000Z
+SUMMARY:Eagle Mountain City Council
+LOCATION:Eagle Mountain City Hall\, 1650 E. Stagecoach Run\, Eagle Mountai
+ n\, UT
+DESCRIPTION:4 PM work session · 7 PM meeting. How to comment: https://int
+ heworksnews.com/lehi/meetings/
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-05-saratoga-springs-city-council@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270106T010000Z
+DTEND:20270106T030000Z
+SUMMARY:Saratoga Springs City Council
+LOCATION:Saratoga Springs City Hall\, 319 S. Saratoga Road\, Saratoga Spri
+ ngs\, UT
+DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ /
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-12-eagle-mountain-planning-commission@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270113T003000Z
+DTEND:20270113T033000Z
+SUMMARY:Eagle Mountain Planning Commission
+LOCATION:Eagle Mountain City Hall\, 1650 E. Stagecoach Run\, Eagle Mountai
+ n\, UT
+DESCRIPTION:5:30 PM · hearings 6:30 PM. How to comment: https://inthework
+ snews.com/lehi/meetings/ Date follows the regular schedule\; confirm when
+  the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-12-lehi-city-council@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270113T020000Z
+DTEND:20270113T040000Z
+SUMMARY:Lehi City Council
+LOCATION:Lehi City Hall\, 131 N. 100 E.\, Lehi\, UT
+DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-14-saratoga-springs-planning-commission@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270115T010000Z
+DTEND:20270115T030000Z
+SUMMARY:Saratoga Springs Planning Commission
+LOCATION:Saratoga Springs City Hall\, 319 S. Saratoga Road\, Saratoga Spri
+ ngs\, UT
+DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-14-lehi-planning-commission@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270115T020000Z
+DTEND:20270115T040000Z
+SUMMARY:Lehi Planning Commission
+LOCATION:Lehi City Hall\, 131 N. 100 E.\, Lehi\, UT
+DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fb111644a05a4547@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270118T140000Z
+DTEND:20270119T010000Z
+SUMMARY:City Offices Closed
+LOCATION:Saratoga Springs UT 84045
+DESCRIPTION:7 AM to 6 PM. City offices will be closed for Martin Luther Ki
+ ng Jr. Day Details: https://www.saratogasprings-ut.gov/calendar.aspx?EID=
+ 7209
+CATEGORIES:Closures
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7209
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-19-eagle-mountain-city-council@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270119T230000Z
+DTEND:20270120T040000Z
+SUMMARY:Eagle Mountain City Council
+LOCATION:Eagle Mountain City Hall\, 1650 E. Stagecoach Run\, Eagle Mountai
+ n\, UT
+DESCRIPTION:4 PM work session · 7 PM meeting. How to comment: https://int
+ heworksnews.com/lehi/meetings/
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-19-saratoga-springs-city-council@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270120T010000Z
+DTEND:20270120T030000Z
+SUMMARY:Saratoga Springs City Council
+LOCATION:Saratoga Springs City Hall\, 319 S. Saratoga Road\, Saratoga Spri
+ ngs\, UT
+DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ /
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f8c47e23d899b2ac@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270122T020000Z
+DTEND:20270122T040000Z
+SUMMARY:Miss Saratoga Springs - Mandatory Parent Meeting
+LOCATION:Public Safety Building - 367 S. Saratoga Road Suite 120 Saratoga 
+ Springs UT 84045
+DESCRIPTION:7 PM to 9 PM. For participants in the Miss Saratoga Springs Pa
+ geant. Details: https://www.saratogasprings-ut.gov/calendar.aspx?EID=7241
+CATEGORIES:Community events
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7241
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-26-eagle-mountain-planning-commission@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270127T003000Z
+DTEND:20270127T033000Z
+SUMMARY:Eagle Mountain Planning Commission
+LOCATION:Eagle Mountain City Hall\, 1650 E. Stagecoach Run\, Eagle Mountai
+ n\, UT
+DESCRIPTION:5:30 PM · hearings 6:30 PM. How to comment: https://inthework
+ snews.com/lehi/meetings/ Date follows the regular schedule\; confirm when
+  the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-26-lehi-city-council@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270127T020000Z
+DTEND:20270127T040000Z
+SUMMARY:Lehi City Council
+LOCATION:Lehi City Hall\, 131 N. 100 E.\, Lehi\, UT
+DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-28-saratoga-springs-planning-commission@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270129T010000Z
+DTEND:20270129T030000Z
+SUMMARY:Saratoga Springs Planning Commission
+LOCATION:Saratoga Springs City Hall\, 319 S. Saratoga Road\, Saratoga Spri
+ ngs\, UT
+DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-28-lehi-planning-commission@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270129T020000Z
+DTEND:20270129T040000Z
+SUMMARY:Lehi Planning Commission
+LOCATION:Lehi City Hall\, 131 N. 100 E.\, Lehi\, UT
+DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3b2728b97d6eb3da@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270206T000000Z
+DTEND:20270206T020000Z
+SUMMARY:Senior Social - We love Our Seniors
+LOCATION:City Hall > City Council Chamber - 319 S. Saratoga Rd Saratoga Sp
+ rings UT 84045
+DESCRIPTION:5 PM to 7 PM. Join us for dinner\, mingling\, live music and d
+ ancing! Details: https://www.saratogasprings-ut.gov/calendar.aspx?EID=723
+ 9
+CATEGORIES:Community events
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7239
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f895aab1a22a26ab@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270207T020000Z
+DTEND:20270207T043000Z
+SUMMARY:Youth Council Sweethearts Dance
+LOCATION:1713 Erickson Knoll Ln\, Eagle Mountain\, UT 84005
+DESCRIPTION:7 PM to 9:30 PM. Youth Council Sweethearts Dance Teens\, grab 
+ your friends and get ready for a fun night out! Details: https://eaglemou
+ ntain.gov/events/2027-youth-council-sweethearts-dance/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/2027-youth-council-sweethearts-dance/
+END:VEVENT
+END:VCALENDAR

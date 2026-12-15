@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-67aaa708dbcee692@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261226
+SUMMARY:City Offices Closed
+DESCRIPTION:Details: https://eaglemountain.gov/events/city-offices-closed/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/city-offices-closed/
+END:VEVENT
+END:VCALENDAR

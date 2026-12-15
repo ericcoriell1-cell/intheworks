@@ -82,7 +82,15 @@
    "scope": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "reviewed": true
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-10",
+     "kind": "hearing",
+     "label": "Planning commission hearing",
+     "body": "Planning Commission"
+    }
+   ]
   },
   {
    "id": "P-0MKR80AN",
@@ -388,7 +396,15 @@
    "scope": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "reviewed": true
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-10",
+     "kind": "review",
+     "label": "Planning commission review",
+     "body": "Planning Commission"
+    }
+   ]
   },
   {
    "id": "P-ERKGEHE6",
@@ -416,7 +432,15 @@
    "scope": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "reviewed": true
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "kind": "vote",
+     "label": "City council consideration",
+     "body": "City Council"
+    }
+   ]
   },
   {
    "id": "P-KDNXJ302",
@@ -482,7 +506,15 @@
    "scope": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "reviewed": true
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "kind": "agenda",
+     "label": "Funding agreements on the city council agenda",
+     "body": "City Council"
+    }
+   ]
   },
   {
    "id": "P-B64MKK6B",
@@ -510,7 +542,15 @@
    "scope": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "reviewed": true
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-10",
+     "kind": "hearing",
+     "label": "Planning commission hearing",
+     "body": "Planning Commission"
+    }
+   ]
   },
   {
    "id": "P-DDP153JQ",
@@ -584,7 +624,15 @@
    "scope": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-15",
-   "reviewed": true
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-15",
+     "kind": "vote",
+     "label": "City council vote on adding about 240 acres",
+     "body": "City Council"
+    }
+   ]
   },
   {
    "id": "P-V9EMZKA4",
@@ -1974,7 +2022,15 @@
    "scope": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "reviewed": true
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-10",
+     "kind": "review",
+     "label": "Planning commission review of site plan and plat",
+     "body": "Planning Commission"
+    }
+   ]
   },
   {
    "id": "P-R45PENGR",
@@ -2001,7 +2057,14 @@
    "scope": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "reviewed": true
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "kind": "hearing",
+     "label": "Hearing on borrowing up to $25 million for the station"
+    }
+   ]
   }
  ]
 }

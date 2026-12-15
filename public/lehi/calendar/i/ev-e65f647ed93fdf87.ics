@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works Lehi
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-e65f647ed93fdf87@intheworksnews.com
+DTSTAMP:20261215T000000Z
+DTSTART:20270103T010000Z
+DTEND:20270103T030000Z
+SUMMARY:Thir-Tea Celebration
+LOCATION:City Hall > City Council Chamber - 319 S. Saratoga Rd Saratoga Sp
+ rings UT 84045
+DESCRIPTION:6 PM to 8 PM. Event for kids 12 and under. Details: https://ww
+ w.saratogasprings-ut.gov/calendar.aspx?EID=7238
+CATEGORIES:Community events
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7238
+END:VEVENT
+END:VCALENDAR
