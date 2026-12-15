@@ -7,7 +7,7 @@ Railway cron. Records land in Supabase (`raw.*` tables). Plan and decisions:
 ```
 python -m collectors list                          # the source catalog (config/sources.json)
 python -m collectors run ut-pmn --dry-run --limit 5 --out /tmp/pmn.jsonl   # no database needed
-DATABASE_URL=... python -m collectors sync-sources # write the catalog to ops.sources
+DATABASE_URL=... python -m collectors sync-sources # write the catalog to ops.sources (admin login only; the scraper login cannot change the catalog)
 DATABASE_URL=... python -m collectors run ut-pmn   # a real run
 DATABASE_URL=... python -m collectors health       # last run per source; exit 1 if any need a look
 ```
