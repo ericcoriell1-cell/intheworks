@@ -26,7 +26,12 @@
     // Supabase project + its PUBLIC (publishable) key, for the private calendar feed. The database
     // decides what a token may see; this key alone reads nothing but the publish views.
     "SUPABASE_URL": "https://gluxciaitkjmewlcogli.supabase.co",
-    "SUPABASE_KEY": "sb_publishable_XzSKzNFHN-WvdZBO3vVxpw_e-RL6bv5"
+    "SUPABASE_KEY": "sb_publishable_XzSKzNFHN-WvdZBO3vVxpw_e-RL6bv5",
+    // Staging Supabase project (free), used on preview URLs only (see isPreview in src/worker.js).
+    "STAGING_SUPABASE_URL": "https://koxordlfqmcpobtlnmdq.supabase.co",
+    "STAGING_SUPABASE_KEY": "sb_publishable_7ECo55Yw3ECDOZuKSpbuwQ_w2ld5tA5"
   },
+  // Branch pushes get their own preview URL (<branch>-intheworks.<account>.workers.dev).
+  "preview_urls": true,
   "observability": { "enabled": true }
 }

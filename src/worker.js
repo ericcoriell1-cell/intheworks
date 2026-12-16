@@ -10,6 +10,11 @@
 // GET  /api/calendar/<corridor>.ics?cat=..&town=..  ->  filtered calendar feed (src/calendar.js)
 // GET  /api/zoned/calendar/<token>.ics  ->  a Zoned subscriber's private feed (src/zoned_calendar.js)
 // POST /api/request  ->  stores a "bring In the Works to my city" request in D1.
+//
+// Preview hosts (*.workers.dev: one preview URL per branch from Workers Builds) are the staging
+// site: every page carries a "Preview" bar and noindex, /zoned/ is served in place instead of
+// forwarding to the live Zoned host, the Zoned calendar feed reads the STAGING Supabase project,
+// and /api/request answers without writing to the live D1 database.
 // View requests in the Cloudflare dashboard: Storage & Databases → D1 → intheworks → Console:
 //   SELECT lower(city) AS city, upper(state) AS state, count(*) AS n
 //   FROM city_requests GROUP BY 1, 2 ORDER BY n DESC;
@@ -62,6 +67,8 @@ async function handleRequest(request, env) {
 
   // Honeypot: real people never fill this hidden field. Pretend success.
   if (clean(data.website, 200)) return reply(request, 200, { ok: true, city: clean(data.city, 80) });
+  // Previews check the form end to end but never write to the live database.
+  if (env.PREVIEW === '1') return reply(request, 200, { ok: true, city: clean(data.city, 80), preview: true });
 
   const row = {
     city: clean(data.city, 80),
@@ -96,6 +103,24 @@ async function handleRequest(request, env) {
   return reply(request, 200, { ok: true, city: row.city });
 }
 
+// True on Workers Builds preview URLs (and the workers.dev address), never on the live domains.
+export function isPreview(url) {
+  return url.hostname.toLowerCase().endsWith('.workers.dev');
+}
+
+// Preview responses: noindex everywhere, plus a small fixed bar on HTML pages.
+const PREVIEW_BAR = '<div style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;padding:6px 12px;'
+  + 'background:#b45309;color:#fff;font:600 13px/1.4 system-ui,sans-serif;text-align:center">'
+  + 'Preview \u2014 not the live site. Data and sign-ins use the staging database.</div>';
+
+function markPreview(res) {
+  const h = new Headers(res.headers);
+  h.set('X-Robots-Tag', 'noindex, nofollow');
+  const out = new Response(res.body, { status: res.status, statusText: res.statusText, headers: h });
+  if (!(h.get('Content-Type') || '').includes('text/html')) return out;
+  return new HTMLRewriter().on('body', { element(el) { el.append(PREVIEW_BAR, { html: true }); } }).transform(out);
+}
+
 function zonedRoute(request, env, url) {
   const host = url.hostname.toLowerCase();
   const zhost = (env.ZONED_HOST || '').toLowerCase();
@@ -121,7 +146,7 @@ function zonedRoute(request, env, url) {
       return res;
     });
   }
-  if (zhost && env.ZONED_REDIRECT === '1' && (url.pathname === '/zoned' || url.pathname.startsWith('/zoned/'))) {
+  if (zhost && env.ZONED_REDIRECT === '1' && !isPreview(url) && (url.pathname === '/zoned' || url.pathname.startsWith('/zoned/'))) {
     return Response.redirect(`https://${zhost}${url.pathname.slice('/zoned'.length) || '/'}${url.search}`, 301);
   }
   return null;
@@ -130,6 +155,17 @@ function zonedRoute(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (!isPreview(url)) return route(request, env, url);
+    if (url.pathname === '/robots.txt') {
+      return new Response('User-agent: *\nDisallow: /\n', { headers: { 'Content-Type': 'text/plain', 'X-Robots-Tag': 'noindex' } });
+    }
+    const penv = { ...env, SUPABASE_URL: env.STAGING_SUPABASE_URL, SUPABASE_KEY: env.STAGING_SUPABASE_KEY, PREVIEW: '1' };
+    return markPreview(await route(request, penv, url));
+  }
+};
+
+async function route(request, env, url) {
+  {
     const z = await zonedRoute(request, env, url);
     if (z) return z;
     if (url.pathname === '/api/request') {
@@ -149,4 +185,4 @@ export default {
     if (url.pathname.startsWith('/api/')) return new Response('Not found', { status: 404 });
     return env.ASSETS.fetch(request);
   }
-};
+}
