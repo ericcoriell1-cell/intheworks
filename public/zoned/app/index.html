@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zoned portal</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#141816">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@700;800;900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="ahead">
+  <a class="zlogo" href="#/" aria-label="Zoned portal home"><b>ZONED</b><span class="zn-pro" id="tier">PRO</span></a>
+  <span class="market" id="market"></span>
+  <span class="grow"></span>
+  <span class="who" id="who"></span>
+  <button class="ghost small" id="signout" hidden>Sign out</button>
+</header>
+<div class="shell">
+  <nav class="side" id="nav" aria-label="Portal" hidden>
+    <a href="#/" data-r="week">This week</a>
+    <a href="#/projects" data-r="projects">Projects</a>
+    <a href="#/account" data-r="account">Team and billing</a>
+    <p class="sidenote">Map layers, watch areas, alerts and downloads arrive with the next update.</p>
+  </nav>
+  <main id="main" tabindex="-1"><p class="muted">Loading…</p></main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js" integrity="sha384-FwcSWLQVADltHPNUvAcFYVAWQOxfo21+ooyn1d4/w2k41CctUzs4Fn9o3nO11RE7" crossorigin="anonymous"></script>
+<script src="app.js"></script>
+</body>
+</html>

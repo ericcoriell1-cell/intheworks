@@ -22,7 +22,11 @@
     "ZONED_ALIASES": "zonedintel.com,www.zonedintel.com",
     // "1" = intheworksnews.com/zoned/* forwards to ZONED_HOST. Turn on only after the
     // zoned. custom domain is added and verified (also set SUBDOMAIN_LIVE in tools/zoned.py).
-    "ZONED_REDIRECT": "1"
+    "ZONED_REDIRECT": "1",
+    // Supabase project + its PUBLIC (publishable) key, for the private calendar feed. The database
+    // decides what a token may see; this key alone reads nothing but the publish views.
+    "SUPABASE_URL": "https://gluxciaitkjmewlcogli.supabase.co",
+    "SUPABASE_KEY": "sb_publishable_XzSKzNFHN-WvdZBO3vVxpw_e-RL6bv5"
   },
   "observability": { "enabled": true }
 }

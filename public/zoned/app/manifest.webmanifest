@@ -1,0 +1,10 @@
+{
+  "name": "Zoned, by In the Works",
+  "short_name": "Zoned",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "background_color": "#1B1F1D",
+  "theme_color": "#141816",
+  "icons": []
+}
