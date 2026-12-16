@@ -211,6 +211,7 @@
     try {
       if (h.startsWith('p/')) await projectPage(decodeURIComponent(h.slice(2)));
       else if (h === 'projects') await projectList();
+      else if (h === 'map') await mapPage();
       else if (h === 'account') await account();
       else await week();
     } catch (e) {
@@ -299,6 +300,97 @@
       $('#st').onchange = (e) => { S.f.status = e.target.value; draw(); };
     }
     draw();
+  }
+
+  // ------------------------------------------------------------------ map
+  // Same behavior as the free site map: a multi-select town picker above the status toggles, status
+  // toggles in two rows, and a list that shows only what is on screen as the map moves.
+  const MAP_LIB = 'https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl';
+  const MAP_SRI = { js: 'sha384-nXMl9YiLoSG5KBPTFgvxVuIqQQcqIvo0bFrvoEaGJC6r7IibIzF1S36Zbf/sKBtL',
+                    css: 'sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK' };
+  const MAP_STATUS = [['review', 'Under review'], ['done', 'Open or finished'], ['approved', 'Approved'], ['building', 'Under construction']];
+  const MAP_COLOR = { review: '#F2B33D', approved: '#8EC5FF', building: '#7FD1A8', done: '#9AA9A2' };
+
+  function loadMapLib() {
+    if (window.maplibregl) return Promise.resolve();
+    if (!loadMapLib.p) loadMapLib.p = new Promise((ok, fail) => {
+      const css = Object.assign(document.createElement('link'), { rel: 'stylesheet', href: MAP_LIB + '.css', integrity: MAP_SRI.css, crossOrigin: 'anonymous' });
+      const js = Object.assign(document.createElement('script'), { src: MAP_LIB + '.js', integrity: MAP_SRI.js, crossOrigin: 'anonymous', onload: ok, onerror: () => { loadMapLib.p = null; fail(new Error('the map could not load')); } });
+      document.head.append(css, js);
+    });
+    return loadMapLib.p;
+  }
+
+  function bbox(g) {
+    const b = [180, 90, -180, -90];
+    const walk = (c) => { if (typeof c[0] === 'number') { b[0] = Math.min(b[0], c[0]); b[1] = Math.min(b[1], c[1]); b[2] = Math.max(b[2], c[0]); b[3] = Math.max(b[3], c[1]); } else c.forEach(walk); };
+    if (g.type === 'GeometryCollection') g.geometries.forEach((x) => walk(x.coordinates)); else walk(g.coordinates);
+    return b;
+  }
+
+  async function mapPage() {
+    const ps = await projects();
+    const towns = [...new Set(ps.map((p) => p.city).filter(Boolean))].sort();
+    const mf = S.mf || (S.mf = { towns: new Set(), status: new Set(MAP_STATUS.map(([k]) => k)) });
+    const placed = ps.filter((p) => p.geometry).map((p) => ({ p, b: bbox(p.geometry) }));
+    const count = (k) => ps.filter((p) => p.status === k && (!mf.towns.size || mf.towns.has(p.city))).length;
+    main.innerHTML = `<h1>Map</h1>
+      <div class="mapgrid">
+        <div class="mapbox"><div id="map" role="region" aria-label="Project map"></div></div>
+        <aside class="mapside">
+          <details class="townsel" id="towns"><summary class="field"><span id="townlbl"></span></summary>
+            <div class="townmenu">${towns.map((t) => `<label><input type="checkbox" value="${esc(t)}" ${mf.towns.has(t) ? 'checked' : ''}> ${esc(t)}</label>`).join('')}
+              <button type="button" class="ghost small" id="alltowns">All towns</button></div></details>
+          <div class="stgrid" role="group" aria-label="Filter by status">${MAP_STATUS.map(([k, v]) =>
+            `<label class="stchip"><input type="checkbox" value="${k}" ${mf.status.has(k) ? 'checked' : ''}><span class="dot" style="background:${MAP_COLOR[k]}"></span>${v} <b data-n="${k}"></b></label>`).join('')}</div>
+          <p class="muted small" id="mn"></p>
+          <ul class="mlist" id="ml"></ul>
+        </aside>
+      </div>`;
+    const keep = (p) => mf.status.has(p.status) && (!mf.towns.size || mf.towns.has(p.city));
+    let map;
+    const draw = () => {
+      $('#townlbl').textContent = !mf.towns.size ? 'All towns' : mf.towns.size <= 2 ? [...mf.towns].join(', ') : `${mf.towns.size} towns`;
+      main.querySelectorAll('[data-n]').forEach((b) => b.textContent = count(b.dataset.n));
+      const shown = placed.filter((x) => keep(x.p));
+      if (map && map.getSource('p')) map.getSource('p').setData({ type: 'FeatureCollection', features: shown.map(({ p }) => ({ type: 'Feature', id: p.id, geometry: p.geometry, properties: { id: p.id, title: p.title, status: p.status } })) });
+      let inView = shown;
+      if (map) {
+        const v = map.getBounds(), w = v.getWest(), s = v.getSouth(), e = v.getEast(), n = v.getNorth();
+        inView = shown.filter(({ b }) => b[0] <= e && b[2] >= w && b[1] <= n && b[3] >= s);
+      }
+      const off = ps.filter((p) => !p.geometry && keep(p)).length;
+      $('#mn').textContent = `${inView.length} on screen${off ? ` · ${off} not on the map yet` : ''}`;
+      $('#ml').innerHTML = inView.map(({ p }) => `<li><a class="link" href="#/p/${esc(p.id)}"><span class="dot" style="background:${MAP_COLOR[p.status] || '#999'}"></span>${esc(p.title)}</a>
+        <div class="muted small">${esc(p.city || '')}${p.type ? ' · ' + esc(p.type) : ''}</div></li>`).join('') || '<li class="muted small">Nothing here. Zoom out or move the map.</li>';
+    };
+    main.querySelectorAll('#towns input').forEach((i) => i.onchange = () => { i.checked ? mf.towns.add(i.value) : mf.towns.delete(i.value); draw(); });
+    $('#alltowns').onclick = () => { mf.towns.clear(); main.querySelectorAll('#towns input').forEach((i) => i.checked = false); draw(); };
+    document.addEventListener('click', function close(e) { const d = $('#towns'); if (!d) return document.removeEventListener('click', close); if (!d.contains(e.target)) d.open = false; });
+    main.querySelectorAll('.stgrid input').forEach((i) => i.onchange = () => { i.checked ? mf.status.add(i.value) : mf.status.delete(i.value); draw(); });
+    draw();
+    try { await loadMapLib(); } catch (e) { $('#map').innerHTML = `<p class="err" style="padding:16px">${esc(e.message)}. The list still works.</p>`; return; }
+    if (!$('#map')) return;   // left the page while the map loaded
+    map = new maplibregl.Map({ container: 'map', style: 'https://tiles.openfreemap.org/styles/positron', attributionControl: { compact: true } });
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }));
+    if (placed.length) {
+      const all = placed.reduce((a, { b }) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])], [180, 90, -180, -90]);
+      map.fitBounds([[all[0], all[1]], [all[2], all[3]]], { padding: 30, duration: 0 });
+    }
+    map.on('load', () => {
+      const color = ['match', ['get', 'status'], ...Object.entries(MAP_COLOR).flat(), '#999'];
+      map.addSource('p', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      map.addLayer({ id: 'fill', type: 'fill', source: 'p', filter: ['==', ['geometry-type'], 'Polygon'], paint: { 'fill-color': color, 'fill-opacity': 0.35 } });
+      map.addLayer({ id: 'line', type: 'line', source: 'p', filter: ['!=', ['geometry-type'], 'Point'], paint: { 'line-color': color, 'line-width': 2 } });
+      map.addLayer({ id: 'pt', type: 'circle', source: 'p', filter: ['==', ['geometry-type'], 'Point'], paint: { 'circle-color': color, 'circle-radius': 7, 'circle-stroke-color': '#141816', 'circle-stroke-width': 2 } });
+      ['fill', 'line', 'pt'].forEach((l) => {
+        map.on('click', l, (e) => { const f = e.features[0]; new maplibregl.Popup({ offset: 8 }).setLngLat(e.lngLat).setHTML(`<a href="#/p/${esc(f.properties.id)}">${esc(f.properties.title)}</a>`).addTo(map); });
+        map.on('mouseenter', l, () => map.getCanvas().style.cursor = 'pointer');
+        map.on('mouseleave', l, () => map.getCanvas().style.cursor = '');
+      });
+      draw();
+    });
+    map.on('moveend', draw);
   }
 
   async function projectPage(id) {
