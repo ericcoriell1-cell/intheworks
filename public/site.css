@@ -449,3 +449,4 @@ nav a.zn:hover{background:#000;color:#F6C460}
 .tp-map{margin:8px 0 2px}
 .side .pfilters{gap:6px}.side .pfilters .fchip{white-space:nowrap;font-size:13.5px;padding:6px 9px;gap:5px}
 .fchip input{flex-shrink:0}
+.inview{font-size:13px;color:var(--muted);margin:0 0 8px}.inview:empty{display:none}
