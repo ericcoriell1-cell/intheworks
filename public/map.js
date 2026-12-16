@@ -91,11 +91,23 @@
     const boxes = [...document.querySelectorAll('.pfilters input')];
     // Towns come from the shared town picker (site.js); names match the GeoJSON "city" property.
     const townNames = () => (window.itwTowns ? window.itwTowns.get() : []).map(t => {
-      const b = document.querySelector('.townpick button[data-town="' + t + '"]'); return b ? b.dataset.name : t; });
+      const b = document.querySelector('.townpick input[value="' + t + '"]'); return b ? b.dataset.name : t; });
     let fitted = false;
-    const apply = () => {
+    const apply = keep => {
       const on = boxes.filter(b => b.checked).map(b => b.value), towns = townNames();
-      list.querySelectorAll('li').forEach(li => li.hidden = !(on.includes(li.dataset.status) && (!towns.length || towns.includes(li.dataset.city))));
+      // Only what's on screen: a project shows in the list when its shape touches the map view.
+      // Projects not on the map yet show only when every mapped project is in view.
+      const view = map.getBounds ? map.getBounds() : null;
+      const seen = f => !view || (b => view.getWest() <= b.getEast() && view.getEast() >= b.getWest() &&
+        view.getSouth() <= b.getNorth() && view.getNorth() >= b.getSouth())(bounds(f));
+      const allIn = fc.features.every(seen);
+      let n = 0;
+      list.querySelectorAll('li').forEach(li => {
+        const f = byId[li.dataset.id];
+        li.hidden = !(on.includes(li.dataset.status) && (!towns.length || towns.includes(li.dataset.city)) && (f ? seen(f) : allIn));
+        if (!li.hidden) n++;
+      });
+      if (count) count.textContent = allIn ? '' : (n ? `${n} project${n === 1 ? '' : 's'} in this part of the map. Zoom out or drag to see more.` : 'No projects in this part of the map. Zoom out or drag to see more.');
       const filt = ['all', ['in', ['get', 'status'], ['literal', on]]].concat(towns.length ? [['in', ['get', 'city'], ['literal', towns]]] : []);
       if (map.getLayer('pin')) {
         map.setFilter('pin', filt);
@@ -103,7 +115,7 @@
         map.setFilter('outline', ['all', ['==', ['geometry-type'], 'Polygon'], filt]);
         map.setFilter('road', ['all', ['==', ['geometry-type'], 'LineString'], filt]);
       }
-      popup.remove();
+      if (keep !== true) popup.remove();
     };
     // Zoom to the towns picked (all projects when "All towns")
     const fitTowns = () => {
@@ -112,7 +124,10 @@
       if (!b.isEmpty()) map.fitBounds(b, { padding: 40, maxZoom: 15, duration: fitted ? 600 : 0 });
       fitted = true;
     };
-    boxes.forEach(b => b.addEventListener('change', apply));
+    boxes.forEach(b => b.addEventListener('change', () => apply()));
+    const count = document.createElement('p'); count.className = 'inview'; count.setAttribute('aria-live', 'polite');
+    list.before(count);
+    map.on('moveend', () => apply(true));
     if (window.itwTowns) window.itwTowns.on(() => { apply(); fitTowns(); });
     // A town picked on another page applies here too
     if (window.itwTowns && window.itwTowns.get().length) {

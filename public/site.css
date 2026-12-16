@@ -424,11 +424,17 @@ nav a.zn:hover{background:#000;color:#F6C460}
 /* Town picker: front page, map, calendar (site.js keeps them in sync) */
 [hidden]{display:none!important}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.townpick{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-.townpick .tpl{font:700 13px/1 Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-right:4px}
-.townpick button{font:600 15px/1 Inter,Arial,sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:9px 14px;min-height:40px;cursor:pointer}
-.townpick button:hover{border-color:var(--green)}
-.townpick button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.townpick{position:relative;display:inline-block}
+.townpick summary{list-style:none;display:inline-flex;align-items:center;gap:8px;cursor:pointer;border:1.5px solid var(--line);border-radius:8px;background:#fff;padding:8px 12px;min-height:40px;font:600 15px/1 Inter,Arial,sans-serif;color:var(--ink)}
+.townpick summary::-webkit-details-marker{display:none}
+.townpick summary:hover,.townpick[open] summary{border-color:var(--green)}
+.townpick summary svg{width:16px;height:16px}
+.townpick .tpl{font:700 12px/1 Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.tp-drop{position:absolute;z-index:6;top:calc(100% + 4px);left:0;min-width:230px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:6px;max-height:320px;overflow-y:auto}
+.tp-drop label{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:6px;font-size:15px;cursor:pointer}
+.tp-drop label:hover{background:var(--sand)}
+.tp-drop input{accent-color:var(--green);width:17px;height:17px;margin:0}
+.tp-drop .tp-all{border-bottom:1px solid var(--line);border-radius:6px 6px 0 0;margin-bottom:4px}
 .nlnote{font-size:13px;color:var(--muted);margin:8px 0 0;line-height:1.45}
 .fsub .nlnote{color:#CFE3DA;margin:10px 0 0}
 .front-towns{padding:22px 0 0}.front-towns .wrap{display:block}
@@ -436,7 +442,11 @@ nav a.zn:hover{background:#000;color:#F6C460}
 .tp-map{margin:6px 0 2px}
 .maphead{padding-bottom:12px}
 .calpage .townpick{margin:0 0 12px}.calpage .townpick + .nlnote{margin:-6px 0 12px}
-@media(max-width:420px){.townpick button{font-size:14px;padding:8px 11px;min-height:38px}}
 /* Long market tags (NORTH UTAH COUNTY) wrap to two short lines on phones */
 @media(max-width:640px){.logo .tag{white-space:normal;max-width:84px;font-size:10px;line-height:1.05;padding:4px 5px 3px;text-align:center}}
 @media(max-width:440px){.logo{flex-direction:column;align-items:flex-start;gap:3px}.logo .tag{max-width:none;white-space:nowrap;font-size:9px;padding:3px 5px 2px}}
+.side .pfilters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.side .pfilters .fchip{justify-content:flex-start}
+.tp-map{margin:8px 0 2px}
+.side .pfilters{gap:6px}.side .pfilters .fchip{white-space:nowrap;font-size:13.5px;padding:6px 9px;gap:5px}
+.fchip input{flex-shrink:0}
+.inview{font-size:13px;color:var(--muted);margin:0 0 8px}.inview:empty{display:none}

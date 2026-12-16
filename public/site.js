@@ -87,12 +87,16 @@ window.itwTowns = (function () {
   var subs = [], sel = null; // null = all towns
   if (!bars.length) return { get: function () { return []; }, set: function () {}, on: function () {} };
   var key = 'itw-towns-' + bars[0].dataset.market;
-  var all = [].slice.call(bars[0].querySelectorAll('button[data-town]')).map(function (b) { return b.dataset.town; }).filter(Boolean);
+  var all = [].slice.call(bars[0].querySelectorAll('input[value]')).map(function (b) { return b.value; }).filter(Boolean);
+  var names = {};
+  bars[0].querySelectorAll('input[data-name]').forEach(function (b) { names[b.value] = b.dataset.name; });
   var paint = function () {
     bars.forEach(function (bar) {
-      bar.querySelectorAll('button').forEach(function (b) {
-        b.setAttribute('aria-pressed', String(b.dataset.town ? !!(sel && sel.indexOf(b.dataset.town) > -1) : !sel));
+      bar.querySelectorAll('input').forEach(function (b) {
+        b.checked = b.value ? !!(sel && sel.indexOf(b.value) > -1) : !sel;
       });
+      bar.querySelector('.tp-sum').textContent = !sel ? 'All towns'
+        : sel.length <= 2 ? sel.map(function (t) { return names[t]; }).join(', ') : sel.length + ' towns';
     });
   };
   var set = function (list, quiet) {
@@ -103,15 +107,17 @@ window.itwTowns = (function () {
     if (!quiet) subs.forEach(function (fn) { fn(sel ? sel.slice() : []); });
   };
   bars.forEach(function (bar) {
-    bar.addEventListener('click', function (e) {
-      var b = e.target.closest('button'); if (!b) return;
-      var t = b.dataset.town;
+    bar.addEventListener('change', function (e) {
+      var t = e.target.value;
       if (!t) return set([]);
-      if (!sel) return set([t]); // from "All towns", a tap means "just this town"
+      if (!sel) return set([t]); // from "All towns", a tick means "just this town"
       var i = sel.indexOf(t);
       set(i > -1 ? sel.filter(function (x) { return x !== t; }) : sel.concat(t));
     });
   });
+  // Close the dropdown on an outside click or Escape
+  document.addEventListener('click', function (e) { bars.forEach(function (b) { if (!b.contains(e.target)) b.open = false; }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') bars.forEach(function (b) { b.open = false; }); });
   try { var saved = localStorage.getItem(key); if (saved) set(saved.split(','), true); } catch (e) { /* private mode */ }
   return {
     get: function () { return sel ? sel.slice() : []; },          // [] = all towns
