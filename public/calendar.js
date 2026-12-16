@@ -19,7 +19,7 @@
   const shortDay = s => { const d = parse(s); return `${MON[d.getMonth()]} ${d.getDate()}`; };
 
   const boxes = [...document.querySelectorAll('.cbar .pfilters input')];
-  const townSel = document.getElementById('ctown');
+  const T = window.itwTowns || { get: () => [], set: () => {}, on: () => {} }; // shared town picker (site.js)
   const monthEl = document.getElementById('cmonth');
   const empty = document.getElementById('cempty');
   const viewBtns = [...document.querySelectorAll('.cview button')];
@@ -27,7 +27,7 @@
   // Filters live in the URL so a filtered view can be shared: ?cat=meetings,projects&town=lehi&view=month
   const q = new URLSearchParams(location.search);
   if (q.get('cat')) { const on = q.get('cat').split(','); boxes.forEach(b => b.checked = on.includes(b.value)); }
-  if (q.get('town') && townSel) townSel.value = q.get('town');
+  if (q.get('town')) T.set(q.get('town').split(','));
   let view = q.get('view') === 'month' ? 'month' : 'list';
   let month = null; // first day of the month shown in month view
   let picked = null; // day picked in month view
@@ -35,7 +35,7 @@
   fetch(list.dataset.src).then(r => r.json()).then(doc => {
     const C = doc.categories;
     const cats = () => boxes.filter(b => b.checked).map(b => b.value);
-    const match = i => i.categories.some(c => cats().includes(c)) && (!townSel || !townSel.value || i.town === townSel.value);
+    const match = i => i.categories.some(c => cats().includes(c)) && (!T.get().length || T.get().includes(i.town));
 
     const itemHtml = (i, more) => {
       const tags = i.categories.map(c => `<span class="ctag cc-${c}">${esc(C[c].label)}</span>`).join('') +
@@ -146,7 +146,7 @@
     const syncUrl = () => {
       const p = new URLSearchParams();
       if (cats().length !== boxes.length) p.set('cat', cats().join(','));
-      if (townSel && townSel.value) p.set('town', townSel.value);
+      if (T.get().length) p.set('town', T.get().join(','));
       if (view === 'month') p.set('view', 'month');
       try { history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : '') + location.hash); } catch (e) { /* sandboxed */ }
     };
@@ -160,7 +160,7 @@
     };
 
     boxes.forEach(b => b.addEventListener('change', render));
-    if (townSel) townSel.addEventListener('change', render);
+    T.on(render);
     viewBtns.forEach(b => b.addEventListener('click', () => { view = b.dataset.view; render(); }));
     monthEl.addEventListener('click', e => {
       const step = e.target.closest('[data-step]');
@@ -203,7 +203,7 @@
       const show = panel.hidden;
       if (show) { // start from what they're looking at
         catBox.querySelectorAll('input').forEach(b => b.checked = cats().includes(b.value));
-        townBox.querySelectorAll('input').forEach(b => b.checked = !townSel.value || townSel.value === b.value);
+        townBox.querySelectorAll('input').forEach(b => b.checked = !T.get().length || T.get().includes(b.value));
         update();
       }
       panel.hidden = !show;

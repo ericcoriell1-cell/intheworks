@@ -38,18 +38,21 @@ ZONED_URL = zoned.HOME_URL
 # Every place we cover or plan to. status: live | soon
 LOCATIONS = [
     {
-        "slug": "lehi",
-        "name": "Lehi",
+        "slug": "lehi",  # URL + data folder; kept so sent issues, feeds and the app keep working
+        "name": "North Utah County",
         "state": "UT",
-        "tag": "LEHI",
+        "tag": "NORTH UTAH COUNTY",
         "towns": "Lehi · Saratoga Springs · Eagle Mountain",
-        "footer": "Lehi · Saratoga Springs · Eagle Mountain, Utah",
+        "footer": "North Utah County, Utah",
+        # Towns the free Thursday email covers. The map and calendar can show more towns than this;
+        # pages then say which towns the email covers (newsletter_note).
+        "newsletter_towns": ["Lehi", "Saratoga Springs", "Eagle Mountain"],
         "status": "live",
         # Development map: "preview" = built but unlisted + noindex; "live" = linked; None = no map yet.
         "map": "live",
         # Calendar page /<slug>/calendar/: "preview" = built but unlisted + noindex; "live" = linked.
         "calendar": "live",
-        "blurb": "Utah County's fastest-growing corridor, from Thanksgiving Point to the Pony Express.",
+        "blurb": "Utah County's fastest-growing towns, from Thanksgiving Point to the Pony Express.",
     },
     {
         "slug": "jeffersonville",
@@ -116,11 +119,13 @@ def footer(meta):
 
 def signup_band(meta, body):
     """Town pages with no signup form or subscribe button get an obvious one before the footer."""
-    if not meta.get("tag") or "#subscribe" in body or 'id="subscribe"' in body:
+    if not meta.get("tag") or meta.get("no_signup") or "#subscribe" in body or 'id="subscribe"' in body:
         return ""
-    name = meta["tag"].title()
+    loc = next((l for l in LOCATIONS if l["tag"] == meta["tag"]), None)
+    towns = _and(loc.get("newsletter_towns") or []) if loc else ""
     return ('<section class="signup-band" aria-label="Subscribe"><div class="wrap">'
-            f'<p><b>Get In the Works {name} free every Thursday.</b> What\'s opening, building and happening, in a 4-minute email.</p>'
+            f'<p><b>Get In the Works free every Thursday.</b> What\'s opening, building and happening'
+            f'{" in " + html.escape(towns) if towns else ""}, in a 4-minute email.</p>'
             f'<a class="btn" href="{meta.get("cta", "/lehi/#subscribe")}">Subscribe free</a></div></section>')
 
 
@@ -356,20 +361,17 @@ def project_list(slug):
         f'<label class="fchip st-{st}"><input type="checkbox" value="{st}" checked> '
         f'{html.escape(data["statuses"][st]["label"])} <b>{counts[st]}</b></label>'
         for st in STATUS_ORDER if counts[st])
-    cities = sorted({p["city"] for p in items})
-    sel = ('<select id="pcity" aria-label="Filter by city"><option value="">All towns</option>' +
-           "".join(f'<option>{html.escape(c)}</option>' for c in cities) + '</select>')
     rows = []
     for p in items:
         rows.append(
-            f'<li data-id="{p["id"]}" data-status="{p["status"]}" data-city="{html.escape(p["city"])}">'
+            f'<li data-id="{p["id"]}" data-status="{p["status"]}" data-city="{html.escape(p["city"])}" data-town="{_slug(p["city"])}">'
             f'<a href="{project_url(slug, p)}"><span class="dot st-{p["status"]}" aria-hidden="true"></span>'
             f'<div><h3>{html.escape(p["title"])}</h3>'
             f'<p class="m">{html.escape(p["city"])} · {html.escape(p["type"])} · {html.escape(data["statuses"][p["status"]]["label"])}'
             f'{"" if p.get("geometry") else " · not on the map yet"}</p>'
             f'<p>{html.escape(p["stage"])}</p></div></a></li>')
     upd = __import__("datetime").date.fromisoformat(data["updated"]).strftime("%b %-d, %Y")
-    return (f'<div class="pfilters" role="group" aria-label="Filter projects">{chips}{sel}</div>'
+    return (f'<div class="pfilters" role="group" aria-label="Filter by status">{chips}</div>'
             f'<ul class="plist" id="plist">{"".join(rows)}</ul>'
             f'<p class="updated">Updated {upd}, with each Thursday issue.</p>')
 
@@ -677,16 +679,16 @@ def front_top(slug, n=4):
     if not picks:
         return ""
     cards = []
-    for p in picks[:n]:
-        cards.append(f'<li><a href="{project_url(slug, p)}">{status_chip(data, p["status"])}'
+    for p in picks[:n * 3]:
+        cards.append(f'<li data-town="{_slug(p["city"])}"><a href="{project_url(slug, p)}">{status_chip(data, p["status"])}'
                      f'<span class="fc-city">{html.escape(p["city"])}</span>'
                      f'<h3>{html.escape(p["title"])}</h3><p>{html.escape(p.get("stage") or p.get("summary") or "")}</p></a></li>')
     return (f'<div class="fhead"><h2 id="h-top">{head}</h2>'
             f'<p>{note}{" · " if note else ""}<a href="/{slug}/map/">All {len(data["projects"])} projects on the map</a></p></div>'
-            f'<ul class="fcards">{"".join(cards)}</ul>')
+            f'<ul class="fcards" data-limit="{n}">{"".join(cards)}</ul>')
 
 
-def front_upcoming(slug, days=10, limit=8):
+def front_upcoming(slug, days=10, limit=8, pool=40):
     """Next few days from the corridor calendar. Repeating events show once. site.js hides past days."""
     import datetime as dt
     doc = calendar_doc(slug)
@@ -709,17 +711,17 @@ def front_upcoming(slug, days=10, limit=8):
         when = "" if repeats else (i.get("time_text") or "")
         more = " · more dates" if repeats else ""
         cat = (i.get("categories") or ["events"])[0]
-        rows.append(f'<li data-date="{i["date"]}" class="c-{cat}"><span class="d">{_fmt_day(i["date"])}</span>'
+        rows.append(f'<li data-date="{i["date"]}" data-town="{_slug(i["city"])}" class="c-{cat}"{" hidden" if len(rows) >= limit else ""}><span class="d">{_fmt_day(i["date"])}</span>'
                     f'<div><a href="{html.escape(url)}"{ext}>{html.escape(i["title"])}</a>'
                     f'<small>{html.escape(i["city"])}{" · " + html.escape(when) if when else ""}{more}</small></div></li>')
-        if len(rows) >= limit:
+        if len(rows) >= pool:
             break
     body = "".join(rows) or '<li class="none">Nothing on the calendar in the next few days.</li>'
-    return (f'<h2 id="h-soon">Coming up</h2><ul class="flist soon">{body}</ul>'
+    return (f'<h2 id="h-soon">Coming up</h2><ul class="flist soon" data-limit="{limit}">{body}</ul>'
             f'<p class="fmore"><a href="/{slug}/calendar/">Full calendar: meetings, events and closures</a></p>')
 
 
-def front_recent(slug, limit=6, skip=()):
+def front_recent(slug, limit=6, skip=(), pool=30):
     """Projects most recently updated on the map (latest sighting or milestone)."""
     data = load_projects(slug)
     if not data:
@@ -730,13 +732,63 @@ def front_recent(slug, limit=6, skip=()):
         if p["slug"] in skip:
             continue
         d = _project_dates(p)
-        rows.append(f'<li><span class="d">{_fmt_day(d) if d else ""}</span><div><a href="{project_url(slug, p)}">'
+        rows.append(f'<li data-town="{_slug(p["city"])}"{" hidden" if len(rows) >= limit else ""}><span class="d">{_fmt_day(d) if d else ""}</span><div><a href="{project_url(slug, p)}">'
                     f'{html.escape(p["title"])}</a><small>{html.escape(p["city"])} · '
                     f'{html.escape(data["statuses"][p["status"]]["label"])}</small></div></li>')
-        if len(rows) >= limit:
+        if len(rows) >= pool:
             break
-    return (f'<h2 id="h-recent">Recently updated on the map</h2><ul class="flist">{"".join(rows)}</ul>'
+    return (f'<h2 id="h-recent">Recently updated on the map</h2><ul class="flist" data-limit="{limit}">{"".join(rows)}</ul>'
             f'<p class="fmore"><a href="/{slug}/map/">Open the map</a></p>')
+
+
+# ---------- towns: one picker shared by the front page, map and calendar ----------
+def _and(names):
+    names = list(names)
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1] if names else ""
+
+
+def market_towns(slug):
+    """Towns the site shows for a market: newsletter towns first (in the email's order), then any
+    other town that has projects or calendar items, A to Z."""
+    loc = next(l for l in LOCATIONS if l["slug"] == slug)
+    first = list(loc.get("newsletter_towns") or [])
+    seen = {p["city"] for p in (load_projects(slug) or {}).get("projects", [])}
+    seen |= {t["name"] for t in calendar_doc(slug)["towns"]}
+    return first + sorted(seen - set(first))
+
+
+def newsletter_note(slug, where):
+    """Says which towns the Thursday email covers. On the map and calendar it only shows when the
+    site covers towns the email doesn't, so it stays out of the way until it matters."""
+    loc = next(l for l in LOCATIONS if l["slug"] == slug)
+    nl = loc.get("newsletter_towns") or []
+    extra = [t for t in market_towns(slug) if t not in nl]
+    if not nl:
+        return ""
+    if where == "hero":
+        return (f'<p class="nlnote">The email covers {html.escape(_and(nl))}.'
+                + (f' The map and calendar also include {html.escape(_and(extra))}.' if extra else "") + '</p>')
+    if not extra:
+        return ""
+    return (f'<p class="nlnote">The Thursday email covers {html.escape(_and(nl))}. '
+            f'{html.escape(_and(extra))} {"is" if len(extra) == 1 else "are"} on the map and calendar only, for now.</p>')
+
+
+def town_pick(slug, where):
+    """Town buttons. Picking towns on any page carries over to the others (remembered in the browser)."""
+    loc = next(l for l in LOCATIONS if l["slug"] == slug)
+    nl = set(loc.get("newsletter_towns") or [])
+    towns = market_towns(slug)
+    btns = ['<button type="button" data-town="" aria-pressed="true">All towns</button>']
+    for t in towns:
+        btns.append(f'<button type="button" data-town="{_slug(t)}" data-name="{html.escape(t)}" aria-pressed="false">'
+                    f'{html.escape(t)}</button>')
+    bar = (f'<div class="townpick tp-{where}" data-market="{slug}" role="group" aria-label="Choose towns">'
+           f'<span class="tpl">Show</span>{"".join(btns)}</div>')
+    note = newsletter_note(slug, where)
+    if where == "front":
+        return f'<section class="front-towns" aria-label="Choose towns"><div class="wrap">{bar}{note}</div></section>'
+    return bar + note
 
 
 def front_page(slug):
@@ -754,7 +806,10 @@ def expand(body):
     body = re.sub(r"\{\{front:([a-z-]+)\}\}", lambda m: front_page(m.group(1)), body)
     body = re.sub(r"\{\{sponsors:([a-z-]+)\}\}", lambda m: sponsors_section(m.group(1)), body)
     body = re.sub(r"\{\{projects:([a-z-]+)\}\}", lambda m: project_list(m.group(1)), body)
-    body = re.sub(r"\{\{calendar:([a-z-]+)\}\}", lambda m: ccal.page_html(calendar_doc(m.group(1)), m.group(1)), body)
+    body = re.sub(r"\{\{townpick:([a-z-]+):([a-z]+)\}\}", lambda m: town_pick(m.group(1), m.group(2)), body)
+    body = re.sub(r"\{\{newsnote:([a-z-]+):([a-z]+)\}\}", lambda m: newsletter_note(m.group(1), m.group(2)), body)
+    body = re.sub(r"\{\{calendar:([a-z-]+)\}\}", lambda m: ccal.page_html(
+        calendar_doc(m.group(1)), m.group(1), towns_html=town_pick(m.group(1), "calendar")), body)
     body = re.sub(r"\{\{meetings:([a-z-]+)\}\}", lambda m: meetings_table(m.group(1)), body)
     body = re.sub(r"\{\{issues:([a-z-]+)(?::(\d+))?\}\}",
                   lambda m: issue_list(m.group(1), int(m.group(2)) if m.group(2) else None), body)

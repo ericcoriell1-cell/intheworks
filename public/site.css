@@ -421,3 +421,22 @@ nav a.zn:hover{background:#000;color:#F6C460}
 .front-links span{font-size:14px}
 @media(max-width:900px){.front-hero .wrap,.front-week .wrap{grid-template-columns:minmax(0,1fr)}.fcards,.front-links .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.fcards,.front-links .wrap{grid-template-columns:minmax(0,1fr)}.flist li{grid-template-columns:84px minmax(0,1fr)}}
+/* Town picker: front page, map, calendar (site.js keeps them in sync) */
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.townpick{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.townpick .tpl{font:700 13px/1 Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-right:4px}
+.townpick button{font:600 15px/1 Inter,Arial,sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:9px 14px;min-height:40px;cursor:pointer}
+.townpick button:hover{border-color:var(--green)}
+.townpick button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.nlnote{font-size:13px;color:var(--muted);margin:8px 0 0;line-height:1.45}
+.fsub .nlnote{color:#CFE3DA;margin:10px 0 0}
+.front-towns{padding:22px 0 0}.front-towns .wrap{display:block}
+.front-towns + .front-top{padding-top:22px}
+.tp-map{margin:6px 0 2px}
+.maphead{padding-bottom:12px}
+.calpage .townpick{margin:0 0 12px}.calpage .townpick + .nlnote{margin:-6px 0 12px}
+@media(max-width:420px){.townpick button{font-size:14px;padding:8px 11px;min-height:38px}}
+/* Long market tags (NORTH UTAH COUNTY) wrap to two short lines on phones */
+@media(max-width:640px){.logo .tag{white-space:normal;max-width:84px;font-size:10px;line-height:1.05;padding:4px 5px 3px;text-align:center}}
+@media(max-width:440px){.logo{flex-direction:column;align-items:flex-start;gap:3px}.logo .tag{max-width:none;white-space:nowrap;font-size:9px;padding:3px 5px 2px}}

@@ -89,11 +89,14 @@
     window.addEventListener('hashchange', () => show(fromHash(), true));
     // Filters
     const boxes = [...document.querySelectorAll('.pfilters input')];
-    const city = document.getElementById('pcity');
+    // Towns come from the shared town picker (site.js); names match the GeoJSON "city" property.
+    const townNames = () => (window.itwTowns ? window.itwTowns.get() : []).map(t => {
+      const b = document.querySelector('.townpick button[data-town="' + t + '"]'); return b ? b.dataset.name : t; });
+    let fitted = false;
     const apply = () => {
-      const on = boxes.filter(b => b.checked).map(b => b.value), c = city ? city.value : '';
-      list.querySelectorAll('li').forEach(li => li.hidden = !(on.includes(li.dataset.status) && (!c || li.dataset.city === c)));
-      const filt = ['all', ['in', ['get', 'status'], ['literal', on]]].concat(c ? [['==', ['get', 'city'], c]] : []);
+      const on = boxes.filter(b => b.checked).map(b => b.value), towns = townNames();
+      list.querySelectorAll('li').forEach(li => li.hidden = !(on.includes(li.dataset.status) && (!towns.length || towns.includes(li.dataset.city))));
+      const filt = ['all', ['in', ['get', 'status'], ['literal', on]]].concat(towns.length ? [['in', ['get', 'city'], ['literal', towns]]] : []);
       if (map.getLayer('pin')) {
         map.setFilter('pin', filt);
         map.setFilter('fill', ['all', ['==', ['geometry-type'], 'Polygon'], filt]);
@@ -102,7 +105,19 @@
       }
       popup.remove();
     };
+    // Zoom to the towns picked (all projects when "All towns")
+    const fitTowns = () => {
+      const towns = townNames(), b = new maplibregl.LngLatBounds();
+      fc.features.filter(f => !towns.length || towns.includes(f.properties.city)).forEach(f => b.extend(bounds(f)));
+      if (!b.isEmpty()) map.fitBounds(b, { padding: 40, maxZoom: 15, duration: fitted ? 600 : 0 });
+      fitted = true;
+    };
     boxes.forEach(b => b.addEventListener('change', apply));
-    if (city) city.addEventListener('change', apply);
+    if (window.itwTowns) window.itwTowns.on(() => { apply(); fitTowns(); });
+    // A town picked on another page applies here too
+    if (window.itwTowns && window.itwTowns.get().length) {
+      apply();
+      map.once('idle', () => { apply(); if (!(location.hash.length > 1 && fromHash())) fitTowns(); });
+    }
   }).catch(() => fail('The map could not load right now. The project list still works.'));
 })();
