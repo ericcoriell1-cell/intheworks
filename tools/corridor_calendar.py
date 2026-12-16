@@ -249,7 +249,7 @@ def _day_label(d):
     return d.strftime("%a, %b %-d")
 
 
-def page_html(doc, slug, today=None):
+def page_html(doc, slug, today=None, towns_html=None):
     """Filters + server-rendered list (works without JavaScript; calendar.js adds month view and folding)."""
     today = today or dt.date.today()
     items = doc["items"]
@@ -257,8 +257,6 @@ def page_html(doc, slug, today=None):
     chips = "".join(
         f'<label class="fchip cc-{c}" title="{html.escape(v["help"])}"><input type="checkbox" value="{c}" checked> '
         f'{html.escape(v["label"])} <b>{counts[c]}</b></label>' for c, v in CATEGORIES.items() if counts[c])
-    towns = ('<select id="ctown" aria-label="Filter by town"><option value="">All towns</option>' +
-             "".join(f'<option value="{t["slug"]}">{html.escape(t["name"])}</option>' for t in doc["towns"]) + '</select>')
     views = ('<div class="cview" role="group" aria-label="View"><button type="button" data-view="list" aria-pressed="true">List</button>'
              '<button type="button" data-view="month" aria-pressed="false">Month</button></div>')
     rows, cur = [], None
@@ -274,7 +272,7 @@ def page_html(doc, slug, today=None):
     if cur:
         rows.append('</ul></li>')
     upd = dt.date.fromisoformat(doc["updated"]).strftime("%b %-d, %Y")
-    return (f'<div class="cbar"><div class="pfilters" role="group" aria-label="Filter the calendar">{chips}{towns}</div>{views}</div>'
+    return (f'{towns_html or ""}<div class="cbar"><div class="pfilters" role="group" aria-label="Filter the calendar">{chips}</div>{views}</div>'
             f'<div id="cmonth" class="cmonth" hidden></div>'
             f'<ul class="clist" id="clist" data-src="/data/{slug}/calendar.json">{"".join(rows)}</ul>'
             f'<p class="cempty" id="cempty" hidden>Nothing matches these filters. Try turning a category back on or choosing all towns.</p>'
