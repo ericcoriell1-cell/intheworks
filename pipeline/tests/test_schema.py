@@ -46,6 +46,35 @@ def test_only_reviewed_projects_are_published(db):
     assert "P-CCCCCCCC" in ids and "P-AAAAAAAA" not in ids
 
 
+def test_public_key_reads_only_published_rows(db):
+    """The publish views run as the reader; row policies decide what the public key sees."""
+    import psycopg
+    db.execute("insert into registry.sites (site_id, anchor_pt) values ('S-DDDDDDDD', 'SRID=4326;POINT(-111.85 40.39)') on conflict do nothing")
+    db.execute("insert into registry.projects (project_id, corridor, slug, title, status, site_id, cycle_key, reviewed) values ('P-DDDDDDDD', 'lehi', 'd', 'd', 'review', 'S-DDDDDDDD', 'seen:2026-12-12', true) on conflict do nothing")
+    db.execute("insert into registry.milestones (project_id, date, kind, label, ord) values ('P-AAAAAAAA', '2026-12-20', 'meeting', 'hidden', 1)")
+    with db.transaction():
+        db.execute("set local role anon")
+        rows = {r[0]["id"]: r[0] for r in db.execute("select project from public.pub_projects").fetchall()}
+        assert "P-DDDDDDDD" in rows and "P-AAAAAAAA" not in rows
+        assert rows["P-DDDDDDDD"]["geometry"]["type"] == "Point"
+        assert db.execute("select count(*) from public.pub_coverage").fetchone()[0] > 0
+        # Straight at the tables, only reviewed rows show; unreviewed milestones and sites stay hidden.
+        assert db.execute("select count(*) from registry.projects where not reviewed").fetchone()[0] == 0
+        assert db.execute("select count(*) from registry.milestones where project_id = 'P-AAAAAAAA'").fetchone()[0] == 0
+        assert db.execute("select count(*) from registry.sites where site_id = 'S-AAAAAAAA'").fetchone()[0] == 0
+        db.execute("savepoint s")
+        with pytest.raises(psycopg.errors.InsufficientPrivilege):
+            db.execute("select * from registry.organizations")
+        db.execute("rollback to savepoint s")
+
+
+def test_every_table_has_a_primary_key(db):
+    missing = db.execute("""select n.nspname, c.relname from pg_class c join pg_namespace n on n.oid = c.relnamespace
+                            where c.relkind = 'r' and n.nspname in ('ops', 'raw', 'registry', 'app')
+                              and not exists (select 1 from pg_constraint k where k.conrelid = c.oid and k.contype = 'p')""").fetchall()
+    assert missing == []
+
+
 def test_american_fork_and_vineyard_are_zoned_and_map_only(db):
     rows = set(db.execute("select jurisdiction_id, product from ops.coverage where jurisdiction_id in ('ut-american-fork', 'ut-vineyard')").fetchall())
     assert rows == {("ut-american-fork", "zoned"), ("ut-american-fork", "map"), ("ut-vineyard", "zoned"), ("ut-vineyard", "map")}
