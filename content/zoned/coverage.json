@@ -1,52 +1,144 @@
 {
-  "updated": "2026-12-15",
-  "note": "Where Zoned covers and what feeds each corridor. status: live = in the sample and first issues; requested = records requested, not flowing yet; planned = not started. Feeds /zoned/coverage/, /zoned/<slug>/ and /data/zoned/coverage.json.",
+  "updated": "2026-12-16",
+  "note": "Zoned markets (Eric 2026-12-16: name by market, not town; one market per subscription). slug = Zoned URL (/<slug>/); data_slug = the free edition's corridor whose project data feeds it; old_slugs build as redirect pages. status per source: live = in issues now; requested = records requested, not flowing yet; planned = not started.",
   "corridors": [
     {
-      "slug": "lehi",
-      "name": "Lehi corridor",
+      "slug": "north-utah-county",
+      "name": "North Utah County",
       "state": "UT",
       "county": "Utah County",
       "status": "launching",
       "when": "January 2027",
-      "cities": ["Lehi", "Saratoga Springs", "Eagle Mountain"],
-      "blurb": "Utah County's fastest-growing corridor: the Silicon Slopes office market, the Saratoga Springs City Center, and data centers and new subdivisions out toward the Pony Express.",
+      "cities": [
+        "Lehi",
+        "Saratoga Springs",
+        "Eagle Mountain",
+        "American Fork",
+        "Vineyard",
+        "Utah County (unincorporated)"
+      ],
+      "blurb": "The north end of Utah County: the Silicon Slopes office market, Saratoga Springs' City Center, data centers and subdivisions out toward the Pony Express, and the American Fork and Vineyard growth along I-15 and Utah Lake.",
       "bodies": [
-        "Lehi City Council", "Lehi Planning Commission",
-        "Saratoga Springs City Council", "Saratoga Springs Planning Commission",
-        "Eagle Mountain City Council", "Eagle Mountain Planning Commission"
+        "Lehi City Council",
+        "Lehi Planning Commission",
+        "Saratoga Springs City Council",
+        "Saratoga Springs Planning Commission",
+        "Eagle Mountain City Council",
+        "Eagle Mountain Planning Commission",
+        "American Fork City Council",
+        "American Fork Planning Commission",
+        "Vineyard City Council",
+        "Vineyard Planning Commission",
+        "Utah County Commission"
       ],
       "sources": [
-        {"what": "Site plans, plats, conditional uses, concept plans", "from": "City council and planning commission agendas and packets on the Utah Public Notice Website", "cadence": "Checked daily", "status": "live"},
-        {"what": "Rezonings, general plan and code changes", "from": "Same agendas and packets, plus adopted ordinances", "cadence": "Checked daily", "status": "live"},
-        {"what": "Public contracts and change orders", "from": "City council agendas (awards, agreements, change orders)", "cadence": "Weekly", "status": "live"},
-        {"what": "Finished subdivisions (bond releases)", "from": "City council consent agendas", "cadence": "Weekly", "status": "live"},
-        {"what": "Commercial project status list", "from": "Saratoga Springs commercial project report (RAP sheet)", "cadence": "Each time the city updates it", "status": "live"},
-        {"what": "Parcel numbers and outlines", "from": "Utah County land records and the state's UGRC parcel layer", "cadence": "On every item", "status": "live"},
-        {"what": "Commercial building permits", "from": "Records requests filed with all three cities, Dec 14, 2026", "cadence": "Added as city records arrive", "status": "requested"},
-        {"what": "Property transfers", "from": "County recorder filings. Utah is a non-disclosure state, so sale prices are not public", "cadence": "Added when available", "status": "planned"}
+        {
+          "what": "Site plans, plats, conditional uses, concept plans",
+          "from": "City council, planning commission and county commission agendas and packets on the Utah Public Notice Website",
+          "cadence": "Checked daily",
+          "status": "live"
+        },
+        {
+          "what": "Rezonings, general plan and code changes",
+          "from": "Same agendas and packets, plus adopted ordinances",
+          "cadence": "Checked daily",
+          "status": "live"
+        },
+        {
+          "what": "Public contracts and change orders",
+          "from": "City council agendas (awards, agreements, change orders)",
+          "cadence": "Weekly",
+          "status": "live"
+        },
+        {
+          "what": "Finished subdivisions (bond releases)",
+          "from": "City council consent agendas",
+          "cadence": "Weekly",
+          "status": "live"
+        },
+        {
+          "what": "Commercial project status list",
+          "from": "Saratoga Springs commercial project report (RAP sheet)",
+          "cadence": "Each time the city updates it",
+          "status": "live"
+        },
+        {
+          "what": "Parcel numbers and outlines",
+          "from": "Utah County land records and the state's UGRC parcel layer",
+          "cadence": "On every item",
+          "status": "live"
+        },
+        {
+          "what": "Commercial building permits",
+          "from": "Records requests filed with Lehi, Saratoga Springs and Eagle Mountain, Dec 14, 2026; American Fork and Vineyard to follow",
+          "cadence": "Added as city records arrive",
+          "status": "requested"
+        },
+        {
+          "what": "Property transfers",
+          "from": "County recorder filings. Utah is a non-disclosure state, so sale prices are not public",
+          "cadence": "Added when available",
+          "status": "planned"
+        }
+      ],
+      "data_slug": "lehi",
+      "old_slugs": [
+        "lehi"
       ]
     },
     {
-      "slug": "jeffersonville",
-      "name": "Jeffersonville corridor",
+      "slug": "southern-indiana",
+      "name": "Southern Indiana",
       "state": "IN",
       "county": "Clark County",
       "status": "soon",
       "when": "Early 2027",
-      "cities": ["Jeffersonville", "Sellersburg", "Charlestown"],
-      "blurb": "Clark County's growth corridor across the river from Louisville, including the River Ridge Commerce Center.",
+      "cities": [
+        "Jeffersonville",
+        "Sellersburg",
+        "Charlestown",
+        "Clark County"
+      ],
+      "blurb": "Clark County's growth market across the river from Louisville, including the River Ridge Commerce Center.",
       "bodies": [
-        "Jeffersonville City Council", "Jeffersonville Plan Commission", "Jeffersonville Board of Zoning Appeals",
-        "Sellersburg Town Council", "Sellersburg Plan Commission",
-        "Charlestown City Council", "Charlestown Plan Commission",
+        "Jeffersonville City Council",
+        "Jeffersonville Plan Commission",
+        "Jeffersonville Board of Zoning Appeals",
+        "Sellersburg Town Council",
+        "Sellersburg Plan Commission",
+        "Charlestown City Council",
+        "Charlestown Plan Commission",
         "River Ridge Development Authority"
       ],
       "sources": [
-        {"what": "Site plans, plats, rezonings, variances", "from": "City and town council, plan commission and BZA agendas and staff reports", "cadence": "Weekly", "status": "planned"},
-        {"what": "River Ridge land sales and new tenants", "from": "River Ridge Development Authority board packets", "cadence": "Monthly", "status": "planned"},
-        {"what": "Property transfers, with sale prices", "from": "Indiana sales disclosure filings (STATS Indiana)", "cadence": "Weekly, about 2 to 3 weeks behind", "status": "planned"},
-        {"what": "Commercial building permits", "from": "Public records requests filed with all three cities, Dec 14, 2026", "cadence": "Added as city records arrive", "status": "requested"}
+        {
+          "what": "Site plans, plats, rezonings, variances",
+          "from": "City and town council, plan commission and BZA agendas and staff reports",
+          "cadence": "Weekly",
+          "status": "planned"
+        },
+        {
+          "what": "River Ridge land sales and new tenants",
+          "from": "River Ridge Development Authority board packets",
+          "cadence": "Monthly",
+          "status": "planned"
+        },
+        {
+          "what": "Property transfers, with sale prices",
+          "from": "Indiana sales disclosure filings (STATS Indiana)",
+          "cadence": "Weekly, about 2 to 3 weeks behind",
+          "status": "planned"
+        },
+        {
+          "what": "Commercial building permits",
+          "from": "Public records requests filed with all three cities, Dec 14, 2026",
+          "cadence": "Added as city records arrive",
+          "status": "requested"
+        }
+      ],
+      "data_slug": "jeffersonville",
+      "old_slugs": [
+        "jeffersonville"
       ]
     }
   ]

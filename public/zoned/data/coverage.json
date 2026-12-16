@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15",
- "note": "Where Zoned covers and what feeds each corridor. status: live = in the sample and first issues; requested = records requested, not flowing yet; planned = not started. Feeds /zoned/coverage/, /zoned/<slug>/ and /data/zoned/coverage.json.",
+ "updated": "2026-12-16",
+ "note": "Zoned markets (Eric 2026-12-16: name by market, not town; one market per subscription). slug = Zoned URL (/<slug>/); data_slug = the free edition's corridor whose project data feeds it; old_slugs build as redirect pages. status per source: live = in issues now; requested = records requested, not flowing yet; planned = not started.",
  "corridors": [
   {
-   "slug": "lehi",
-   "name": "Lehi corridor",
+   "slug": "north-utah-county",
+   "name": "North Utah County",
    "state": "UT",
    "county": "Utah County",
    "status": "launching",
@@ -12,21 +12,29 @@
    "cities": [
     "Lehi",
     "Saratoga Springs",
-    "Eagle Mountain"
+    "Eagle Mountain",
+    "American Fork",
+    "Vineyard",
+    "Utah County (unincorporated)"
    ],
-   "blurb": "Utah County's fastest-growing corridor: the Silicon Slopes office market, the Saratoga Springs City Center, and data centers and new subdivisions out toward the Pony Express.",
+   "blurb": "The north end of Utah County: the Silicon Slopes office market, Saratoga Springs' City Center, data centers and subdivisions out toward the Pony Express, and the American Fork and Vineyard growth along I-15 and Utah Lake.",
    "bodies": [
     "Lehi City Council",
     "Lehi Planning Commission",
     "Saratoga Springs City Council",
     "Saratoga Springs Planning Commission",
     "Eagle Mountain City Council",
-    "Eagle Mountain Planning Commission"
+    "Eagle Mountain Planning Commission",
+    "American Fork City Council",
+    "American Fork Planning Commission",
+    "Vineyard City Council",
+    "Vineyard Planning Commission",
+    "Utah County Commission"
    ],
    "sources": [
     {
      "what": "Site plans, plats, conditional uses, concept plans",
-     "from": "City council and planning commission agendas and packets on the Utah Public Notice Website",
+     "from": "City council, planning commission and county commission agendas and packets on the Utah Public Notice Website",
      "cadence": "Checked daily",
      "status": "live"
     },
@@ -62,7 +70,7 @@
     },
     {
      "what": "Commercial building permits",
-     "from": "Records requests filed with all three cities, Dec 14, 2026",
+     "from": "Records requests filed with Lehi, Saratoga Springs and Eagle Mountain, Dec 14, 2026; American Fork and Vineyard to follow",
      "cadence": "Added as city records arrive",
      "status": "requested"
     },
@@ -72,11 +80,15 @@
      "cadence": "Added when available",
      "status": "planned"
     }
+   ],
+   "data_slug": "lehi",
+   "old_slugs": [
+    "lehi"
    ]
   },
   {
-   "slug": "jeffersonville",
-   "name": "Jeffersonville corridor",
+   "slug": "southern-indiana",
+   "name": "Southern Indiana",
    "state": "IN",
    "county": "Clark County",
    "status": "soon",
@@ -84,9 +96,10 @@
    "cities": [
     "Jeffersonville",
     "Sellersburg",
-    "Charlestown"
+    "Charlestown",
+    "Clark County"
    ],
-   "blurb": "Clark County's growth corridor across the river from Louisville, including the River Ridge Commerce Center.",
+   "blurb": "Clark County's growth market across the river from Louisville, including the River Ridge Commerce Center.",
    "bodies": [
     "Jeffersonville City Council",
     "Jeffersonville Plan Commission",
@@ -122,6 +135,10 @@
      "cadence": "Added as city records arrive",
      "status": "requested"
     }
+   ],
+   "data_slug": "jeffersonville",
+   "old_slugs": [
+    "jeffersonville"
    ]
   }
  ]

@@ -164,7 +164,7 @@ def founding_box():
 
 
 COMPARE = [
-    ("Monday Zoned issue for your corridor", "y", "y", "y"),
+    ("Monday Zoned issue for your market", "y", "y", "y"),
     ("Site plans, plats, rezonings and public contracts", "y", "y", "y"),
     ("Address, applicant, hearing date, map and parcel links", "y", "y", "y"),
     ("Every project tracked from concept plan to final approval", "y", "y", "y"),
@@ -172,7 +172,7 @@ COMPARE = [
     ("Commercial permits and transfers, added as city records arrive", "", "y", "y"),
     ("Weekly spreadsheet download (CSV)", "", "y", "y"),
     ("CRM-ready exports", "", "", "y"),
-    ("Quarterly corridor briefing deck", "", "", "y"),
+    ("Quarterly market briefing deck", "", "", "y"),
     ("Pay by invoice", "", "", "y"),
     ("People included", "1", "2 (+$49/mo each extra)", "Up to 6"),
 ]
@@ -201,7 +201,7 @@ def coverage_cards():
             f'<h3>{esc(c["name"])}, {c["state"]}</h3><p class="towns">{" · ".join(map(esc, c["cities"]))}</p>'
             f'<p>{esc(c["blurb"])}</p><span class="go">What\'s covered →</span></a>')
     cards.append(f'<a class="zcorr ask" href="{M}/request/"><span class="zst">Your market?</span>'
-                 '<h3>Request a corridor</h3><p>We add corridors where contractors, brokers and developers ask '
+                 '<h3>Request a market</h3><p>We add markets where contractors, brokers and developers ask '
                  'for them. Tell us where you work.</p><span class="go">Request your city →</span></a>')
     return '<div class="zcorrs">' + "".join(cards) + "</div>"
 
@@ -241,8 +241,9 @@ def expand(text):
 # ---------- generated corridor pages ----------
 def corridor_page(c, load_projects):
     slug = c["slug"]
+    dslug = c.get("data_slug", slug)  # the free edition's corridor (map, project pages, project data)
     st = CORRIDOR_STATUS.get(c["status"], c["status"])
-    data = load_projects(slug) if c["status"] in ("launching", "live") else None
+    data = load_projects(dslug) if c["status"] in ("launching", "live") else None
     stats = watch = ""
     if data and data.get("projects"):
         ps = data["projects"]
@@ -252,14 +253,14 @@ def corridor_page(c, load_projects):
         cells += [f'<div><b>{by[k]}</b><span>{esc(labels[k]["label"].lower())}</span></div>'
                   for k in ("review", "approved", "building") if by.get(k)]
         stats = ('<section class="zsec"><div class="wrap"><div class="zstats">' + "".join(cells) + '</div>'
-                 f'<p class="zfine">Counts from the free <a href="{M}/{slug}/map/">In the Works development map</a>, '
+                 f'<p class="zfine">Counts from the free <a href="{M}/{dslug}/map/">In the Works development map</a>, '
                  'updated weekly. Zoned adds the smaller commercial items, applicants, public contracts and permit '
                  'records the free map leaves out.</p></div></section>')
         pend = [p for p in ps if p["status"] == "review"][:6]
         if pend:
             items = "".join(
                 f'<div class="r"><em>{esc((p.get("type") or "Project").upper())}</em><div>'
-                f'<a href="{M}/{slug}/projects/{p["slug"]}/">{esc(p["title"])}</a>'
+                f'<a href="{M}/{dslug}/projects/{p["slug"]}/">{esc(p["title"])}</a>'
                 f'<small>{esc(p["city"])} · {esc(p.get("stage") or "")}</small></div></div>' for p in pend)
             watch = ('<section class="zsec light"><div class="wrap zsplit"><div><p class="zk dark">Under review now</p>'
                      '<h2>Waiting on a city decision.</h2><p class="intro">A few of the projects in front of planning '
@@ -271,10 +272,10 @@ def corridor_page(c, load_projects):
     towns = "".join(f"<span>{esc(t)}</span>" for t in c["cities"])
     cities = f'{", ".join(c["cities"][:-1])} and {c["cities"][-1]}'
     if c["status"] == "soon":
-        lead = (f'Zoned {esc(c["cities"][0])} is coming {esc(c["when"].lower())}. We are already collecting the '
+        lead = (f'Zoned {esc(c["name"])} is coming {esc(c["when"].lower())}. We are already collecting the '
                 'agendas, land sales and records listed below. Ask to hear when it launches and we\'ll count your vote.')
-        cta = (f'<a class="btn" href="{M}/request/?location={slug}">Tell me when it launches</a>'
-               f'<a class="btn ghost" href="{Z}sample/">See the Lehi sample</a>')
+        cta = (f'<a class="btn" href="{M}/request/?location={dslug}">Tell me when it launches</a>'
+               f'<a class="btn ghost" href="{Z}sample/">See a sample issue</a>')
     else:
         lead = (f'Every Monday: the commercial projects, rezonings and public contracts moving through {esc(cities)}. '
                 f'First issues go out {esc(c["when"])}.')
@@ -286,21 +287,29 @@ def corridor_page(c, load_projects):
             f'<p class="lede">{lead}</p><div class="ztowns">{towns}</div><p class="links">{cta}</p></div></section>'
             + stats + watch
             + '<section class="zsec light"><div class="wrap"><p class="zk dark">Sources</p>'
-            f'<h2>What feeds Zoned {esc(c["cities"][0])}.</h2><p class="intro">Every item links back to its public '
+            f'<h2>What feeds Zoned {esc(c["name"])}.</h2><p class="intro">Every item links back to its public '
             'source. The status column shows what is flowing today and what is still on its way.</p>'
             + sources_table(c)
             + f'<div class="zcols"><div><h3>Meetings we read</h3><ul class="zlist">{bodies}</ul></div>'
             f'<div><h3>Parcels and {esc(c["county"])} records</h3><p>Items carry county parcel numbers where they exist, '
             'so you can pull ownership, acreage and zoning in one click. '
             f'<a href="{Z}data/">How the data works</a>.</p></div></div></div></section>'
-            '<section class="zsec zcta"><div class="wrap"><div><h2>Want this corridor in your inbox?</h2>'
+            '<section class="zsec zcta"><div class="wrap"><div><h2>Want this market in your inbox?</h2>'
             '<p>Join the waitlist for free sample issues and a shot at founding pricing.</p></div>'
             f'<a class="btn" href="{Z}founding/">Join the waitlist</a></div></section></main>')
     meta = {"out": f"{slug}/index.html",
-            "title": f"Zoned {c['name']}, {c['state']}: commercial projects, rezonings and permits",
+            "title": f"Zoned {c['name']}, {c['state']}: commercial projects, rezonings and approvals",
             "og_title": f"Zoned {c['name']}, {c['state']}",
             "description": f"What Zoned covers in {cities}: sources, update schedule and launch date."}
     return meta, body
+
+
+def redirect_page(rel, absolute):
+    return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved</title>'
+            f'<meta name="robots" content="noindex"><link rel="canonical" href="{absolute}">'
+            f'<meta http-equiv="refresh" content="0; url={rel}"></head><body>'
+            f'<p>This page moved to <a href="{rel}">{absolute}</a>.</p>'
+            f'<script>location.replace("{rel}" + location.hash)</script></body></html>\n')
 
 
 def build(write, load_projects):
@@ -315,5 +324,7 @@ def build(write, load_projects):
     for c in load("coverage.json")["corridors"]:
         meta, body = corridor_page(c, load_projects)
         write("zoned/" + meta["out"], page(meta, body))
+        for old in c.get("old_slugs", []):  # renamed markets: old URLs keep working
+            write(f"zoned/{old}/index.html", redirect_page(f"../{c['slug']}/", f"{SITE_URL}/{c['slug']}/"))
     for name in ("plans.json", "coverage.json"):
         write(f"zoned/data/{name}", json.dumps(load(name), indent=1, ensure_ascii=False) + "\n")
