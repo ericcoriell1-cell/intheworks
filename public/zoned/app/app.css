@@ -106,7 +106,7 @@ a.ghost{display:inline-flex;align-items:center;text-decoration:none}
 .townmenu label{display:flex;align-items:center;gap:8px;min-height:36px;padding:0 6px;border-radius:4px;cursor:pointer}
 .townmenu label:hover{background:rgba(255,255,255,.05)}
 .townmenu .ghost{margin-top:6px;align-self:flex-start}
-.stgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding-top:10px;border-top:1px solid var(--line)}
+.stgrid{display:flex;flex-direction:column;gap:6px;padding-top:10px;border-top:1px solid var(--line)}
 .stchip{display:flex;align-items:center;gap:6px;min-height:38px;padding:0 8px;white-space:nowrap;border:1px solid var(--line);border-radius:6px;font-size:13px;cursor:pointer}
 .stchip b{margin-left:auto;font:500 12px var(--mono);color:var(--muted)}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;margin-right:6px}
@@ -118,3 +118,6 @@ a.ghost{display:inline-flex;align-items:center;text-decoration:none}
 .maplibregl-popup-tip{display:none}
 .stchip input{flex:none;margin:0}.stchip .dot{margin-right:0}
 @media(max-width:760px){.mapbox,#map{min-height:380px}.stchip{font-size:12px;padding:0 6px}}
+
+/* Status pills size to their text; each row still spans the full width (Eric, 2026-12-16). */
+.strow{display:flex;gap:6px}.strow .stchip{flex:1 1 auto}

@@ -341,8 +341,8 @@
           <details class="townsel" id="towns"><summary class="field"><span id="townlbl"></span></summary>
             <div class="townmenu">${towns.map((t) => `<label><input type="checkbox" value="${esc(t)}" ${mf.towns.has(t) ? 'checked' : ''}> ${esc(t)}</label>`).join('')}
               <button type="button" class="ghost small" id="alltowns">All towns</button></div></details>
-          <div class="stgrid" role="group" aria-label="Filter by status">${MAP_STATUS.map(([k, v]) =>
-            `<label class="stchip"><input type="checkbox" value="${k}" ${mf.status.has(k) ? 'checked' : ''}><span class="dot" style="background:${MAP_COLOR[k]}"></span>${v} <b data-n="${k}"></b></label>`).join('')}</div>
+          <div class="stgrid" role="group" aria-label="Filter by status">${[MAP_STATUS.slice(0, 2), MAP_STATUS.slice(2)].map((row) => `<div class="strow">${row.map(([k, v]) =>
+            `<label class="stchip"><input type="checkbox" value="${k}" ${mf.status.has(k) ? 'checked' : ''}><span class="dot" style="background:${MAP_COLOR[k]}"></span>${v} <b data-n="${k}"></b></label>`).join('')}</div>`).join('')}</div>
           <p class="muted small" id="mn"></p>
           <ul class="mlist" id="ml"></ul>
         </aside>
