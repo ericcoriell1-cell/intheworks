@@ -256,7 +256,7 @@ def page_html(doc, slug, today=None, towns_html=None):
     counts = {c: sum(1 for i in items if c in i["categories"] and i["date"] >= today.isoformat()) for c in CATEGORIES}
     chips = "".join(
         f'<label class="fchip cc-{c}" title="{html.escape(v["help"])}"><input type="checkbox" value="{c}" checked> '
-        f'{html.escape(v["label"])} <b>{counts[c]}</b></label>' for c, v in CATEGORIES.items() if counts[c])
+        f'{html.escape(v["label"])} <b>{counts[c]}</b></label>' for c, v in CATEGORIES.items())  # always all four, matching the subscribe panel
     views = ('<div class="cview" role="group" aria-label="View"><button type="button" data-view="list" aria-pressed="true">List</button>'
              '<button type="button" data-view="month" aria-pressed="false">Month</button></div>')
     rows, cur = [], None
