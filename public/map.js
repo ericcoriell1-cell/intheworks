@@ -91,7 +91,7 @@
     const boxes = [...document.querySelectorAll('.pfilters input')];
     // Towns come from the shared town picker (site.js); names match the GeoJSON "city" property.
     const townNames = () => (window.itwTowns ? window.itwTowns.get() : []).map(t => {
-      const b = document.querySelector('.townpick button[data-town="' + t + '"]'); return b ? b.dataset.name : t; });
+      const b = document.querySelector('.townpick input[value="' + t + '"]'); return b ? b.dataset.name : t; });
     let fitted = false;
     const apply = () => {
       const on = boxes.filter(b => b.checked).map(b => b.value), towns = townNames();

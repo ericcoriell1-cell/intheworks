@@ -360,7 +360,7 @@ def project_list(slug):
     chips = "".join(
         f'<label class="fchip st-{st}"><input type="checkbox" value="{st}" checked> '
         f'{html.escape(data["statuses"][st]["label"])} <b>{counts[st]}</b></label>'
-        for st in STATUS_ORDER if counts[st])
+        for st in ("review", "done", "approved", "building") if counts.get(st))  # two rows of two
     rows = []
     for p in items:
         rows.append(
@@ -779,12 +779,12 @@ def town_pick(slug, where):
     loc = next(l for l in LOCATIONS if l["slug"] == slug)
     nl = set(loc.get("newsletter_towns") or [])
     towns = market_towns(slug)
-    btns = ['<button type="button" data-town="" aria-pressed="true">All towns</button>']
+    boxes = ['<label class="tp-all"><input type="checkbox" value="" checked> All towns</label>']
     for t in towns:
-        btns.append(f'<button type="button" data-town="{_slug(t)}" data-name="{html.escape(t)}" aria-pressed="false">'
-                    f'{html.escape(t)}</button>')
-    bar = (f'<div class="townpick tp-{where}" data-market="{slug}" role="group" aria-label="Choose towns">'
-           f'<span class="tpl">Show</span>{"".join(btns)}</div>')
+        boxes.append(f'<label><input type="checkbox" value="{_slug(t)}" data-name="{html.escape(t)}"> {html.escape(t)}</label>')
+    bar = (f'<details class="townpick tp-{where}" data-market="{slug}"><summary><span class="tpl">Towns</span>'
+           f'<span class="tp-sum">All towns</span>{CHEVRON}</summary>'
+           f'<div class="tp-drop" role="group" aria-label="Choose towns">{"".join(boxes)}</div></details>')
     note = newsletter_note(slug, where)
     if where == "front":
         return f'<section class="front-towns" aria-label="Choose towns"><div class="wrap">{bar}{note}</div></section>'
