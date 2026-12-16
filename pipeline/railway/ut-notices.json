@@ -3,7 +3,7 @@
   "build": { "builder": "DOCKERFILE", "dockerfilePath": "Dockerfile", "watchPatterns": ["/pipeline/**"] },
   "deploy": {
     "startCommand": "python -m collectors run ut-pmn",
-    "cronSchedule": "0 12 * * 1",
+    "cronSchedule": "0 11,20 * * *",
     "restartPolicyType": "NEVER"
   }
 }
