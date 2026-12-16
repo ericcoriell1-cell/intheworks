@@ -445,7 +445,7 @@ nav a.zn:hover{background:#000;color:#F6C460}
 /* Long market tags (NORTH UTAH COUNTY) wrap to two short lines on phones */
 @media(max-width:640px){.logo .tag{white-space:normal;max-width:84px;font-size:10px;line-height:1.05;padding:4px 5px 3px;text-align:center}}
 @media(max-width:440px){.logo{flex-direction:column;align-items:flex-start;gap:3px}.logo .tag{max-width:none;white-space:nowrap;font-size:9px;padding:3px 5px 2px}}
-.side .pfilters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.side .pfilters .fchip{justify-content:flex-start}
+.side .pfilters{display:flex;flex-direction:column;align-items:stretch}.strow{display:flex;gap:6px}.strow .fchip{flex:1 1 auto;justify-content:flex-start}
 .tp-map{margin:8px 0 2px}
 .side .pfilters{gap:6px}.side .pfilters .fchip{white-space:nowrap;font-size:13.5px;padding:6px 9px;gap:5px}
 .fchip input{flex-shrink:0}

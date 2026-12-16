@@ -357,10 +357,11 @@ def project_list(slug):
     data = load_projects(slug)
     items = sorted(data["projects"], key=lambda p: (STATUS_ORDER.index(p["status"]), p["city"], p["title"]))
     counts = {st: sum(1 for p in items if p["status"] == st) for st in STATUS_ORDER}
-    chips = "".join(
-        f'<label class="fchip st-{st}"><input type="checkbox" value="{st}" checked> '
-        f'{html.escape(data["statuses"][st]["label"])} <b>{counts[st]}</b></label>'
-        for st in ("review", "done", "approved", "building") if counts.get(st))  # two rows of two
+    chip = lambda st: (f'<label class="fchip st-{st}"><input type="checkbox" value="{st}" checked> '
+                       f'{html.escape(data["statuses"][st]["label"])} <b>{counts[st]}</b></label>')
+    # two rows of two; pills size to their text, each row spans the full width
+    chips = "".join('<div class="strow">' + "".join(chip(st) for st in row if counts.get(st)) + '</div>'
+                    for row in (("review", "done"), ("approved", "building")))
     rows = []
     for p in items:
         rows.append(
