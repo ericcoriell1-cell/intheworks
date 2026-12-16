@@ -8,12 +8,14 @@
 // forwards to ZONED_HOST too. /api/* works on every host.
 //
 // GET  /api/calendar/<corridor>.ics?cat=..&town=..  ->  filtered calendar feed (src/calendar.js)
+// GET  /api/zoned/calendar/<token>.ics  ->  a Zoned subscriber's private feed (src/zoned_calendar.js)
 // POST /api/request  ->  stores a "bring In the Works to my city" request in D1.
 // View requests in the Cloudflare dashboard: Storage & Databases → D1 → intheworks → Console:
 //   SELECT lower(city) AS city, upper(state) AS state, count(*) AS n
 //   FROM city_requests GROUP BY 1, 2 ORDER BY n DESC;
 
 import { calendarFeed } from './calendar.js';
+import { zonedCalendarFeed } from './zoned_calendar.js';
 
 const SCHEMA = `CREATE TABLE IF NOT EXISTS city_requests (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -138,6 +140,11 @@ export default {
     if (cal) {
       if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('Method not allowed', { status: 405, headers: { Allow: 'GET' } });
       return calendarFeed(request, env, cal[1]);
+    }
+    const zcal = url.pathname.match(/^\/api\/zoned\/calendar\/([0-9a-f]{64})\.ics$/);
+    if (zcal) {
+      if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('Method not allowed', { status: 405, headers: { Allow: 'GET' } });
+      return zonedCalendarFeed(env, zcal[1]);
     }
     if (url.pathname.startsWith('/api/')) return new Response('Not found', { status: 404 });
     return env.ASSETS.fetch(request);

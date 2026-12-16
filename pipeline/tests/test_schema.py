@@ -7,6 +7,7 @@ import os
 import pathlib
 
 import pytest
+from conftest import reset_database
 
 DSN = os.environ.get("TEST_DATABASE_URL")
 pytestmark = pytest.mark.skipif(not DSN, reason="TEST_DATABASE_URL not set")
@@ -17,11 +18,7 @@ MIGRATIONS = sorted((pathlib.Path(__file__).resolve().parents[2] / "supabase" / 
 def db():
     import psycopg
     conn = psycopg.connect(DSN, autocommit=True)
-    conn.execute("set search_path = public, extensions")
-    conn.execute("drop schema if exists ops, raw, registry cascade")
-    conn.execute("drop view if exists public.pub_projects, public.pub_coverage")
-    for m in MIGRATIONS:
-        conn.execute(m.read_text())
+    reset_database(conn, MIGRATIONS)
     conn.execute("insert into ops.sources (source_id, name, method, terms_note) values ('t', 't', 'scraper', 'test')")
     yield conn
     conn.close()
