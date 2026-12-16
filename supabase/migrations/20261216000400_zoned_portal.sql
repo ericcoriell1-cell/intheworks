@@ -135,6 +135,18 @@ end $$;
 
 -- ---------------------------------------------------------------- helpers (not callable from the API)
 
+-- GeoJSON helper. PostGIS lives in "extensions" on Supabase but in "public" on
+-- the CI image, so the schema is looked up here once instead of hard-coded.
+do $do$
+declare s text := (select extnamespace::regnamespace::text from pg_extension where extname = 'postgis');
+begin
+  execute format($f$
+    create function app.geojson(g %1$I.geometry) returns jsonb
+    language sql immutable set search_path = '' as
+    'select %1$I.st_asgeojson(g)::jsonb'$f$, s);
+end
+$do$;
+
 create function app.seat_limit(a app.accounts) returns integer
 language sql stable set search_path = '' as $$
   select case when p.seats_max is null then p.seats_included + a.extra_seats
@@ -254,7 +266,7 @@ begin
                   where cf.corridor = p.corridor and cf.file = 'projects.meta'),
       'location_note', p.location_note, 'application_no', p.application_no,
       'first_seen', p.first_seen, 'last_seen', p.last_seen,
-      'geometry', extensions.st_asgeojson(coalesce(p.geom, s.geom, s.anchor_pt))::jsonb,
+      'geometry', app.geojson(coalesce(p.geom, s.geom, s.anchor_pt)),
       'parcels', (select jsonb_agg(sp.parcel_no order by sp.ord) from registry.site_parcels sp where sp.site_id = p.site_id),
       'milestones', (select jsonb_agg(jsonb_strip_nulls(jsonb_build_object('date', ms.date, 'kind', ms.kind, 'label', ms.label, 'body', ms.body))
                                       order by ms.date, ms.ord)
