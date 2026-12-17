@@ -9,8 +9,12 @@ design firm.
   GET  /TABS/Search/Project/<number>   project detail page (public, no login)
 
 Kept: project and organization fields. Not kept: names and phone numbers of the people on the
-record (filer, owner contact, accessibility specialist), and owner phone/address (Eric's rule:
-no private contact details; enrichment is a separate, undecided step).
+record (filer, owner contact, accessibility specialist), and owner phone/address.
+
+Contact policy (Eric, 2026-12-17): Zoned Pro/Team may show BUSINESS phones and emails from public
+filings (company, GC, design firm), but never personal ones (an individual's cell, a homeowner).
+Adding owner/design-firm phones here needs a business-vs-personal check and the removal list
+described in the site terms ("Business contact details in Zoned") before anything is shown.
 """
 from __future__ import annotations
 
