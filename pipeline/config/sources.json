@@ -81,7 +81,7 @@
     {
       "source_id": "inbox",
       "name": "Inbox import (records responses and paid data deliveries in the newsletter Gmail)",
-      "method": "email",
+      "method": "file",
       "schedule": "20 * * * *",
       "status": "active",
       "reliability": "high",
