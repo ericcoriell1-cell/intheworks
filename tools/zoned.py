@@ -16,6 +16,7 @@ Placeholders a page can use: {{z}}, {{main}}, {{waitlist}}, {{plans}}, {{plans_m
 Corridor pages (/<slug>/) are generated from coverage.json by corridor_page().
 """
 import html
+from paths import site_path  # free-site page path per data slug
 import json
 import re
 from collections import Counter
@@ -253,14 +254,14 @@ def corridor_page(c, load_projects):
         cells += [f'<div><b>{by[k]}</b><span>{esc(labels[k]["label"].lower())}</span></div>'
                   for k in ("review", "approved", "building") if by.get(k)]
         stats = ('<section class="zsec"><div class="wrap"><div class="zstats">' + "".join(cells) + '</div>'
-                 f'<p class="zfine">Counts from the free <a href="{M}/{dslug}/map/">In the Works development map</a>, '
+                 f'<p class="zfine">Counts from the free <a href="{M}/{site_path(dslug)}/map/">In the Works development map</a>, '
                  'updated weekly. Zoned adds the smaller commercial items, applicants, public contracts and permit '
                  'records the free map leaves out.</p></div></section>')
         pend = [p for p in ps if p["status"] == "review"][:6]
         if pend:
             items = "".join(
                 f'<div class="r"><em>{esc((p.get("type") or "Project").upper())}</em><div>'
-                f'<a href="{M}/{dslug}/projects/{p["slug"]}/">{esc(p["title"])}</a>'
+                f'<a href="{M}/{site_path(dslug)}/projects/{p["slug"]}/">{esc(p["title"])}</a>'
                 f'<small>{esc(p["city"])} · {esc(p.get("stage") or "")}</small></div></div>' for p in pend)
             watch = ('<section class="zsec light"><div class="wrap zsplit"><div><p class="zk dark">Under review now</p>'
                      '<h2>Waiting on a city decision.</h2><p class="intro">A few of the projects in front of planning '

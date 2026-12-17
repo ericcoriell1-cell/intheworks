@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-9HHBS6E7-2026-12-07-review@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:North Pointe Business Park Building C: staff review committee
+LOCATION:American Fork Development Review Committee
+DESCRIPTION:Amended plat went to the staff review committee Dec 7. Project
+ : North Pointe Business Park Building C https://intheworksnews.com/north-
+ utah-county/projects/north-pointe-business-park-building-c/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/north-pointe-bus
+ iness-park-building-c/
+END:VEVENT
+END:VCALENDAR

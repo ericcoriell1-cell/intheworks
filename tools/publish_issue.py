@@ -13,6 +13,7 @@ its CSS so it can't affect the site, and records it in content/<slug>/issues.jso
 Only publish an issue after it has been sent.
 """
 import argparse
+from paths import site_path  # noqa: E402
 import datetime as dt
 import json
 import re
@@ -76,7 +77,10 @@ def main():
 
     day = dt.date.fromisoformat(a.date)
     css, frag = extract(a.issue_html.read_text(encoding="utf-8"))
-    frag = frag.replace("https://intheworksnews.com/#zoned", f"/{a.slug}/#zoned")
+    path = site_path(a.slug)
+    frag = frag.replace("https://intheworksnews.com/#zoned", f"/{path}/#zoned")
+    if path != a.slug:  # the email may still link the old path; the archive uses the current one
+        frag = frag.replace(f"intheworksnews.com/{a.slug}/", f"intheworksnews.com/{path}/").replace(f'"/{a.slug}/', f'"/{path}/')
 
     folder = ROOT / "content" / a.slug
     (folder / "issues").mkdir(parents=True, exist_ok=True)

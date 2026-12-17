@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-VRZBN1YT-2026-12-08-agenda@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Harbor Road Annexation Plat E No. 2: on the city council agenda
+LOCATION:American Fork City Council
+DESCRIPTION:City council took up the petition Dec 8. Project: Harbor Road 
+ Annexation Plat E No. 2 https://intheworksnews.com/north-utah-county/proj
+ ects/harbor-road-annexation-plat-e-no-2/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/harbor-road-anne
+ xation-plat-e-no-2/
+END:VEVENT
+END:VCALENDAR

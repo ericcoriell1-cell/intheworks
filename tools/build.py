@@ -4,7 +4,7 @@
 Each file in site/pages/ starts with a JSON header inside an HTML comment:
 
     <!--{"out": "lehi/index.html", "title": "...", "description": "...",
-          "tag": "LEHI", "cta": "/lehi/#subscribe"}-->
+          "tag": "LEHI", "cta": "/north-utah-county/#subscribe"}-->
 
 followed by the page's <main> content. This script wraps it in the shared
 header, nav and footer and writes public/<out>.
@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import registry  # noqa: E402  project IDs, sites, sources, aliases (see tools/registry.py)
+from paths import site_path as P  # noqa: E402  page path per location (data keeps the slug)
 import corridor_calendar as ccal  # noqa: E402  merged calendar: meetings + project milestones + events
 import zoned  # noqa: E402  Zoned (Pro) site: site/zoned/ -> public/zoned/, served at zoned.intheworksnews.com
 
@@ -75,17 +76,22 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">')
 
 
-def locations_menu():
-    items = ['<a href="/">In the Works home<small>All locations, About, Zoned</small></a><hr>']
+def locations_menu(page_links=None):
+    """Locations dropdown. With page_links it is the phone menu: the page's own links first."""
+    items = []
+    if page_links:
+        items += [f'<a href="{h}">{html.escape(n)}</a>' for n, h in page_links] + ['<hr>']
+    items += ['<a href="/">In the Works home<small>All locations, About, Zoned</small></a><hr>']
     for loc in LOCATIONS:
         if loc["status"] == "live":
-            items.append(f'<a href="/{loc["slug"]}/">{loc["name"]}, {loc["state"]}<small>{loc["towns"]}</small></a>')
+            items.append(f'<a href="/{P(loc["slug"])}/">{loc["name"]}, {loc["state"]}<small>{loc["towns"]}</small></a>')
         else:
             items.append(f'<a href="/request/?location={loc["slug"]}">{loc["name"]} '
                          f'<span class="soon">· {loc["when"]}</span><small>{loc["towns"]}</small></a>')
     items.append('<hr><a href="/locations/">All locations</a>')
     items.append('<a href="/request/">Bring In the Works to your city</a>')
-    return ('<details class="menu"><summary>Locations' + CHEVRON + '</summary>'
+    label, cls = ("Menu", "menu mob") if page_links else ("Locations", "menu loc")
+    return (f'<details class="{cls}"><summary>{label}' + CHEVRON + '</summary>'
             '<div class="drop">' + "".join(items) + '</div></details>')
 
 
@@ -100,7 +106,8 @@ def header(meta):
     links = meta.get("nav") or [["About", "/#about"], ["Zoned", "/#zoned"]]
     # Zoned is the one highlighted nav item, in its own sub-brand style. The free signup
     # lives in each town page's hero, and signup_band() covers pages without a form.
-    nav = locations_menu() + "".join(
+    # Phones hide the inline links, so the "Menu" dropdown carries them plus the locations.
+    nav = locations_menu() + locations_menu([l for l in links if l[0] != "Zoned"]) + "".join(
         f'<a class="zn" href="{ZONED_URL}" aria-label="Zoned, the Pro edition">ZONED<span class="zn-pro">PRO</span></a>'
         if t == "Zoned" else f'<a href="{h}">{t}</a>' for t, h in links)
     return (f'<header>\n<div class="wrap">\n{logo}\n<nav aria-label="Main">{nav}</nav>\n</div>\n</header>')
@@ -126,7 +133,7 @@ def signup_band(meta, body):
     return ('<section class="signup-band" aria-label="Subscribe"><div class="wrap">'
             f'<p><b>Get In the Works free every Thursday.</b> What\'s opening, building and happening'
             f'{" in " + html.escape(towns) if towns else ""}, in a 4-minute email.</p>'
-            f'<a class="btn" href="{meta.get("cta", "/lehi/#subscribe")}">Subscribe free</a></div></section>')
+            f'<a class="btn" href="{meta.get("cta", "/north-utah-county/#subscribe")}">Subscribe free</a></div></section>')
 
 
 def page(meta, body):
@@ -182,7 +189,7 @@ def location_cards():
     for loc in LOCATIONS:
         if loc["status"] == "live":
             cards.append(
-                f'<a class="loc" href="/{loc["slug"]}/"><div class="top"><b>IN THE WORKS</b>'
+                f'<a class="loc" href="/{P(loc["slug"])}/"><div class="top"><b>IN THE WORKS</b>'
                 f'<span class="tag">{loc["tag"]}</span></div><div class="bd">'
                 f'<span class="st live">Live · every Thursday</span>'
                 f'<h3>{loc["towns"].replace(" · ", ", ")}, {loc["state"]}</h3><p>{loc["blurb"]}</p>'
@@ -213,7 +220,7 @@ def issue_list(slug, limit=None):
                 'Until then, <a href="/sample.html">read a sample issue</a>.</p></div>')
     rows = []
     for i in issues:
-        rows.append(f'<li><a href="/{slug}/issues/{i["date"]}/"><span class="d">{html.escape(i["display_date"])}'
+        rows.append(f'<li><a href="/{P(slug)}/issues/{i["date"]}/"><span class="d">{html.escape(i["display_date"])}'
                     f'<br>Issue {i["number"]}</span><div><h3>{html.escape(i["headline"])}</h3>'
                     f'<p>{html.escape(i["summary"])}</p></div></a></li>')
     return '<ul class="archive">' + "".join(rows) + '</ul>'
@@ -312,7 +319,7 @@ def pin_for(geom):
 
 
 def project_url(slug, p):
-    return f"/{slug}/projects/{p['slug']}/"
+    return f"/{P(slug)}/projects/{p['slug']}/"
 
 
 def status_chip(data, st):
@@ -393,7 +400,7 @@ def build_project_pages():
         slug = loc["slug"]
         write_project_data(slug, data)
         noindex = loc["map"] != "live"
-        nav = [["Map", f"/{slug}/map/"], ["Calendar", f"/{slug}/calendar/"], ["Past issues", f"/{slug}/issues/"], ["Have your say", f"/{slug}/meetings/"], ["Zoned", f"/{slug}/#zoned"]]
+        nav = [["Map", f"/{P(slug)}/map/"], ["Calendar", f"/{P(slug)}/calendar/"], ["Past issues", f"/{P(slug)}/issues/"], ["Have your say", f"/{P(slug)}/meetings/"], ["Zoned", f"/{P(slug)}/#zoned"]]
         if noindex:
             nav = nav[1:]
         upd = dt.date.fromisoformat(data["updated"]).strftime("%b %-d, %Y")
@@ -419,7 +426,7 @@ def build_project_pages():
                        f'<p><b>Next meetings:</b> {html.escape(d["next"])}, {html.escape(d["where"])}. '
                        f'Check the agenda to see if this item is on it.</p>'
                        f'<p><b>To comment:</b> {html.escape(d["comment"])}{extra}</p>{actions}'
-                       f'<p class="fine2">More on meetings and contacts: <a href="/{slug}/meetings/">Have your say</a></p></div>')
+                       f'<p class="fine2">More on meetings and contacts: <a href="/{P(slug)}/meetings/">Have your say</a></p></div>')
             else:
                 say = ('<div class="say-box quiet"><p><b>No public vote ahead.</b> This one is in staff review, '
                        'permitting or construction. We\'ll update this page when something changes.</p></div>')
@@ -436,8 +443,8 @@ def build_project_pages():
             mapdiv = (f'<div class="pmap small" id="map" data-src="/data/{slug}/projects.geojson" data-focus="{p["id"]}" '
                       f'role="region" aria-label="Map of {html.escape(p["title"])}"></div>{note}') if p.get("geometry") else ""
             body = (f'<main class="proj"><div class="wrap">'
-                    f'<p class="crumbs"><a href="/{slug}/">In the Works {loc["name"]}</a> › '
-                    f'<a href="/{slug}/map/#{p["slug"]}">Development map</a> › {html.escape(p["title"])}</p>'
+                    f'<p class="crumbs"><a href="/{P(slug)}/">In the Works {loc["name"]}</a> › '
+                    f'<a href="/{P(slug)}/map/#{p["slug"]}">Development map</a> › {html.escape(p["title"])}</p>'
                     f'<div class="pgrid"><div>'
                     f'{status_chip(data, p["status"])}'
                     f'<h1>{html.escape(p["title"])}</h1>'
@@ -451,13 +458,13 @@ def build_project_pages():
                     f'</div><div>{mapdiv or note}'
                     f'<div class="pcta"><p><b>Follow projects like this every Thursday.</b> '
                     f'Free, about 4 minutes, straight from city agendas.</p>'
-                    f'<a class="btn dark" href="/{slug}/#subscribe">Get In the Works {loc["name"]}</a></div>'
+                    f'<a class="btn dark" href="/{P(slug)}/#subscribe">Get In the Works {loc["name"]}</a></div>'
                     f'</div></div></div></main>')
-            meta = {"out": f'{slug}/projects/{p["slug"]}/index.html',
+            meta = {"out": f'{P(slug)}/projects/{p["slug"]}/index.html',
                     "title": f'{p["title"]}, {p["city"]} · In the Works {loc["name"]}',
                     "description": f'{p["stage"]} {p["summary"]}'[:300],
-                    "tag": loc["tag"], "home": f"/{slug}/", "footer": loc["footer"], "nav": nav,
-                    "cta": f"/{slug}/#subscribe", "head": MAP_HEAD, "noindex": noindex}
+                    "tag": loc["tag"], "home": f"/{P(slug)}/", "footer": loc["footer"], "nav": nav,
+                    "cta": f"/{P(slug)}/#subscribe", "head": MAP_HEAD, "noindex": noindex}
             write(meta["out"], page(meta, body))
     build_redirects()
 
@@ -487,7 +494,7 @@ def build_redirects():
         if not target or target["id"] not in live:
             continue
         if a["kind"] == "slug":
-            write(f'{a["corridor"]}/projects/{a["alias"]}/index.html', redirect_page(live[target["id"]]))
+            write(f'{P(a["corridor"])}/projects/{a["alias"]}/index.html', redirect_page(live[target["id"]]))
         else:
             write(f'p/{a["alias"]}/index.html', redirect_page(live[target["id"]]))
 
@@ -515,7 +522,7 @@ def meeting_addcal(slug, m, label="Add to calendar", cls=""):
 
 
 def meeting_ics_path(slug, m):
-    return f"/{slug}/meetings/cal/{m['date']}-{_slug(m['city'])}-{_slug(m['body'])}.ics"
+    return f"/{P(slug)}/meetings/cal/{m['date']}-{_slug(m['city'])}-{_slug(m['body'])}.ics"
 
 
 def _ics_escape(t):
@@ -550,7 +557,7 @@ def write_meeting_ics(slug):
             desc += f" Agenda: {m['agenda']}"
         elif not m.get("confirmed"):
             desc += " Date follows the regular schedule; confirm when the agenda posts."
-        desc += f" Meetings and how to comment: {BASE_URL}/{slug}/meetings/"
+        desc += f" Meetings and how to comment: {BASE_URL}/{P(slug)}/meetings/"
         lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//In the Works//Meetings//EN", "CALSCALE:GREGORIAN",
                  "METHOD:PUBLISH", "BEGIN:VEVENT",
                  f"UID:{m['date']}-{_slug(m['city'])}-{_slug(m['body'])}@intheworksnews.com",
@@ -560,7 +567,7 @@ def write_meeting_ics(slug):
                  f"SUMMARY:{_ics_escape(m['city'] + ' ' + m['body'])}",
                  f"LOCATION:{_ics_escape(m.get('where') or CITY_HALLS.get(m['city'], m['city']))}",
                  f"DESCRIPTION:{_ics_escape(desc)}",
-                 f"URL:{m.get('agenda') or BASE_URL + '/' + slug + '/meetings/'}",
+                 f"URL:{m.get('agenda') or BASE_URL + '/' + P(slug) + '/meetings/'}",
                  "END:VEVENT", "END:VCALENDAR"]
         folded = []
         for ln in lines:  # RFC 5545: fold lines longer than 75 octets
@@ -633,9 +640,9 @@ def calendar_doc(slug):
     write(f"data/{slug}/calendar.json", json.dumps(doc, ensure_ascii=False, indent=1))
     write(f"data/{slug}/calendar.ics", ccal.ics(doc["name"], items, updated))
     import shutil
-    shutil.rmtree(OUT / slug / "calendar" / "i", ignore_errors=True)  # items that left the window
+    shutil.rmtree(OUT / P(slug) / "calendar" / "i", ignore_errors=True)  # items that left the window
     for i in items:
-        write(f"{slug}/calendar/i/{i['id']}.ics", ccal.ics(doc["name"], [i], updated))
+        write(f"{P(slug)}/calendar/i/{i['id']}.ics", ccal.ics(doc["name"], [i], updated))
     CAL[slug] = doc
     return doc
 
@@ -667,13 +674,13 @@ def front_top(slug, n=4):
         last = issues[-1]
         frag = CONTENT / slug / "issues" / f"{last['date']}.html"
         text = frag.read_text(encoding="utf-8") if frag.exists() else ""
-        for m in re.finditer(r"/%s/projects/([a-z0-9-]+)/" % re.escape(slug), text):
+        for m in re.finditer(r"/(?:%s|%s)/projects/([a-z0-9-]+)/" % (re.escape(slug), re.escape(P(slug))), text):
             if m.group(1) in by_slug and by_slug[m.group(1)] not in picks:
                 picks.append(by_slug[m.group(1)])
         if not picks:
             picks = [p for p in data["projects"] if p.get("first_issue") == last["number"]]
         head = f"From Issue {last['number']}, {html.escape(last['display_date'])}"
-        note = f'<a href="/{slug}/issues/{last["date"]}/">Read the full issue</a>'
+        note = f'<a href="/{P(slug)}/issues/{last["date"]}/">Read the full issue</a>'
     if not picks:
         nxt = max((p.get("first_issue") or 0 for p in data["projects"]), default=0)
         # file order = the order the upcoming issue covers them (lead first)
@@ -688,7 +695,7 @@ def front_top(slug, n=4):
                      f'<span class="fc-city">{html.escape(p["city"])}</span>'
                      f'<h3>{html.escape(p["title"])}</h3><p>{html.escape(p.get("stage") or p.get("summary") or "")}</p></a></li>')
     return (f'<div class="fhead"><h2 id="h-top">{head}</h2>'
-            f'<p>{note}{" · " if note else ""}<a href="/{slug}/map/">All {len(data["projects"])} projects on the map</a></p></div>'
+            f'<p>{note}{" · " if note else ""}<a href="/{P(slug)}/map/">All {len(data["projects"])} projects on the map</a></p></div>'
             f'<ul class="fcards" data-limit="{n}">{"".join(cards)}</ul>')
 
 
@@ -709,7 +716,7 @@ def front_upcoming(slug, days=10, limit=8, pool=40):
         if key in seen:
             continue
         seen.add(key)
-        url = (i["projects"][0]["url"].replace(BASE_URL, "") if i.get("projects") else i.get("url")) or f"/{slug}/calendar/"
+        url = (i["projects"][0]["url"].replace(BASE_URL, "") if i.get("projects") else i.get("url")) or f"/{P(slug)}/calendar/"
         ext = "" if url.startswith("/") else ' rel="noopener"'
         repeats = runs.get(i.get("series"), 0) > 1
         when = "" if repeats else (i.get("time_text") or "")
@@ -722,7 +729,7 @@ def front_upcoming(slug, days=10, limit=8, pool=40):
             break
     body = "".join(rows) or '<li class="none">Nothing on the calendar in the next few days.</li>'
     return (f'<h2 id="h-soon">Coming up</h2><ul class="flist soon" data-limit="{limit}">{body}</ul>'
-            f'<p class="fmore"><a href="/{slug}/calendar/">Full calendar: meetings, events and closures</a></p>')
+            f'<p class="fmore"><a href="/{P(slug)}/calendar/">Full calendar: meetings, events and closures</a></p>')
 
 
 def front_recent(slug, limit=6, skip=(), pool=30):
@@ -742,7 +749,7 @@ def front_recent(slug, limit=6, skip=(), pool=30):
         if len(rows) >= pool:
             break
     return (f'<h2 id="h-recent">Recently updated on the map</h2><ul class="flist" data-limit="{limit}">{"".join(rows)}</ul>'
-            f'<p class="fmore"><a href="/{slug}/map/">Open the map</a></p>')
+            f'<p class="fmore"><a href="/{P(slug)}/map/">Open the map</a></p>')
 
 
 # ---------- towns: one picker shared by the front page, map and calendar ----------
@@ -797,7 +804,7 @@ def town_pick(slug, where):
 
 def front_page(slug):
     top = front_top(slug)
-    shown = set(re.findall(r"/%s/projects/([a-z0-9-]+)/" % re.escape(slug), top))
+    shown = set(re.findall(r"/(?:%s|%s)/projects/([a-z0-9-]+)/" % (re.escape(slug), re.escape(P(slug))), top))
     return (f'<section class="front-top" aria-labelledby="h-top"><div class="wrap">{top}</div></section>'
             f'<section class="front-week"><div class="wrap">'
             f'<div aria-labelledby="h-soon">{front_upcoming(slug)}</div>'
@@ -838,21 +845,21 @@ def build_issue_pages():
         for i in json.loads(data_file.read_text()):
             frag = (CONTENT / loc["slug"] / "issues" / f'{i["date"]}.html').read_text(encoding="utf-8")
             meta = {
-                "out": f'{loc["slug"]}/issues/{i["date"]}/index.html',
+                "out": f'{P(loc["slug"])}/issues/{i["date"]}/index.html',
                 "title": f'{i["headline"]} · In the Works {loc["name"]} · {i["display_date"]}',
                 "og_title": i["headline"],
                 "description": i["summary"],
-                "tag": loc["tag"], "home": f'/{loc["slug"]}/', "footer": loc["footer"],
-                "nav": ([["Map", f'/{loc["slug"]}/map/']] if loc.get("map") == "live" else []) + ([["Calendar", f'/{loc["slug"]}/calendar/']] if loc.get("calendar") == "live" else []) + [["Past issues", f'/{loc["slug"]}/issues/'], ["Have your say", f'/{loc["slug"]}/meetings/'], ["Zoned", f'/{loc["slug"]}/#zoned']],
-                "cta": f'/{loc["slug"]}/#subscribe',
+                "tag": loc["tag"], "home": f'/{P(loc["slug"])}/', "footer": loc["footer"],
+                "nav": ([["Map", f'/{P(loc["slug"])}/map/']] if loc.get("map") == "live" else []) + ([["Calendar", f'/{P(loc["slug"])}/calendar/']] if loc.get("calendar") == "live" else []) + [["Past issues", f'/{P(loc["slug"])}/issues/'], ["Have your say", f'/{P(loc["slug"])}/meetings/'], ["Zoned", f'/{P(loc["slug"])}/#zoned']],
+                "cta": f'/{P(loc["slug"])}/#subscribe',
                 "body_class": "issue-page", "head": f"<style>{i.get('css', '')}</style>\n",
             }
             body = (f'<main class="page" style="max-width:680px">'
-                    f'<p class="crumbs"><a href="/{loc["slug"]}/">In the Works {loc["name"]}</a> › '
-                    f'<a href="/{loc["slug"]}/issues/">Past issues</a> › Issue {i["number"]}</p>'
+                    f'<p class="crumbs"><a href="/{P(loc["slug"])}/">In the Works {loc["name"]}</a> › '
+                    f'<a href="/{P(loc["slug"])}/issues/">Past issues</a> › Issue {i["number"]}</p>'
                     f'<div class="card">{frag}</div>'
                     f'<div class="links" style="justify-content:center;margin-top:32px">'
-                    f'<a class="btn dark" href="/{loc["slug"]}/#subscribe">Get it free every Thursday</a></div></main>')
+                    f'<a class="btn dark" href="/{P(loc["slug"])}/#subscribe">Get it free every Thursday</a></div></main>')
             write(meta["out"], page(meta, body))
 
 

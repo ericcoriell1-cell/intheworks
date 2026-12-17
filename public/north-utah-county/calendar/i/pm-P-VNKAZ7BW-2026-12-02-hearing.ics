@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-VNKAZ7BW-2026-12-02-hearing@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Payne Properties zone change: planning commission hearing
+LOCATION:American Fork Planning Commission
+DESCRIPTION:Planning commission hearing held Dec 2\, where it made a recom
+ mendation. The city council decides. Project: Payne Properties zone chang
+ e https://intheworksnews.com/north-utah-county/projects/payne-properties-
+ zone-change/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/payne-properties
+ -zone-change/
+END:VEVENT
+END:VCALENDAR
