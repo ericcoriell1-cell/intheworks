@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:m-2027-01-19-utah-county-planning-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270120T003000Z
+DTEND:20270120T023000Z
+SUMMARY:Utah County Planning Commission
+LOCATION:Utah County Administration Building\, Room 1400\, 100 E. Center S
+ t.\, Provo\, UT
+DESCRIPTION:5:30 PM. How to comment: https://intheworksnews.com/lehi/meeti
+ ngs/ Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+END:VCALENDAR

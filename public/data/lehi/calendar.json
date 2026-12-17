@@ -3,7 +3,7 @@
  "corridor": "lehi",
  "name": "In the Works North Utah County",
  "timezone": "America/Denver",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "window": {
   "past_days": 31,
   "future_days": 120
@@ -28,6 +28,10 @@
  },
  "towns": [
   {
+   "slug": "american-fork",
+   "name": "American Fork"
+  },
+  {
    "slug": "eagle-mountain",
    "name": "Eagle Mountain"
   },
@@ -38,6 +42,14 @@
   {
    "slug": "saratoga-springs",
    "name": "Saratoga Springs"
+  },
+  {
+   "slug": "utah-county",
+   "name": "Utah County"
+  },
+  {
+   "slug": "vineyard",
+   "name": "Vineyard"
   }
  ],
  "feeds": {
@@ -47,6 +59,192 @@
  },
  "schema_doc": "items[]: id (stable; also the iCal UID prefix), date (YYYY-MM-DD, local), start/end (local ISO date-time, or date for all-day), all_day, start_utc/end_utc (iCal-ready, null for all-day), time_text, city, town (slug), categories[] (first = primary), title, summary, location, url (official source), links[] {label,url}, projects[] {id,title,url}, confirmed, series (repeating events share it), access (tier that can see it: 'public' now; 'brief' / 'pro' reserved for Zoned items. A feed includes items at or below the subscriber's tier), ics (one-item file).",
  "items": [
+  {
+   "id": "pm-P-F7QE2VWX-2026-11-18-review",
+   "date": "2026-11-18",
+   "start": "2026-11-18",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "projects"
+   ],
+   "title": "Dunbric Development: planning commission review",
+   "summary": "Staff review committee recommendation Nov 2; went to the planning commission Nov 18.",
+   "location": "American Fork Planning Commission",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-F7QE2VWX",
+     "title": "Dunbric Development",
+     "url": "https://intheworksnews.com/lehi/projects/dunbric-development/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-F7QE2VWX-2026-11-18-review.ics"
+  },
+  {
+   "id": "pm-P-8NJG8WBA-2026-11-18-hearing",
+   "date": "2026-11-18",
+   "start": "2026-11-18",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "projects"
+   ],
+   "title": "NBFF and JANFRAN Properties rezone: planning commission hearing",
+   "summary": "Planning commission hearing held Nov 18. A zoning ordinance was on the city council's Dec 8 agenda.",
+   "location": "American Fork Planning Commission",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-8NJG8WBA",
+     "title": "NBFF and JANFRAN Properties rezone",
+     "url": "https://intheworksnews.com/lehi/projects/nbff-and-janfran-properties-rezone/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-8NJG8WBA-2026-11-18-hearing.ics"
+  },
+  {
+   "id": "pm-P-Y1AAZF01-2026-11-23-review",
+   "date": "2026-11-23",
+   "start": "2026-11-23",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "projects"
+   ],
+   "title": "Mitchell Meadows Plat D: staff review committee",
+   "summary": "Preliminary plan went to the staff review committee Nov 23.",
+   "location": "American Fork Development Review Committee",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-Y1AAZF01",
+     "title": "Mitchell Meadows Plat D",
+     "url": "https://intheworksnews.com/lehi/projects/mitchell-meadows-plat-d/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-Y1AAZF01-2026-11-23-review.ics"
+  },
+  {
+   "id": "pm-P-SFNNK0CQ-2026-11-23-review",
+   "date": "2026-11-23",
+   "start": "2026-11-23",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "projects"
+   ],
+   "title": "Timpview Logistics Center: final plat at staff review committee",
+   "summary": "City council hearing Nov 10 on the right-of-way. Final plat went to the staff review committee Nov 23.",
+   "location": "American Fork Development Review Committee",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-SFNNK0CQ",
+     "title": "Timpview Logistics Center",
+     "url": "https://intheworksnews.com/lehi/projects/timpview-logistics-center/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-SFNNK0CQ-2026-11-23-review.ics"
+  },
+  {
+   "id": "pm-P-VNKAZ7BW-2026-12-02-hearing",
+   "date": "2026-12-02",
+   "start": "2026-12-02",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "projects"
+   ],
+   "title": "Payne Properties zone change: planning commission hearing",
+   "summary": "Planning commission hearing held Dec 2, where it made a recommendation. The city council decides.",
+   "location": "American Fork Planning Commission",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-VNKAZ7BW",
+     "title": "Payne Properties zone change",
+     "url": "https://intheworksnews.com/lehi/projects/payne-properties-zone-change/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-VNKAZ7BW-2026-12-02-hearing.ics"
+  },
+  {
+   "id": "pm-P-9HHBS6E7-2026-12-07-review",
+   "date": "2026-12-07",
+   "start": "2026-12-07",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "projects"
+   ],
+   "title": "North Pointe Business Park Building C: staff review committee",
+   "summary": "Amended plat went to the staff review committee Dec 7.",
+   "location": "American Fork Development Review Committee",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-9HHBS6E7",
+     "title": "North Pointe Business Park Building C",
+     "url": "https://intheworksnews.com/lehi/projects/north-pointe-business-park-building-c/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-9HHBS6E7-2026-12-07-review.ics"
+  },
   {
    "id": "pm-P-KDNXJ302-2026-12-08-agenda",
    "date": "2026-12-08",
@@ -79,6 +277,68 @@
    "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-KDNXJ302-2026-12-08-agenda.ics"
   },
   {
+   "id": "pm-P-3ESE17FZ-2026-12-08-agenda",
+   "date": "2026-12-08",
+   "start": "2026-12-08",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "projects"
+   ],
+   "title": "620 South Annexation: on the city council agenda",
+   "summary": "Annexation ordinance was on the city council's Dec 8 agenda.",
+   "location": "American Fork City Council",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-3ESE17FZ",
+     "title": "620 South Annexation",
+     "url": "https://intheworksnews.com/lehi/projects/620-south-annexation/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-3ESE17FZ-2026-12-08-agenda.ics"
+  },
+  {
+   "id": "pm-P-VRZBN1YT-2026-12-08-agenda",
+   "date": "2026-12-08",
+   "start": "2026-12-08",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "projects"
+   ],
+   "title": "Harbor Road Annexation Plat E No. 2: on the city council agenda",
+   "summary": "City council took up the petition Dec 8.",
+   "location": "American Fork City Council",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-VRZBN1YT",
+     "title": "Harbor Road Annexation Plat E No. 2",
+     "url": "https://intheworksnews.com/lehi/projects/harbor-road-annexation-plat-e-no-2/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-VRZBN1YT-2026-12-08-agenda.ics"
+  },
+  {
    "id": "pm-P-ERKGEHE6-2026-12-08-vote",
    "date": "2026-12-08",
    "start": "2026-12-08",
@@ -108,6 +368,68 @@
    "series": null,
    "access": "public",
    "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-ERKGEHE6-2026-12-08-vote.ics"
+  },
+  {
+   "id": "pm-P-4H1Z414P-2026-12-08-agenda",
+   "date": "2026-12-08",
+   "start": "2026-12-08",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "projects"
+   ],
+   "title": "Julie Clark Annexation No. 2: on the city council agenda",
+   "summary": "City council took up the petition Dec 8.",
+   "location": "American Fork City Council",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-4H1Z414P",
+     "title": "Julie Clark Annexation No. 2",
+     "url": "https://intheworksnews.com/lehi/projects/julie-clark-annexation-no-2/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-4H1Z414P-2026-12-08-agenda.ics"
+  },
+  {
+   "id": "pm-P-8NJG8WBA-2026-12-08-agenda",
+   "date": "2026-12-08",
+   "start": "2026-12-08",
+   "end": null,
+   "all_day": true,
+   "start_utc": null,
+   "end_utc": null,
+   "time_text": null,
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "projects"
+   ],
+   "title": "NBFF and JANFRAN Properties rezone: on the city council agenda",
+   "summary": "Planning commission hearing held Nov 18. A zoning ordinance was on the city council's Dec 8 agenda.",
+   "location": "American Fork City Council",
+   "url": null,
+   "links": [],
+   "projects": [
+    {
+     "id": "P-8NJG8WBA",
+     "title": "NBFF and JANFRAN Properties rezone",
+     "url": "https://intheworksnews.com/lehi/projects/nbff-and-janfran-properties-rezone/"
+    }
+   ],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/pm-P-8NJG8WBA-2026-12-08-agenda.ics"
   },
   {
    "id": "pm-P-R45PENGR-2026-12-08-hearing",
@@ -368,6 +690,40 @@
    "ics": "https://intheworksnews.com/lehi/calendar/i/ev-11199e3f7ac4f5fa.ics"
   },
   {
+   "id": "m-2026-12-16-utah-county-county-commission",
+   "date": "2026-12-16",
+   "start": "2026-12-16T14:00",
+   "end": "2026-12-16T16:00",
+   "all_day": false,
+   "start_utc": "20261216T210000Z",
+   "end_utc": "20261216T230000Z",
+   "time_text": "2 PM",
+   "city": "Utah County",
+   "town": "utah-county",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Utah County County Commission",
+   "summary": null,
+   "location": "Utah County Administration Building, Room 1400, 100 E. Center St., Provo, UT",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+   "links": [
+    {
+     "label": "Agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1131355.html"
+    },
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2026-12-16-utah-county-county-commission.ics"
+  },
+  {
    "id": "ev-58562d6d66cad04d",
    "date": "2026-12-16",
    "start": "2026-12-16T16:00",
@@ -397,6 +753,40 @@
    "source": "Thanksgiving Point",
    "access": "public",
    "ics": "https://intheworksnews.com/lehi/calendar/i/ev-58562d6d66cad04d.ics"
+  },
+  {
+   "id": "m-2026-12-16-american-fork-planning-commission",
+   "date": "2026-12-16",
+   "start": "2026-12-16T18:30",
+   "end": "2026-12-16T20:30",
+   "all_day": false,
+   "start_utc": "20261217T013000Z",
+   "end_utc": "20261217T033000Z",
+   "time_text": "6:30 PM",
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "meetings"
+   ],
+   "title": "American Fork Planning Commission",
+   "summary": null,
+   "location": "American Fork City Hall, 31 N. Church St., American Fork, UT",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130827.html",
+   "links": [
+    {
+     "label": "Agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130827.html"
+    },
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": true,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2026-12-16-american-fork-planning-commission.ics"
   },
   {
    "id": "ev-e18040fa1fb9cb95",
@@ -1389,6 +1779,96 @@
    "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-05-saratoga-springs-city-council.ics"
   },
   {
+   "id": "m-2027-01-06-utah-county-county-commission",
+   "date": "2027-01-06",
+   "start": "2027-01-06T14:00",
+   "end": "2027-01-06T16:00",
+   "all_day": false,
+   "start_utc": "20270106T210000Z",
+   "end_utc": "20270106T230000Z",
+   "time_text": "2 PM",
+   "city": "Utah County",
+   "town": "utah-county",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Utah County County Commission",
+   "summary": null,
+   "location": "Utah County Administration Building, Room 1400, 100 E. Center St., Provo, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-06-utah-county-county-commission.ics"
+  },
+  {
+   "id": "m-2027-01-06-american-fork-planning-commission",
+   "date": "2027-01-06",
+   "start": "2027-01-06T18:30",
+   "end": "2027-01-06T20:30",
+   "all_day": false,
+   "start_utc": "20270107T013000Z",
+   "end_utc": "20270107T033000Z",
+   "time_text": "6:30 PM",
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "meetings"
+   ],
+   "title": "American Fork Planning Commission",
+   "summary": null,
+   "location": "American Fork City Hall, 31 N. Church St., American Fork, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-06-american-fork-planning-commission.ics"
+  },
+  {
+   "id": "m-2027-01-06-vineyard-planning-commission",
+   "date": "2027-01-06",
+   "start": "2027-01-06T19:00",
+   "end": "2027-01-06T21:00",
+   "all_day": false,
+   "start_utc": "20270107T020000Z",
+   "end_utc": "20270107T040000Z",
+   "time_text": "7 PM",
+   "city": "Vineyard",
+   "town": "vineyard",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Vineyard Planning Commission",
+   "summary": null,
+   "location": "Vineyard City Hall, 125 S. Main St., Vineyard, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-06-vineyard-planning-commission.ics"
+  },
+  {
    "id": "m-2027-01-12-eagle-mountain-planning-commission",
    "date": "2027-01-12",
    "start": "2027-01-12T17:30",
@@ -1417,6 +1897,66 @@
    "series": null,
    "access": "public",
    "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-12-eagle-mountain-planning-commission.ics"
+  },
+  {
+   "id": "m-2027-01-12-vineyard-city-council",
+   "date": "2027-01-12",
+   "start": "2027-01-12T18:00",
+   "end": "2027-01-12T20:00",
+   "all_day": false,
+   "start_utc": "20270113T010000Z",
+   "end_utc": "20270113T030000Z",
+   "time_text": "6 PM",
+   "city": "Vineyard",
+   "town": "vineyard",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Vineyard City Council",
+   "summary": null,
+   "location": "Vineyard City Hall, 125 S. Main St., Vineyard, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-12-vineyard-city-council.ics"
+  },
+  {
+   "id": "m-2027-01-12-american-fork-city-council",
+   "date": "2027-01-12",
+   "start": "2027-01-12T19:00",
+   "end": "2027-01-12T21:00",
+   "all_day": false,
+   "start_utc": "20270113T020000Z",
+   "end_utc": "20270113T040000Z",
+   "time_text": "7 PM",
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "meetings"
+   ],
+   "title": "American Fork City Council",
+   "summary": null,
+   "location": "American Fork City Hall, 31 N. Church St., American Fork, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-12-american-fork-city-council.ics"
   },
   {
    "id": "m-2027-01-12-lehi-city-council",
@@ -1570,6 +2110,36 @@
    "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-19-eagle-mountain-city-council.ics"
   },
   {
+   "id": "m-2027-01-19-utah-county-planning-commission",
+   "date": "2027-01-19",
+   "start": "2027-01-19T17:30",
+   "end": "2027-01-19T19:30",
+   "all_day": false,
+   "start_utc": "20270120T003000Z",
+   "end_utc": "20270120T023000Z",
+   "time_text": "5:30 PM",
+   "city": "Utah County",
+   "town": "utah-county",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Utah County Planning Commission",
+   "summary": null,
+   "location": "Utah County Administration Building, Room 1400, 100 E. Center St., Provo, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-19-utah-county-planning-commission.ics"
+  },
+  {
    "id": "m-2027-01-19-saratoga-springs-city-council",
    "date": "2027-01-19",
    "start": "2027-01-19T18:00",
@@ -1598,6 +2168,66 @@
    "series": null,
    "access": "public",
    "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-19-saratoga-springs-city-council.ics"
+  },
+  {
+   "id": "m-2027-01-20-utah-county-county-commission",
+   "date": "2027-01-20",
+   "start": "2027-01-20T14:00",
+   "end": "2027-01-20T16:00",
+   "all_day": false,
+   "start_utc": "20270120T210000Z",
+   "end_utc": "20270120T230000Z",
+   "time_text": "2 PM",
+   "city": "Utah County",
+   "town": "utah-county",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Utah County County Commission",
+   "summary": null,
+   "location": "Utah County Administration Building, Room 1400, 100 E. Center St., Provo, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-20-utah-county-county-commission.ics"
+  },
+  {
+   "id": "m-2027-01-20-american-fork-planning-commission",
+   "date": "2027-01-20",
+   "start": "2027-01-20T18:30",
+   "end": "2027-01-20T20:30",
+   "all_day": false,
+   "start_utc": "20270121T013000Z",
+   "end_utc": "20270121T033000Z",
+   "time_text": "6:30 PM",
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "meetings"
+   ],
+   "title": "American Fork Planning Commission",
+   "summary": null,
+   "location": "American Fork City Hall, 31 N. Church St., American Fork, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-20-american-fork-planning-commission.ics"
   },
   {
    "id": "ev-f8c47e23d899b2ac",
@@ -1659,6 +2289,66 @@
    "series": null,
    "access": "public",
    "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-26-eagle-mountain-planning-commission.ics"
+  },
+  {
+   "id": "m-2027-01-26-vineyard-city-council",
+   "date": "2027-01-26",
+   "start": "2027-01-26T18:00",
+   "end": "2027-01-26T20:00",
+   "all_day": false,
+   "start_utc": "20270127T010000Z",
+   "end_utc": "20270127T030000Z",
+   "time_text": "6 PM",
+   "city": "Vineyard",
+   "town": "vineyard",
+   "categories": [
+    "meetings"
+   ],
+   "title": "Vineyard City Council",
+   "summary": null,
+   "location": "Vineyard City Hall, 125 S. Main St., Vineyard, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-26-vineyard-city-council.ics"
+  },
+  {
+   "id": "m-2027-01-26-american-fork-city-council",
+   "date": "2027-01-26",
+   "start": "2027-01-26T19:00",
+   "end": "2027-01-26T21:00",
+   "all_day": false,
+   "start_utc": "20270127T020000Z",
+   "end_utc": "20270127T040000Z",
+   "time_text": "7 PM",
+   "city": "American Fork",
+   "town": "american-fork",
+   "categories": [
+    "meetings"
+   ],
+   "title": "American Fork City Council",
+   "summary": null,
+   "location": "American Fork City Hall, 31 N. Church St., American Fork, UT",
+   "url": null,
+   "links": [
+    {
+     "label": "How to comment",
+     "url": "https://intheworksnews.com/lehi/meetings/"
+    }
+   ],
+   "projects": [],
+   "confirmed": false,
+   "series": null,
+   "access": "public",
+   "ics": "https://intheworksnews.com/lehi/calendar/i/m-2027-01-26-american-fork-city-council.ics"
   },
   {
    "id": "m-2027-01-26-lehi-city-council",

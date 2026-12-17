@@ -709,6 +709,136 @@
    "label": "City council packet, Dec 8",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1124635",
+   "level": "item",
+   "project": "P-VNKAZ7BW",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1124635.html",
+   "label": "AF Planning Commission, Dec 2, 2026",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1121057",
+   "level": "item",
+   "project": "P-8NJG8WBA",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1121057.html",
+   "label": "AF Planning Commission, Nov 18, 2026",
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-11-18"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1117311",
+   "level": "item",
+   "project": "P-ZTHTESN1",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1117311.html",
+   "label": "AF Planning Commission, Nov 4, 2026",
+   "first_seen": "2026-11-04",
+   "last_seen": "2026-11-04"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1119093",
+   "level": "item",
+   "project": "P-F7QE2VWX",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1119093.html",
+   "label": "AF Development Review Committee, Nov 2, 2026",
+   "first_seen": "2026-11-02",
+   "last_seen": "2026-11-02"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1121143",
+   "level": "item",
+   "project": "P-XYP9J820",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1121143.html",
+   "label": "AF Development Review Committee, Nov 9, 2026",
+   "first_seen": "2026-11-09",
+   "last_seen": "2026-11-09"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1125113",
+   "level": "item",
+   "project": "P-SFNNK0CQ",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1125113.html",
+   "label": "AF Development Review Committee, Nov 23, 2026",
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1125113#mitchell-meadows-d",
+   "level": "item",
+   "project": "P-Y1AAZF01",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1125113#mitchell-meadows-d.html",
+   "label": "AF Development Review Committee, Nov 23, 2026",
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1128323",
+   "level": "item",
+   "project": "P-9HHBS6E7",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1128323.html",
+   "label": "AF Development Review Committee, Dec 7, 2026",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1129349#harbor-road-e2",
+   "level": "item",
+   "project": "P-VRZBN1YT",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129349#harbor-road-e2.html",
+   "label": "AF City Council, Dec 8, 2026",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1129349#julie-clark-2",
+   "level": "item",
+   "project": "P-4H1Z414P",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129349#julie-clark-2.html",
+   "label": "AF City Council, Dec 8, 2026",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1129349#620-south",
+   "level": "item",
+   "project": "P-3ESE17FZ",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129349#620-south.html",
+   "label": "AF City Council, Dec 8, 2026",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1117967",
+   "level": "item",
+   "project": "P-ECQ2MT7D",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1117967.html",
+   "label": "AF City Council, Oct 27, 2026",
+   "first_seen": "2026-10-27",
+   "last_seen": "2026-10-27"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1112263",
+   "level": "item",
+   "project": "P-ZBF8R29C",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1112263.html",
+   "label": "Vineyard Planning Commission, Oct 7, 2026",
+   "first_seen": "2026-10-07",
+   "last_seen": "2026-10-07"
   }
  ]
 }
