@@ -80,14 +80,33 @@
     },
     {
       "source_id": "inbox",
-      "name": "Manual inbox (records responses, purchased files, manual lookups)",
-      "method": "file",
-      "schedule": "0 * * * *",
+      "name": "Inbox import (records responses and paid data deliveries in the newsletter Gmail)",
+      "method": "email",
+      "schedule": "20 * * * *",
       "status": "active",
       "reliability": "high",
       "tier": null,
-      "terms_note": "Files dropped in the private Storage bucket inbox/.",
-      "config": {},
+      "terms_note": "Our own mailbox, read-only over IMAP (Gmail app password in Railway, set by Eric). Never sends, deletes, labels or marks read. Follows links only on the rule's allowlisted patterns. Raw layer only; purchased contact lists are never auto-published.",
+      "config": {
+        "lookback_days": 30,
+        "rules": [
+          {
+            "name": "utah-data-request",
+            "query": "from:helpdesk.utah.gov subject:(Utah Data Request)",
+            "links": [
+              "^https://secure\\.utah\\.gov/datarequest/docs/[A-Za-z0-9_/.-]+\\.zip$"
+            ]
+          },
+          {
+            "name": "records-response",
+            "query": "{from:americanfork.gov from:vineyardutah.gov from:lehi-ut.gov from:saratogasprings-ut.gov from:eaglemountain.gov from:utahcounty.gov from:justfoia.com from:cityofjeff.net from:sellersburg.org from:cityofcharlestown.com from:clarkcounty.in.gov} has:attachment"
+          },
+          {
+            "name": "labeled",
+            "query": "label:inbox-import"
+          }
+        ]
+      },
       "jurisdictions": []
     },
     {
