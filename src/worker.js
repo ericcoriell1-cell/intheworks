@@ -104,8 +104,8 @@ async function handleRequest(request, env) {
 }
 
 // True on Workers Builds preview URLs (and the workers.dev address), never on the live domains.
-export function isPreview(url) {
-  return url.hostname.toLowerCase().endsWith('.workers.dev');
+export function isPreview(url, env = {}) {
+  return env.PREVIEW === '1' || url.hostname.toLowerCase().endsWith('.workers.dev');
 }
 
 // Preview responses: noindex everywhere, plus a small fixed bar on HTML pages.
@@ -146,7 +146,7 @@ function zonedRoute(request, env, url) {
       return res;
     });
   }
-  if (zhost && env.ZONED_REDIRECT === '1' && !isPreview(url) && (url.pathname === '/zoned' || url.pathname.startsWith('/zoned/'))) {
+  if (zhost && env.ZONED_REDIRECT === '1' && !isPreview(url, env) && (url.pathname === '/zoned' || url.pathname.startsWith('/zoned/'))) {
     return Response.redirect(`https://${zhost}${url.pathname.slice('/zoned'.length) || '/'}${url.search}`, 301);
   }
   return null;
@@ -166,7 +166,7 @@ export function movedPage(url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (!isPreview(url)) return route(request, env, url);
+    if (!isPreview(url, env)) return route(request, env, url);
     if (url.pathname === '/robots.txt') {
       return new Response('User-agent: *\nDisallow: /\n', { headers: { 'Content-Type': 'text/plain', 'X-Robots-Tag': 'noindex' } });
     }
