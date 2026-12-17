@@ -11,9 +11,8 @@
     "not_found_handling": "404-page",
     "run_worker_first": true
   },
-  // No database_id: wrangler creates the D1 database on first deploy and links it.
   "d1_databases": [
-    { "binding": "DB", "database_name": "intheworks" }
+    { "binding": "DB", "database_name": "intheworks", "database_id": "26bc27dc-94af-4ce8-bdfd-457d5367766e" }
   ],
   "vars": {
     // Zoned's canonical host. Requests to it are served from public/zoned/.
@@ -33,5 +32,20 @@
   },
   // Branch pushes get their own preview URL (<branch>-intheworks.<account>.workers.dev).
   "preview_urls": true,
+  // Settings for branch previews (Workers Builds runs `npx wrangler preview` on non-main branches).
+  // Previews do not inherit bindings or vars from above. No D1 binding on purpose: previews never
+  // touch the live database. Supabase points at the staging project.
+  "previews": {
+    "vars": {
+      "PREVIEW": "1",
+      "ZONED_HOST": "zoned.intheworksnews.com",
+      "ZONED_ALIASES": "",
+      "ZONED_REDIRECT": "0",
+      "SUPABASE_URL": "https://koxordlfqmcpobtlnmdq.supabase.co",
+      "SUPABASE_KEY": "sb_publishable_7ECo55Yw3ECDOZuKSpbuwQ_w2ld5tA5",
+      "STAGING_SUPABASE_URL": "https://koxordlfqmcpobtlnmdq.supabase.co",
+      "STAGING_SUPABASE_KEY": "sb_publishable_7ECo55Yw3ECDOZuKSpbuwQ_w2ld5tA5"
+    }
+  },
   "observability": { "enabled": true }
 }
