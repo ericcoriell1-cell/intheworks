@@ -90,7 +90,7 @@ def locations_menu(page_links=None):
                          f'<span class="soon">· {loc["when"]}</span><small>{loc["towns"]}</small></a>')
     items.append('<hr><a href="/locations/">All locations</a>')
     items.append('<a href="/request/">Bring In the Works to your city</a>')
-    label, cls = ("Menu", "menu mob") if page_links else ("Locations", "menu loc")
+    label, cls = ("Menu", "menu mob") if page_links else ("Locations", "menu menu-loc")
     return (f'<details class="{cls}"><summary>{label}' + CHEVRON + '</summary>'
             '<div class="drop">' + "".join(items) + '</div></details>')
 

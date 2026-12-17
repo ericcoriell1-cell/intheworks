@@ -452,4 +452,4 @@ nav a.zn:hover{background:#000;color:#F6C460}
 .inview{font-size:13px;color:var(--muted);margin:0 0 8px}.inview:empty{display:none}
 /* Phone menu: page links + locations in one dropdown (the inline links are hidden there) */
 .menu.mob{display:none}
-@media(max-width:760px){nav .menu.loc{display:none}nav .menu.mob{display:block}.menu .drop{position:fixed;left:12px;right:12px;top:58px;min-width:0;max-height:calc(100vh - 80px);overflow-y:auto}}
+@media(max-width:760px){nav .menu-loc{display:none}nav .menu.mob{display:block}.menu .drop{position:fixed;left:12px;right:12px;top:58px;min-width:0;max-height:calc(100vh - 80px);overflow-y:auto}}
