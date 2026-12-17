@@ -477,7 +477,8 @@ class Registry:
         self.sites.append({"id": sid, "state": item.get("state"), "county": item.get("county"),
                            "precision": precision,
                            "anchor_pt": item.get("point"),
-                           "parcels": [{"parcel_no": x, "first_seen": d} for x in item.get("parcels") or []]})
+                           "parcels": [{"parcel_no": x, "first_seen": d} for x in item.get("parcels") or []],
+                           "note": None})
         self.log("site_created", site=sid)
         return sid
 
