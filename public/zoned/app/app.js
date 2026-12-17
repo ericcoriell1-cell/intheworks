@@ -8,11 +8,15 @@
  * ?demo=brief|pro|team runs on public sample data with no sign-in, for previews and tests.
  */
 (() => {
+  // Preview URLs (*.workers.dev) use the staging Supabase project, so tests never touch live accounts.
+  const STAGING = location.hostname.endsWith('.workers.dev');
   const CFG = {
-    url: 'https://gluxciaitkjmewlcogli.supabase.co',
-    key: 'sb_publishable_XzSKzNFHN-WvdZBO3vVxpw_e-RL6bv5',   // public key: the database decides access
+    url: STAGING ? 'https://koxordlfqmcpobtlnmdq.supabase.co' : 'https://gluxciaitkjmewlcogli.supabase.co',
+    key: STAGING ? 'sb_publishable_7ECo55Yw3ECDOZuKSpbuwQ_w2ld5tA5'        // public keys: the database decides access
+                 : 'sb_publishable_XzSKzNFHN-WvdZBO3vVxpw_e-RL6bv5',
     oauth: { google: false, azure: false },                  // flip on once the providers are set up in Supabase
-    site: 'https://zoned.intheworksnews.com',
+    site: STAGING ? location.origin + '/zoned' : 'https://zoned.intheworksnews.com',   // Zoned pages
+    api: STAGING ? location.origin : 'https://zoned.intheworksnews.com',              // /api/* routes
   };
   const PLAN = { brief: 'Brief', pro: 'Pro', team: 'Team' };
   const STATUS = { review: 'In review', approved: 'Approved', building: 'Building', done: 'Done' };
@@ -480,7 +484,7 @@
 
   async function calendar(rotate) {
     const token = await rpc('portal_calendar_token', { p_account: S.acct.account_id, p_rotate: rotate });
-    const https = `${CFG.site}/api/zoned/calendar/${token}.ics`, webcal = https.replace(/^https:/, 'webcal:');
+    const https = `${CFG.api}/api/zoned/calendar/${token}.ics`, webcal = https.replace(/^https:/, 'webcal:');
     const name = encodeURIComponent('Zoned: projects I follow');
     $('#cal').innerHTML = `<div class="filters">
       <a class="ghost" style="display:inline-flex;align-items:center" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent(webcal)}">Google</a>

@@ -132,6 +132,23 @@ Weekly with the issue: run the events scraper, import events, update meetings + 
     python3 tools/geo.py          # after adding sites: tag Census geography
     npx wrangler dev              # optional local preview with a local database
 
+## Staging: check before it goes live (agreed with Eric, 2026-12-16)
+Merging to `main` deploys straight to intheworksnews.com and zoned.intheworksnews.com, so nothing
+merges unchecked.
+
+- **Site preview.** Every pushed branch gets a Workers Builds preview URL,
+  `<branch>-intheworks.<account>.workers.dev` (the commit's "Workers Builds: intheworks" check links
+  the build). Preview hosts show a "Preview" bar, send noindex, serve `/zoned/` in place, never write
+  to the live D1 database, and point the Zoned portal and calendar feed at the staging database.
+- **Database.** Supabase staging project `koxordlfqmcpobtlnmdq` (intheworks-staging, free; pauses
+  after a week idle, restore it from the dashboard or the Supabase connector). Live project is
+  `gluxciaitkjmewlcogli`. A new migration goes: CI on a throwaway PostGIS database (pipeline tests)
+  -> staging (same name, via the Supabase connector) -> live only after Eric's OK at merge time.
+- **Scrapers.** No Railway staging. To test a collector change, run it once locally or as a one-off
+  Railway run with `DATABASE_URL` pointed at staging.
+- **Rule for every agent:** before merging, share the preview link (and the staging migration result
+  if the change touches the database) with Eric, and merge only after he says it looks good.
+
 ## Roadmap (agreed with Eric, Dec 2026)
 1. **Done:** brand home, Locations, /lehi, issue archive, request-your-city, Have your say (meetings).
 2. **Phase 2 (moved up to Dec 2026):** project tracker pages + interactive development map per corridor
