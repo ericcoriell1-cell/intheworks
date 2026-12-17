@@ -7,3 +7,4 @@ pillow==13.0.0
 icalendar==7.3.3
 recurring-ical-events==3.10.3
 psycopg[binary]==3.3.10
+openpyxl==3.1.5

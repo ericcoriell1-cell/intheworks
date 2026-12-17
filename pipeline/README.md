@@ -44,12 +44,29 @@ pooler). Cron times are UTC; `0 12 * * 1` is Monday 5 AM Mountain.
 
 | Service | Config | Runs |
 | --- | --- | --- |
-| ut-notices | `railway/ut-notices.json` | Utah PMN, Mondays 5 AM MT |
-| tx-state | `railway/tx-state.json` | Texas statewide layer (TDLR TABS, sales tax permits, TABC applications), Mondays 5 AM MT, ~10 min |
+| ut-notices | `railway/ut-notices.json` | Utah PMN, daily 4 AM and 1 PM MT |
+| tx-state | `railway/tx-state.json` | Texas statewide layer (TDLR TABS, sales tax permits, TABC applications), daily 4 AM MT, ~10 min |
+| inbox | `railway/inbox.json` | newsletter Gmail, hourly at :20 (records responses, paid data deliveries) |
 | health | `railway/health.json` | daily 8 AM MT; fails (and Railway emails) if a source needs a look |
 
 More services are added as each collector is ported (ut-events, ut-permits, in-docs, in-events,
-in-sales, inbox-import, match).
+in-sales, match).
+
+## Inbox import (`inbox`)
+
+Reads the newsletter Gmail over IMAP, **read-only** (messages stay unread, nothing is ever sent or
+deleted). Rules live in `config/sources.json` under `inbox.config.rules`: each is a Gmail search
+plus an allowlist of link patterns to download (for example `secure.utah.gov/datarequest/docs/*.zip`,
+which only Railway can reach). For each matching message it saves the message text and every
+attachment or allowlisted download (zips are unpacked) into the raw layer: CSV/XLSX rows go to
+`raw.filings` (or `raw.permits` when the columns look like permits), other files become documents
+with their text. Each row keeps the file name, its sha256 and the Gmail message id. Nothing here is
+published; purchased lists stay raw until a person decides how to use them.
+
+To hand-pick a message, put the Gmail label `inbox-import` on it.
+
+Variables (set by the account owner in Railway, never committed): `GMAIL_USER` and
+`GMAIL_APP_PASSWORD` (a Google app password; needs 2-Step Verification on the account).
 
 ## Database roles
 
