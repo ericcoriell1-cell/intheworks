@@ -477,7 +477,8 @@ class Registry:
         self.sites.append({"id": sid, "state": item.get("state"), "county": item.get("county"),
                            "precision": precision,
                            "anchor_pt": item.get("point"),
-                           "parcels": [{"parcel_no": x, "first_seen": d} for x in item.get("parcels") or []]})
+                           "parcels": [{"parcel_no": x, "first_seen": d} for x in item.get("parcels") or []],
+                           "note": None})
         self.log("site_created", site=sid)
         return sid
 
@@ -672,7 +673,7 @@ def main(argv=None):
                 r.add_ref(p["id"], item["source"], item.get("date"))
         x["status"] = f"resolved:{a.action}"
         x["resolved"] = today()
-        r.log("review_resolved", review=x["id"], action=a.action, project=a.project or x.get("project"))
+        r.log("review_resolved", review=x["id"], resolution=a.action, project=a.project or x.get("project"))
     elif a.cmd == "merge":
         r.merge(a.keep, a.drop, a.note)
     elif a.cmd == "correct":

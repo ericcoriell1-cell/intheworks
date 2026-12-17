@@ -7,8 +7,89 @@ X-WR-CALNAME:In the Works North Utah County
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:pm-P-F7QE2VWX-2026-11-18-review@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Dunbric Development: planning commission review
+LOCATION:American Fork Planning Commission
+DESCRIPTION:Staff review committee recommendation Nov 2\; went to the plan
+ ning commission Nov 18. Project: Dunbric Development https://intheworksne
+ ws.com/lehi/projects/dunbric-development/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/dunbric-development/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-8NJG8WBA-2026-11-18-hearing@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:NBFF and JANFRAN Properties rezone: planning commission hearing
+LOCATION:American Fork Planning Commission
+DESCRIPTION:Planning commission hearing held Nov 18. A zoning ordinance wa
+ s on the city council's Dec 8 agenda. Project: NBFF and JANFRAN Propertie
+ s rezone https://intheworksnews.com/lehi/projects/nbff-and-janfran-proper
+ ties-rezone/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/nbff-and-janfran-properties-r
+ ezone/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-Y1AAZF01-2026-11-23-review@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Mitchell Meadows Plat D: staff review committee
+LOCATION:American Fork Development Review Committee
+DESCRIPTION:Preliminary plan went to the staff review committee Nov 23. Pr
+ oject: Mitchell Meadows Plat D https://intheworksnews.com/lehi/projects/m
+ itchell-meadows-plat-d/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/mitchell-meadows-plat-d/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-SFNNK0CQ-2026-11-23-review@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Timpview Logistics Center: final plat at staff review committee
+LOCATION:American Fork Development Review Committee
+DESCRIPTION:City council hearing Nov 10 on the right-of-way. Final plat we
+ nt to the staff review committee Nov 23. Project: Timpview Logistics Cent
+ er https://intheworksnews.com/lehi/projects/timpview-logistics-center/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/timpview-logistics-center/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-VNKAZ7BW-2026-12-02-hearing@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Payne Properties zone change: planning commission hearing
+LOCATION:American Fork Planning Commission
+DESCRIPTION:Planning commission hearing held Dec 2\, where it made a recom
+ mendation. The city council decides. Project: Payne Properties zone chang
+ e https://intheworksnews.com/lehi/projects/payne-properties-zone-change/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/payne-properties-zone-change/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-9HHBS6E7-2026-12-07-review@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:North Pointe Business Park Building C: staff review committee
+LOCATION:American Fork Development Review Committee
+DESCRIPTION:Amended plat went to the staff review committee Dec 7. Project
+ : North Pointe Business Park Building C https://intheworksnews.com/lehi/p
+ rojects/north-pointe-business-park-building-c/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/north-pointe-business-park-bu
+ ilding-c/
+END:VEVENT
+BEGIN:VEVENT
 UID:pm-P-KDNXJ302-2026-12-08-agenda@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:2300 West widening: funding agreements on the city council agenda
@@ -21,8 +102,35 @@ CATEGORIES:Project milestones
 URL:https://intheworksnews.com/lehi/projects/2300-west-widening/
 END:VEVENT
 BEGIN:VEVENT
+UID:pm-P-3ESE17FZ-2026-12-08-agenda@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:620 South Annexation: on the city council agenda
+LOCATION:American Fork City Council
+DESCRIPTION:Annexation ordinance was on the city council's Dec 8 agenda. P
+ roject: 620 South Annexation https://intheworksnews.com/lehi/projects/620
+ -south-annexation/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/620-south-annexation/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-VRZBN1YT-2026-12-08-agenda@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Harbor Road Annexation Plat E No. 2: on the city council agenda
+LOCATION:American Fork City Council
+DESCRIPTION:City council took up the petition Dec 8. Project: Harbor Road 
+ Annexation Plat E No. 2 https://intheworksnews.com/lehi/projects/harbor-r
+ oad-annexation-plat-e-no-2/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/harbor-road-annexation-plat-e
+ -no-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:pm-P-ERKGEHE6-2026-12-08-vote@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Holiday gas station and car wash\, Wildflower: city council consid
@@ -36,8 +144,36 @@ CATEGORIES:Project milestones
 URL:https://intheworksnews.com/lehi/projects/holiday-wildflower/
 END:VEVENT
 BEGIN:VEVENT
+UID:pm-P-4H1Z414P-2026-12-08-agenda@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Julie Clark Annexation No. 2: on the city council agenda
+LOCATION:American Fork City Council
+DESCRIPTION:City council took up the petition Dec 8. Project: Julie Clark 
+ Annexation No. 2 https://intheworksnews.com/lehi/projects/julie-clark-ann
+ exation-no-2/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/julie-clark-annexation-no-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-8NJG8WBA-2026-12-08-agenda@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:NBFF and JANFRAN Properties rezone: on the city council agenda
+LOCATION:American Fork City Council
+DESCRIPTION:Planning commission hearing held Nov 18. A zoning ordinance wa
+ s on the city council's Dec 8 agenda. Project: NBFF and JANFRAN Propertie
+ s rezone https://intheworksnews.com/lehi/projects/nbff-and-janfran-proper
+ ties-rezone/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/nbff-and-janfran-properties-r
+ ezone/
+END:VEVENT
+BEGIN:VEVENT
 UID:pm-P-R45PENGR-2026-12-08-hearing@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Saratoga Springs Fire Station 3: hearing on borrowing up to $25 mi
@@ -50,7 +186,7 @@ URL:https://intheworksnews.com/lehi/projects/ss-fire-station-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-B64MKK6B-2026-12-10-hearing@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Accessory apartments in Hidden Canyon: planning commission hearing
@@ -63,7 +199,7 @@ URL:https://intheworksnews.com/lehi/projects/hidden-canyon-adus/
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-P3WEZ04N-2026-12-10-review@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:School district support services building: planning commission rev
@@ -78,7 +214,7 @@ URL:https://intheworksnews.com/lehi/projects/lake-mountain-support-service
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-QFS0RSQJ-2026-12-10-review@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Tesla Superchargers by Home Depot: planning commission review
@@ -91,7 +227,7 @@ URL:https://intheworksnews.com/lehi/projects/tesla-supercharger-west-lake/
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-T17G2GH1-2026-12-10-hearing@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:West Lake Market shopping center: planning commission hearing
@@ -104,7 +240,7 @@ URL:https://intheworksnews.com/lehi/projects/west-lake-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2026-12-15-eagle-mountain-city-council@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261215T230000Z
 DTEND:20261216T040000Z
 SUMMARY:Eagle Mountain City Council
@@ -121,7 +257,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130251.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8344480b1582e298@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261215T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -133,7 +269,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-11199e3f7ac4f5fa@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261216T160000Z
 DTEND:20261216T220000Z
 SUMMARY:American Red Cross Blood Drive
@@ -144,8 +280,21 @@ CATEGORIES:Community events
 URL:https://eaglemountain.gov/events/american-red-cross-blood-drive/
 END:VEVENT
 BEGIN:VEVENT
+UID:m-2026-12-16-utah-county-county-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20261216T210000Z
+DTEND:20261216T230000Z
+SUMMARY:Utah County County Commission
+LOCATION:Utah County Administration Building\, Room 1400\, 100 E. Center S
+ t.\, Provo\, UT
+DESCRIPTION:2 PM. Agenda: https://www.utah.gov/pmn/sitemap/notice/1131355.
+ html How to comment: https://intheworksnews.com/lehi/meetings/
+CATEGORIES:Public meetings
+URL:https://www.utah.gov/pmn/sitemap/notice/1131355.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-58562d6d66cad04d@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261216T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -156,8 +305,20 @@ CATEGORIES:Community events
 URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
+UID:m-2026-12-16-american-fork-planning-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20261217T013000Z
+DTEND:20261217T033000Z
+SUMMARY:American Fork Planning Commission
+LOCATION:American Fork City Hall\, 31 N. Church St.\, American Fork\, UT
+DESCRIPTION:6:30 PM. Agenda: https://www.utah.gov/pmn/sitemap/notice/11308
+ 27.html How to comment: https://intheworksnews.com/lehi/meetings/
+CATEGORIES:Public meetings
+URL:https://www.utah.gov/pmn/sitemap/notice/1130827.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-e18040fa1fb9cb95@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261217T023000Z
 DTEND:20261217T030000Z
 SUMMARY:Celebrate in Saratoga - Letters to Santa Due
@@ -169,7 +330,7 @@ URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6736
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6be9d987b7607ba6@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261217T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -181,7 +342,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-50448d97b4668152@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Bag the Leaf
@@ -194,7 +355,7 @@ URL:https://eaglemountain.gov/events/bag-the-leaf/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1ac470d83f230d33@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261218T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -206,7 +367,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ce75f5f717586a61@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261219T160000Z
 SUMMARY:Breakfast with Santa
 LOCATION:Thanksgiving Point (Other)
@@ -217,7 +378,7 @@ URL:https://thanksgivingpoint.org/events/breakfast-with-santa/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-60588c30cc5f192e@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261219T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -229,7 +390,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-20880410cf3d5a30@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261221T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -241,7 +402,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-eb646ef1a9ae52fa@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261222T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -253,7 +414,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7db1712c0b437ede@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261223T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -265,7 +426,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3cc2c0de0ba02dcd@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261223T230000Z
 SUMMARY:Toy Closet Closes
 LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
@@ -277,7 +438,7 @@ URL:https://eaglemountain.gov/events/toy-closet-closes-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-be1c269abe6f982f@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261224T003000Z
 DTEND:20261227T030000Z
 SUMMARY:Library Closed
@@ -290,7 +451,7 @@ URL:https://eaglemountain.gov/events/library-closed-24/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-67aaa708dbcee692@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261226
 SUMMARY:City Offices Closed
@@ -300,7 +461,7 @@ URL:https://eaglemountain.gov/events/city-offices-closed/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a258b650107a15ed@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261224T200000Z
 DTEND:20261225T010000Z
 SUMMARY:City Offices Closed at 1 PM
@@ -312,7 +473,7 @@ URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6803
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-fb10a48cd6a92d25@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261225T140000Z
 DTEND:20261226T010000Z
 SUMMARY:City Offices Closed
@@ -324,7 +485,7 @@ URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6701
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-13bcc955c2199306@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261226T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -336,7 +497,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7e154f493fd8b00c@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261228T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -348,7 +509,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7995b6141e0355e8@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261229T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -360,7 +521,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-aaf5d556db0c44e4@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261230T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -372,7 +533,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b55da702e8f5ee69@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Luminaria New Year's Eve Celebration
@@ -385,7 +546,7 @@ URL:https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebrati
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b741892fa38f1992@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Noon Year's Eve
@@ -399,7 +560,7 @@ URL:https://thanksgivingpoint.org/events/noon-years-eve/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-57397fee8fb6752c@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261231T183000Z
 DTEND:20261231T193000Z
 SUMMARY:Noon Year’s Eve
@@ -413,7 +574,7 @@ URL:https://eaglemountain.gov/events/noon-years-eve-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ac4c96f1dde691d2@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261231T220000Z
 DTEND:20270101T010000Z
 SUMMARY:City Offices Closed at 3 PM
@@ -425,7 +586,7 @@ URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6804
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-776029fc847c95f1@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20261231T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -437,7 +598,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b09945a003f4086e@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270101T003000Z
 SUMMARY:Library Closes Early
 LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
@@ -448,7 +609,7 @@ URL:https://eaglemountain.gov/events/library-closes-early-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-88c32ec0fd310576@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Luminaria New Year's Eve Celebration
@@ -461,7 +622,7 @@ URL:https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebrati
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-15792b0e10abff01@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270101T140000Z
 DTEND:20270102T010000Z
 SUMMARY:City Offices Closed
@@ -474,7 +635,7 @@ URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6702
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-52b4a5c55445b5f6@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270101T150000Z
 DTEND:20270101T160000Z
 SUMMARY:City Office Closure
@@ -485,7 +646,7 @@ URL:https://eaglemountain.gov/events/city-office-closure/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-142539b077e4d6dd@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270101T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -497,7 +658,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-51b8d5fa1aca1c09@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270102T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -509,7 +670,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e65f647ed93fdf87@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270103T010000Z
 DTEND:20270103T030000Z
 SUMMARY:Thir-Tea Celebration
@@ -522,7 +683,7 @@ URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7238
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-05-eagle-mountain-city-council@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270105T230000Z
 DTEND:20270106T040000Z
 SUMMARY:Eagle Mountain City Council
@@ -534,7 +695,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-05-saratoga-springs-city-council@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270106T010000Z
 DTEND:20270106T030000Z
 SUMMARY:Saratoga Springs City Council
@@ -545,8 +706,42 @@ DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/lehi/meetings
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:m-2027-01-06-utah-county-county-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270106T210000Z
+DTEND:20270106T230000Z
+SUMMARY:Utah County County Commission
+LOCATION:Utah County Administration Building\, Room 1400\, 100 E. Center S
+ t.\, Provo\, UT
+DESCRIPTION:2 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-06-american-fork-planning-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270107T013000Z
+DTEND:20270107T033000Z
+SUMMARY:American Fork Planning Commission
+LOCATION:American Fork City Hall\, 31 N. Church St.\, American Fork\, UT
+DESCRIPTION:6:30 PM. How to comment: https://intheworksnews.com/lehi/meeti
+ ngs/ Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-06-vineyard-planning-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270107T020000Z
+DTEND:20270107T040000Z
+SUMMARY:Vineyard Planning Commission
+LOCATION:Vineyard City Hall\, 125 S. Main St.\, Vineyard\, UT
+DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-12-eagle-mountain-planning-commission@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270113T003000Z
 DTEND:20270113T033000Z
 SUMMARY:Eagle Mountain Planning Commission
@@ -558,8 +753,30 @@ DESCRIPTION:5:30 PM · hearings 6:30 PM. How to comment: https://inthework
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:m-2027-01-12-vineyard-city-council@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270113T010000Z
+DTEND:20270113T030000Z
+SUMMARY:Vineyard City Council
+LOCATION:Vineyard City Hall\, 125 S. Main St.\, Vineyard\, UT
+DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-12-american-fork-city-council@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270113T020000Z
+DTEND:20270113T040000Z
+SUMMARY:American Fork City Council
+LOCATION:American Fork City Hall\, 31 N. Church St.\, American Fork\, UT
+DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-12-lehi-city-council@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T040000Z
 SUMMARY:Lehi City Council
@@ -570,7 +787,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-14-saratoga-springs-planning-commission@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270115T010000Z
 DTEND:20270115T030000Z
 SUMMARY:Saratoga Springs Planning Commission
@@ -582,7 +799,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-14-lehi-planning-commission@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270115T020000Z
 DTEND:20270115T040000Z
 SUMMARY:Lehi Planning Commission
@@ -593,7 +810,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-fb111644a05a4547@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270118T140000Z
 DTEND:20270119T010000Z
 SUMMARY:City Offices Closed
@@ -606,7 +823,7 @@ URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7209
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-19-eagle-mountain-city-council@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270119T230000Z
 DTEND:20270120T040000Z
 SUMMARY:Eagle Mountain City Council
@@ -617,8 +834,20 @@ DESCRIPTION:4 PM work session · 7 PM meeting. How to comment: https://int
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:m-2027-01-19-utah-county-planning-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270120T003000Z
+DTEND:20270120T023000Z
+SUMMARY:Utah County Planning Commission
+LOCATION:Utah County Administration Building\, Room 1400\, 100 E. Center S
+ t.\, Provo\, UT
+DESCRIPTION:5:30 PM. How to comment: https://intheworksnews.com/lehi/meeti
+ ngs/ Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-19-saratoga-springs-city-council@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270120T010000Z
 DTEND:20270120T030000Z
 SUMMARY:Saratoga Springs City Council
@@ -629,8 +858,31 @@ DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/lehi/meetings
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:m-2027-01-20-utah-county-county-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270120T210000Z
+DTEND:20270120T230000Z
+SUMMARY:Utah County County Commission
+LOCATION:Utah County Administration Building\, Room 1400\, 100 E. Center S
+ t.\, Provo\, UT
+DESCRIPTION:2 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-20-american-fork-planning-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270121T013000Z
+DTEND:20270121T033000Z
+SUMMARY:American Fork Planning Commission
+LOCATION:American Fork City Hall\, 31 N. Church St.\, American Fork\, UT
+DESCRIPTION:6:30 PM. How to comment: https://intheworksnews.com/lehi/meeti
+ ngs/ Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-f8c47e23d899b2ac@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270122T020000Z
 DTEND:20270122T040000Z
 SUMMARY:Miss Saratoga Springs - Mandatory Parent Meeting
@@ -643,7 +895,7 @@ URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7241
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-26-eagle-mountain-planning-commission@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270127T003000Z
 DTEND:20270127T033000Z
 SUMMARY:Eagle Mountain Planning Commission
@@ -655,8 +907,30 @@ DESCRIPTION:5:30 PM · hearings 6:30 PM. How to comment: https://inthework
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:m-2027-01-26-vineyard-city-council@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270127T010000Z
+DTEND:20270127T030000Z
+SUMMARY:Vineyard City Council
+LOCATION:Vineyard City Hall\, 125 S. Main St.\, Vineyard\, UT
+DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:m-2027-01-26-american-fork-city-council@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270127T020000Z
+DTEND:20270127T040000Z
+SUMMARY:American Fork City Council
+LOCATION:American Fork City Hall\, 31 N. Church St.\, American Fork\, UT
+DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/lehi/meetings
+ / Date follows the regular schedule\; confirm when the agenda posts.
+CATEGORIES:Public meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-26-lehi-city-council@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270127T020000Z
 DTEND:20270127T040000Z
 SUMMARY:Lehi City Council
@@ -667,7 +941,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-28-saratoga-springs-planning-commission@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270129T010000Z
 DTEND:20270129T030000Z
 SUMMARY:Saratoga Springs Planning Commission
@@ -679,7 +953,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-28-lehi-planning-commission@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270129T020000Z
 DTEND:20270129T040000Z
 SUMMARY:Lehi Planning Commission
@@ -690,7 +964,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3b2728b97d6eb3da@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270206T000000Z
 DTEND:20270206T020000Z
 SUMMARY:Senior Social - We love Our Seniors
@@ -704,7 +978,7 @@ URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7239
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f895aab1a22a26ab@intheworksnews.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART:20270207T020000Z
 DTEND:20270207T043000Z
 SUMMARY:Youth Council Sweethearts Dance

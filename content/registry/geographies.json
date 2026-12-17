@@ -1,5 +1,5 @@
 {
- "source": "Census TIGERweb Current (tigerWMS_Current); county-CBSA from Census delineation file list1_2023",
+ "source": "Census TIGERweb Current (tigerWMS_Current)",
  "geographies": {
   "cbsa:10100": {
    "type": "cbsa",
@@ -25665,6 +25665,13 @@
    "county": "49049",
    "functional": false
   },
+  "cousub:4904992709": {
+   "type": "cousub",
+   "geoid": "4904992709",
+   "name": "Provo-Orem CCD",
+   "county": "49049",
+   "functional": false
+  },
   "csa:101": {
    "type": "csa",
    "geoid": "101",
@@ -26585,6 +26592,15 @@
    "geoid": "566",
    "name": "Youngstown-Warren-Salem, OH CSA"
   },
+  "place:4901310": {
+   "type": "place",
+   "geoid": "4901310",
+   "name": "American Fork city",
+   "state": "49",
+   "counties": [
+    "49049"
+   ]
+  },
   "place:4920810": {
    "type": "place",
    "geoid": "4920810",
@@ -26607,6 +26623,15 @@
    "type": "place",
    "geoid": "4967825",
    "name": "Saratoga Springs city",
+   "state": "49",
+   "counties": [
+    "49049"
+   ]
+  },
+  "place:4980420": {
+   "type": "place",
+   "geoid": "4980420",
+   "name": "Vineyard town",
    "state": "49",
    "counties": [
     "49049"

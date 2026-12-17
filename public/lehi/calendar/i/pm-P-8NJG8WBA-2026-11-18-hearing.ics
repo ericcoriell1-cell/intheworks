@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-8NJG8WBA-2026-11-18-hearing@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:NBFF and JANFRAN Properties rezone: planning commission hearing
+LOCATION:American Fork Planning Commission
+DESCRIPTION:Planning commission hearing held Nov 18. A zoning ordinance wa
+ s on the city council's Dec 8 agenda. Project: NBFF and JANFRAN Propertie
+ s rezone https://intheworksnews.com/lehi/projects/nbff-and-janfran-proper
+ ties-rezone/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/lehi/projects/nbff-and-janfran-properties-r
+ ezone/
+END:VEVENT
+END:VCALENDAR

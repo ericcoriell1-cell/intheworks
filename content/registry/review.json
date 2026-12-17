@@ -1,3 +1,632 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "R-JCD3ZDPD",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-VNKAZ7BW",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1124635",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1124635.html",
+     "label": "AF Planning Commission, Dec 2, 2026"
+    },
+    "name": "Payne Properties zone change",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [],
+    "point": [
+     -111.8023,
+     40.3761
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.8023,
+      40.3761
+     ]
+    },
+    "date": "2026-12-02",
+    "type": "Zoning",
+    "status": "review",
+    "summary": "A request to rezone about a quarter acre of vacant lots near Jencks Avenue from single-family residential (R4-7500) to commercial (CC-2).",
+    "address": "About 20 S. Jencks Ave.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-M3C7961H",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-8NJG8WBA",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1121057",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1121057.html",
+     "label": "AF Planning Commission, Nov 18, 2026"
+    },
+    "name": "NBFF and JANFRAN Properties rezone",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [],
+    "point": [
+     -111.8047,
+     40.3586
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.8047,
+      40.3586
+     ]
+    },
+    "date": "2026-11-18",
+    "type": "Housing",
+    "status": "review",
+    "summary": "A request to rezone 18.6 acres from large-lot residential (R1-12,000) to PR-3.0, a planned residential zone that allows a conservation subdivision, where homes are clustered to keep open space.",
+    "address": "About 1000 S. 200 W.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-XMCDPBGR",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-ZTHTESN1",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1117311",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1117311.html",
+     "label": "AF Planning Commission, Nov 4, 2026"
+    },
+    "name": "Silver Fox Office",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [],
+    "point": [
+     -111.8089,
+     40.3783
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.8089,
+      40.3783
+     ]
+    },
+    "date": "2026-11-04",
+    "type": "Office",
+    "status": "review",
+    "summary": "A commercial site plan for an office building on about 0.4 acre in the CC-2 commercial zone.",
+    "address": "52 N. 350 W.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-RQ23BNBJ",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-F7QE2VWX",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1119093",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1119093.html",
+     "label": "AF Development Review Committee, Nov 2, 2026"
+    },
+    "name": "Dunbric Development",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [
+     "02:037:0053"
+    ],
+    "point": [
+     -111.79915,
+     40.38057
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.79915,
+      40.38057
+     ]
+    },
+    "date": "2026-11-02",
+    "type": "Housing",
+    "status": "review",
+    "summary": "A site plan for 1.19 acres on Center Street in the R4-7500 residential zone.",
+    "address": "179 N. Center St.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-FFCRD32F",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-XYP9J820",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1121143",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1121143.html",
+     "label": "AF Development Review Committee, Nov 9, 2026"
+    },
+    "name": "Built Bar lab addition",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [
+     "57:077:0002"
+    ],
+    "point": [
+     -111.77967,
+     40.36042
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.77967,
+      40.36042
+     ]
+    },
+    "date": "2026-11-09",
+    "type": "Office and industrial",
+    "status": "review",
+    "summary": "A second addition to Built Bar's lab on a 4.24-acre site in the PI-1 planned industrial zone.",
+    "address": "713 S. Utah Valley Dr.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-DJHCXG53",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-SFNNK0CQ",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1125113",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1125113.html",
+     "label": "AF Development Review Committee, Nov 23, 2026"
+    },
+    "name": "Timpview Logistics Center",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [],
+    "point": [
+     -111.8002,
+     40.348
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.8002,
+      40.348
+     ]
+    },
+    "date": "2026-11-23",
+    "type": "Office and industrial",
+    "status": "review",
+    "summary": "A final plat for a 21.5-acre logistics center in the PI-1 planned industrial zone near 1500 South. The city council held a hearing Nov 10 on giving up part of a road right-of-way for the project.",
+    "address": "About 41 W. 1500 S.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-3PHNQ4FX",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-Y1AAZF01",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1125113#mitchell-meadows-d",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1125113#mitchell-meadows-d.html",
+     "label": "AF Development Review Committee, Nov 23, 2026"
+    },
+    "name": "Mitchell Meadows Plat D",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [],
+    "point": [
+     -111.8243,
+     40.393
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.8243,
+      40.393
+     ]
+    },
+    "date": "2026-11-23",
+    "type": "Housing",
+    "status": "review",
+    "summary": "A preliminary plan for a 5.5-acre subdivision in the R1-12,000 large-lot residential zone.",
+    "address": "About 840 N. 900 W.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-P1AAQF4X",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-9HHBS6E7",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1128323",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128323.html",
+     "label": "AF Development Review Committee, Dec 7, 2026"
+    },
+    "name": "North Pointe Business Park Building C",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [
+     "47:256:0003"
+    ],
+    "point": [
+     -111.77613,
+     40.35316
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.77613,
+      40.35316
+     ]
+    },
+    "date": "2026-12-07",
+    "type": "Business park",
+    "status": "review",
+    "summary": "An amended plat for Building C of North Pointe Business Park, a 5.06-acre lot in the PI-1 planned industrial zone.",
+    "address": "825 E. 1180 S.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-6MF50WGW",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-VRZBN1YT",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1129349#harbor-road-e2",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129349#harbor-road-e2.html",
+     "label": "AF City Council, Dec 8, 2026"
+    },
+    "name": "Harbor Road Annexation Plat E No. 2",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [],
+    "point": [
+     -111.8131,
+     40.3567
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.8131,
+      40.3567
+     ]
+    },
+    "date": "2026-12-08",
+    "type": "Annexation",
+    "status": "review",
+    "summary": "A petition to bring 62.7 acres of unincorporated land into American Fork along Harbor Road.",
+    "address": "About 1100 S. 500 W.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-PB900HFQ",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-4H1Z414P",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1129349#julie-clark-2",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129349#julie-clark-2.html",
+     "label": "AF City Council, Dec 8, 2026"
+    },
+    "name": "Julie Clark Annexation No. 2",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [],
+    "point": [
+     -111.8131,
+     40.3492
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.8131,
+      40.3492
+     ]
+    },
+    "date": "2026-12-08",
+    "type": "Annexation",
+    "status": "review",
+    "summary": "A petition to bring 22.9 acres of unincorporated land into American Fork.",
+    "address": "About 1500 S. 500 W.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-4DCZ2ER8",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-3ESE17FZ",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1129349#620-south",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129349#620-south.html",
+     "label": "AF City Council, Dec 8, 2026"
+    },
+    "name": "620 South Annexation",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [],
+    "point": [
+     -111.8187,
+     40.3657
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.8187,
+      40.3657
+     ]
+    },
+    "date": "2026-12-08",
+    "type": "Annexation",
+    "status": "review",
+    "summary": "An ordinance to annex 6.8 acres into American Fork with R1-12,000 large-lot residential zoning.",
+    "address": "About 700 W. 620 S.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-3HJ2J163",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-ECQ2MT7D",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1117967",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1117967.html",
+     "label": "AF City Council, Oct 27, 2026"
+    },
+    "name": "Christensen-Harbor Road Plat A Annexation",
+    "city": "American Fork",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [],
+    "point": [
+     -111.8019,
+     40.3623
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.8019,
+      40.3623
+     ]
+    },
+    "date": "2026-10-27",
+    "type": "Annexation",
+    "status": "review",
+    "summary": "A petition to bring 9.6 acres of unincorporated land into American Fork.",
+    "address": "About 800 S. 100 W.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-K1G6XGS0",
+   "created": "2026-12-16",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-ZBF8R29C",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1112263",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1112263.html",
+     "label": "Vineyard Planning Commission, Oct 7, 2026"
+    },
+    "name": "East Lake at Geneva Lot 6 building",
+    "city": "Vineyard",
+    "state": "UT",
+    "county": "Utah",
+    "application_no": null,
+    "parcels": [
+     "38:559:0004"
+    ],
+    "point": [
+     -111.74996,
+     40.3294
+    ],
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -111.74996,
+      40.3294
+     ]
+    },
+    "date": "2026-10-07",
+    "type": "Office and industrial",
+    "status": "approved",
+    "summary": "A 59,000-square-foot manufacturing, warehouse and office building in Vineyard's manufacturing zone. The site plan was approved in May 2025.",
+    "address": "151 E. 1750 N.",
+    "stage": ""
+   },
+   "resolved": "2026-12-16"
+  },
+  {
+   "id": "R-BXAHEYQN",
+   "created": "2026-12-16",
+   "status": "resolved:dismiss",
+   "kind": "jurisdiction_mismatch",
+   "reason": "source says American Fork; Census puts the point in Lehi city",
+   "rule": null,
+   "project": "P-Y1AAZF01",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "name": "Mitchell Meadows Plat D",
+    "city": "American Fork"
+   },
+   "resolved": "2026-12-17"
+  },
+  {
+   "id": "R-9TNK9V53",
+   "created": "2026-12-16",
+   "status": "resolved:dismiss",
+   "kind": "jurisdiction_mismatch",
+   "reason": "source says American Fork; Census puts the point in Lehi CCD (unincorporated)",
+   "rule": null,
+   "project": "P-VRZBN1YT",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "name": "Harbor Road Annexation Plat E No. 2",
+    "city": "American Fork"
+   },
+   "resolved": "2026-12-17"
+  },
+  {
+   "id": "R-MQTPSNP2",
+   "created": "2026-12-16",
+   "status": "resolved:dismiss",
+   "kind": "jurisdiction_mismatch",
+   "reason": "source says American Fork; Census puts the point in Lehi CCD (unincorporated)",
+   "rule": null,
+   "project": "P-4H1Z414P",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "name": "Julie Clark Annexation No. 2",
+    "city": "American Fork"
+   },
+   "resolved": "2026-12-17"
+  }
+ ]
 }

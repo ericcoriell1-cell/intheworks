@@ -136,9 +136,16 @@ def load(conn, content=CONTENT):
                             values (%s, %s, %s, %s, %s, %s, %s)""",
                          (a["alias"], a["kind"], a.get("corridor") or "", a["project"], a.get("created"), a.get("note"), i))
         for i, x in enumerate(data["review.json"]):
-            conn.execute("""insert into registry.review_queue (review_id, created, status, kind, data, ord)
-                            values (%s, %s, %s, %s, %s, %s)""",
-                         (x["id"], x.get("created"), x.get("status", "open"), x["kind"], J(x), i))
+            # registry.py writes "resolved:<action>" (attach / new / dismiss); the table keeps the
+            # plain state plus the action in resolution. data holds the item as written, so export
+            # still round-trips byte for byte.
+            st, _, action = (x.get("status") or "open").partition(":")
+            if st == "resolved" and action == "dismiss":
+                st = "dismissed"
+            conn.execute("""insert into registry.review_queue (review_id, created, status, kind, data, ord, resolution)
+                            values (%s, %s, %s, %s, %s, %s, %s)""",
+                         (x["id"], x.get("created"), st, x["kind"], J(x), i,
+                          J({"action": action, "on": x.get("resolved")}) if action else None))
         for i, o in enumerate(data["organizations.json"]):
             conn.execute("insert into registry.organizations (org_id, name, kind, data, ord) values (%s, %s, %s, %s, %s)",
                          (o["id"], o["name"], o.get("kind", "unknown"), J(o), i))
