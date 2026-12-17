@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06-vineyard-planning-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270107T020000Z
+DTEND:20270107T040000Z
+SUMMARY:Vineyard Planning Commission
+LOCATION:Vineyard City Hall\, 125 S. Main St.\, Vineyard\, UT
+DESCRIPTION:7 PM. Open to the public. Date follows the regular schedule\; 
+ confirm when the agenda posts. Meetings and how to comment: https://inthe
+ worksnews.com/north-utah-county/meetings/
+URL:https://intheworksnews.com/north-utah-county/meetings/
+END:VEVENT
+END:VCALENDAR

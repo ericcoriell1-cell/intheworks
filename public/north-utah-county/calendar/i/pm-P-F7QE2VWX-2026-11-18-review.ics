@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-F7QE2VWX-2026-11-18-review@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Dunbric Development: planning commission review
+LOCATION:American Fork Planning Commission
+DESCRIPTION:Staff review committee recommendation Nov 2\; went to the plan
+ ning commission Nov 18. Project: Dunbric Development https://intheworksne
+ ws.com/north-utah-county/projects/dunbric-development/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/dunbric-developm
+ ent/
+END:VEVENT
+END:VCALENDAR

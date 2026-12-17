@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:m-2027-01-19-eagle-mountain-city-council@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270119T230000Z
+DTEND:20270120T040000Z
+SUMMARY:Eagle Mountain City Council
+LOCATION:Eagle Mountain City Hall\, 1650 E. Stagecoach Run\, Eagle Mountai
+ n\, UT
+DESCRIPTION:4 PM work session · 7 PM meeting. How to comment: https://int
+ heworksnews.com/north-utah-county/meetings/
+CATEGORIES:Public meetings
+END:VEVENT
+END:VCALENDAR

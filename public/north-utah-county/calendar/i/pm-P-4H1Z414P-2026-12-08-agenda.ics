@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-4H1Z414P-2026-12-08-agenda@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Julie Clark Annexation No. 2: on the city council agenda
+LOCATION:American Fork City Council
+DESCRIPTION:City council took up the petition Dec 8. Project: Julie Clark 
+ Annexation No. 2 https://intheworksnews.com/north-utah-county/projects/ju
+ lie-clark-annexation-no-2/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/julie-clark-anne
+ xation-no-2/
+END:VEVENT
+END:VCALENDAR

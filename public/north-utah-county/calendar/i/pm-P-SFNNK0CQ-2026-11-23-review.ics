@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-SFNNK0CQ-2026-11-23-review@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Timpview Logistics Center: final plat at staff review committee
+LOCATION:American Fork Development Review Committee
+DESCRIPTION:City council hearing Nov 10 on the right-of-way. Final plat we
+ nt to the staff review committee Nov 23. Project: Timpview Logistics Cent
+ er https://intheworksnews.com/north-utah-county/projects/timpview-logisti
+ cs-center/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/timpview-logisti
+ cs-center/
+END:VEVENT
+END:VCALENDAR

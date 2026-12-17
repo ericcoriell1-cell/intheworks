@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-26-eagle-mountain-planning-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270127T003000Z
+DTEND:20270127T033000Z
+SUMMARY:Eagle Mountain Planning Commission
+LOCATION:Eagle Mountain City Hall\, 1650 E. Stagecoach Run\, Eagle Mountai
+ n\, UT
+DESCRIPTION:5:30 PM · hearings 6:30 PM. Open to the public. Date follows 
+ the regular schedule\; confirm when the agenda posts. Meetings and how to
+  comment: https://intheworksnews.com/north-utah-county/meetings/
+URL:https://intheworksnews.com/north-utah-county/meetings/
+END:VEVENT
+END:VCALENDAR

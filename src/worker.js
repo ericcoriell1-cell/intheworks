@@ -152,6 +152,17 @@ function zonedRoute(request, env, url) {
   return null;
 }
 
+// Free-site pages that moved to a new path (tools/paths.py). Every old URL, /lehi/map/ or
+// /lehi/projects/<name>/ and so on, 301s to the same page under the new path, keeping the query;
+// browsers keep the #fragment. Data URLs (/data/lehi/..., /api/calendar/lehi.ics) never moved.
+const MOVED = { lehi: 'north-utah-county' };
+
+export function movedPage(url) {
+  const m = url.pathname.match(/^\/([a-z0-9-]+)(\/.*)?$/);
+  if (!m || !MOVED[m[1]]) return null;
+  return `${url.origin}/${MOVED[m[1]]}${m[2] || '/'}${url.search}`;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -168,6 +179,8 @@ async function route(request, env, url) {
   {
     const z = await zonedRoute(request, env, url);
     if (z) return z;
+    const moved = movedPage(url);
+    if (moved) return Response.redirect(moved, 301);
     if (url.pathname === '/api/request') {
       if (request.method !== 'POST') return new Response('Method not allowed', { status: 405, headers: { Allow: 'POST' } });
       return handleRequest(request, env);

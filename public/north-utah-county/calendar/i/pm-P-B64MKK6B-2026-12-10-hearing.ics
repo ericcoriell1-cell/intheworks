@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-B64MKK6B-2026-12-10-hearing@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Accessory apartments in Hidden Canyon: planning commission hearing
+LOCATION:Lehi Planning Commission
+DESCRIPTION:Planning commission hearing held Dec 10. The city council deci
+ des. Project: Accessory apartments in Hidden Canyon https://intheworksnew
+ s.com/north-utah-county/projects/hidden-canyon-adus/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/hidden-canyon-ad
+ us/
+END:VEVENT
+END:VCALENDAR

@@ -46,6 +46,9 @@ SCHEMA_DOC = (
 )
 
 
+from paths import site_path  # noqa: E402  page path; data paths keep the slug
+
+
 def _slug(t):
     return re.sub(r"[^a-z0-9]+", "-", (t or "").lower()).strip("-")
 
@@ -75,7 +78,7 @@ def build_items(content: Path, slug, base_url, projects=None, today=None):
     tz = ZoneInfo(TZ.get(slug, "America/Denver"))
     lo, hi = today - dt.timedelta(days=WINDOW_PAST_DAYS), today + dt.timedelta(days=WINDOW_FUTURE_DAYS)
     projects = projects or []
-    pinfo = {p["id"]: {"id": p["id"], "title": p["title"], "url": f"{base_url}/{slug}/projects/{p['slug']}/"}
+    pinfo = {p["id"]: {"id": p["id"], "title": p["title"], "url": f"{base_url}/{site_path(slug)}/projects/{p['slug']}/"}
              for p in projects}
     items = []
 
@@ -83,7 +86,7 @@ def build_items(content: Path, slug, base_url, projects=None, today=None):
         day = dt.date.fromisoformat(it["date"])
         if lo <= day <= hi:
             it.setdefault("access", "public")
-            it["ics"] = f"{base_url}/{slug}/calendar/i/{it['id']}.ics"
+            it["ics"] = f"{base_url}/{site_path(slug)}/calendar/i/{it['id']}.ics"
             items.append(it)
 
     # meetings
@@ -96,7 +99,7 @@ def build_items(content: Path, slug, base_url, projects=None, today=None):
         start = dt.datetime.combine(day, dt.time(*ts[0]), tz) if ts else None
         end = (dt.datetime.combine(day, dt.time(*ts[-1]), tz) + dt.timedelta(hours=2)) if ts else None
         links = [{"label": "Agenda", "url": m["agenda"]}] if m.get("agenda") else []
-        links.append({"label": "How to comment", "url": f"{base_url}/{slug}/meetings/"})
+        links.append({"label": "How to comment", "url": f"{base_url}/{site_path(slug)}/meetings/"})
         it = {"id": f"m-{m['date']}-{_slug(m['city'])}-{_slug(m['body'])}", "date": m["date"],
               "start": start.replace(tzinfo=None).isoformat(timespec="minutes") if start else m["date"],
               "end": end.replace(tzinfo=None).isoformat(timespec="minutes") if end else None,

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-P3WEZ04N-2026-12-10-review@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:School district support services building: planning commission rev
+ iew of site plan and plat
+LOCATION:Saratoga Springs Planning Commission
+DESCRIPTION:Planning commission reviewed it Dec 10. The city council is th
+ e land use authority. Project: School district support services building 
+ https://intheworksnews.com/north-utah-county/projects/lake-mountain-suppo
+ rt-services/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/lake-mountain-su
+ pport-services/
+END:VEVENT
+END:VCALENDAR
