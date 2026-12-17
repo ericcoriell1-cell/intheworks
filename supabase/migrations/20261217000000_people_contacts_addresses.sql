@@ -219,3 +219,31 @@ begin
   end loop;
 end $$;
 revoke execute on function registry.contact_checks_apply() from public;
+
+-- ---------------------------------------------------------------- where each value came from
+
+-- One row per (record, field, source) observation, append-only. The value shown on the record is the
+-- chosen one; this table keeps every source that reported a value for that field and when, so any
+-- attribute (a name, an address line, an org's kind, a geocode) can be traced and disagreements seen.
+-- Links and contact points carry their own source columns; this covers the fields on the records.
+create table registry.attribute_sources (
+  id              uuid primary key default gen_random_uuid(),
+  entity          text not null check (entity in ('organization', 'person', 'address', 'site', 'project')),
+  entity_key      text not null,                   -- org_id / person_id / address_id / site_id / project_id
+  field           text not null,
+  value           jsonb not null,
+  source          text not null,                   -- 'UT-DOC', 'application', 'census-geocoder', 'manual', ...
+  source_ref      text,                            -- url or raw.<table>:<source_key>
+  observed_on     date not null default current_date,
+  chosen          boolean not null default false,  -- this observation is the value the record shows now
+  recorded_at     timestamptz not null default now()
+);
+create index on registry.attribute_sources (entity, entity_key, field);
+create unique index attribute_sources_one_chosen on registry.attribute_sources (entity, entity_key, field) where chosen;
+alter table registry.attribute_sources enable row level security;
+revoke all on registry.attribute_sources from public;
+do $$ begin
+  if exists (select 1 from pg_roles where rolname = 'anon') then
+    revoke all on registry.attribute_sources from anon, authenticated;
+  end if;
+end $$;

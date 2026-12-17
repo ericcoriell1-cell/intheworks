@@ -215,3 +215,18 @@ def test_registry_reload_keeps_people_links(db):
     r = subprocess.run(sync, env=env, capture_output=True, text=True)
     assert r.returncode != 0
     assert db.execute("select count(*) from registry.organizations where org_id = 'O-CCCCCCCC'").fetchone()[0] == 1
+
+
+def test_attribute_sources_keep_every_observation(db):
+    import psycopg
+    ins = "insert into registry.attribute_sources (entity, entity_key, field, value, source, observed_on, chosen) values ('person', 'H-AAAAAAAA', 'full_name', %s, %s, %s, %s)"
+    db.execute(ins, ('"Pat Example"', "application", "2026-12-01", False))
+    db.execute(ins, ('"Patricia Example"', "UT-DOC", "2026-12-10", True))
+    assert db.execute("select count(*) from registry.attribute_sources where entity_key = 'H-AAAAAAAA'").fetchone()[0] == 2
+    with pytest.raises(psycopg.errors.UniqueViolation):     # only one chosen value per field
+        with db.transaction():
+            db.execute(ins, ('"P. Example"', "website", "2026-12-12", True))
+    with pytest.raises(psycopg.errors.InsufficientPrivilege):
+        with db.transaction():
+            db.execute("set local role anon")
+            db.execute("select * from registry.attribute_sources")
