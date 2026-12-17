@@ -206,6 +206,34 @@
       ]
     },
     {
+      "source_id": "ut-events-american-fork",
+      "name": "American Fork events (CivicEngage iCal)",
+      "method": "feed",
+      "schedule": "30 12 * * 1",
+      "status": "active",
+      "reliability": "high",
+      "tier": "A",
+      "terms_note": "Public iCal feeds at /common/modules/iCalendar/iCalendar.aspx?catID=N&feed=calendar. Community-facing categories only; City Council (33), Planning (36) and Meetings (63) skipped (PMN covers them). Library (29) only for closures.",
+      "config": {
+        "base": "https://www.americanfork.gov",
+        "categories": [
+          49,
+          14,
+          25,
+          38,
+          47,
+          34,
+          26
+        ],
+        "closures_from": [
+          29
+        ]
+      },
+      "jurisdictions": [
+        "ut-american-fork"
+      ]
+    },
+    {
       "source_id": "ut-events-eagle-mountain",
       "name": "Eagle Mountain events (Modern Events Calendar iCal)",
       "method": "feed",
@@ -270,6 +298,26 @@
       "config": {},
       "jurisdictions": [
         "ut-lehi"
+      ]
+    },
+    {
+      "source_id": "ut-events-vineyard",
+      "name": "Vineyard events (Revize calendar JSON)",
+      "method": "feed",
+      "schedule": "30 12 * * 1",
+      "status": "active",
+      "reliability": "medium",
+      "tier": "A",
+      "terms_note": "Public JSON behind the city's calendar page (calendar.php). Calendars 2 Recreation and 3 Community; 1 Meetings skipped (PMN covers it), 4 Utilities skipped. Expand rrule repeats. Calendar is sparsely kept.",
+      "config": {
+        "url": "https://www.vineyardutah.gov/_assets_/plugins/revizeCalendar/calendar_data_handler.php?webspace=vineyard&relative_revize_url=//cms3.revize.com&protocol=https:",
+        "calendars": [
+          "2",
+          "3"
+        ]
+      },
+      "jurisdictions": [
+        "ut-vineyard"
       ]
     },
     {

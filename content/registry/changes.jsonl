@@ -66,3 +66,79 @@
 {"at": "2026-12-15T13:45:14Z", "action": "migrated", "project": "P-P3WEZ04N", "slug": "lake-mountain-support-services", "site": "S-7E46HACM"}
 {"at": "2026-12-15T13:45:14Z", "action": "migrated", "project": "P-R45PENGR", "slug": "ss-fire-station-3", "site": "S-M92797GR"}
 {"at": "2026-12-15T13:46:25Z", "action": "geo_tagged", "sites": 65, "as_of": "2026-12-15"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-J19RX85H"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-VNKAZ7BW", "corridor": "lehi", "site": "S-J19RX85H", "cycle_key": "seen:2026-12-02"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-VNKAZ7BW", "source": "utah-pmn-notice:1124635", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-EN6GPPPF"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-8NJG8WBA", "corridor": "lehi", "site": "S-EN6GPPPF", "cycle_key": "seen:2026-11-18"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-8NJG8WBA", "source": "utah-pmn-notice:1121057", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-4BJW80E4"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-ZTHTESN1", "corridor": "lehi", "site": "S-4BJW80E4", "cycle_key": "seen:2026-11-04"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-ZTHTESN1", "source": "utah-pmn-notice:1117311", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-Q7M0ZRDJ"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-F7QE2VWX", "corridor": "lehi", "site": "S-Q7M0ZRDJ", "cycle_key": "seen:2026-11-02"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-F7QE2VWX", "source": "utah-pmn-notice:1119093", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-CHBWY5AT"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-XYP9J820", "corridor": "lehi", "site": "S-CHBWY5AT", "cycle_key": "seen:2026-11-09"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-XYP9J820", "source": "utah-pmn-notice:1121143", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-N22ABCBQ"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-SFNNK0CQ", "corridor": "lehi", "site": "S-N22ABCBQ", "cycle_key": "seen:2026-11-23"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-SFNNK0CQ", "source": "utah-pmn-notice:1125113", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-BKA0TSSZ"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-Y1AAZF01", "corridor": "lehi", "site": "S-BKA0TSSZ", "cycle_key": "seen:2026-11-23"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-Y1AAZF01", "source": "utah-pmn-notice:1125113#mitchell-meadows-d", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-CYK8JQ7H"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-9HHBS6E7", "corridor": "lehi", "site": "S-CYK8JQ7H", "cycle_key": "seen:2026-12-07"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-9HHBS6E7", "source": "utah-pmn-notice:1128323", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-B2DGW7H4"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-VRZBN1YT", "corridor": "lehi", "site": "S-B2DGW7H4", "cycle_key": "seen:2026-12-08"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-VRZBN1YT", "source": "utah-pmn-notice:1129349#harbor-road-e2", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-70S4BXS0"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-4H1Z414P", "corridor": "lehi", "site": "S-70S4BXS0", "cycle_key": "seen:2026-12-08"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-4H1Z414P", "source": "utah-pmn-notice:1129349#julie-clark-2", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-DT2W93HS"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-3ESE17FZ", "corridor": "lehi", "site": "S-DT2W93HS", "cycle_key": "seen:2026-12-08"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-3ESE17FZ", "source": "utah-pmn-notice:1129349#620-south", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-8AT9PK44"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-ECQ2MT7D", "corridor": "lehi", "site": "S-8AT9PK44", "cycle_key": "seen:2026-10-27"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-ECQ2MT7D", "source": "utah-pmn-notice:1117967", "level": "item"}
+{"at": "2026-12-16T23:58:18Z", "action": "site_created", "site": "S-HHVDY7WF"}
+{"at": "2026-12-16T23:58:18Z", "action": "project_created", "project": "P-ZBF8R29C", "corridor": "lehi", "site": "S-HHVDY7WF", "cycle_key": "seen:2026-10-07"}
+{"at": "2026-12-16T23:58:18Z", "action": "source_attached", "project": "P-ZBF8R29C", "source": "utah-pmn-notice:1112263", "level": "item"}
+{"at": "2026-12-16T23:58:27Z", "action": "review_resolved", "review": "R-JCD3ZDPD", "resolution": "new", "project": "P-VNKAZ7BW"}
+{"at": "2026-12-16T23:58:27Z", "action": "review_resolved", "review": "R-M3C7961H", "resolution": "new", "project": "P-8NJG8WBA"}
+{"at": "2026-12-16T23:58:27Z", "action": "review_resolved", "review": "R-XMCDPBGR", "resolution": "new", "project": "P-ZTHTESN1"}
+{"at": "2026-12-16T23:58:27Z", "action": "review_resolved", "review": "R-RQ23BNBJ", "resolution": "new", "project": "P-F7QE2VWX"}
+{"at": "2026-12-16T23:58:27Z", "action": "review_resolved", "review": "R-FFCRD32F", "resolution": "new", "project": "P-XYP9J820"}
+{"at": "2026-12-16T23:58:27Z", "action": "review_resolved", "review": "R-DJHCXG53", "resolution": "new", "project": "P-SFNNK0CQ"}
+{"at": "2026-12-16T23:58:27Z", "action": "review_resolved", "review": "R-3PHNQ4FX", "resolution": "new", "project": "P-Y1AAZF01"}
+{"at": "2026-12-16T23:58:27Z", "action": "review_resolved", "review": "R-P1AAQF4X", "resolution": "new", "project": "P-9HHBS6E7"}
+{"at": "2026-12-16T23:58:27Z", "action": "review_resolved", "review": "R-6MF50WGW", "resolution": "new", "project": "P-VRZBN1YT"}
+{"at": "2026-12-16T23:58:27Z", "action": "review_resolved", "review": "R-PB900HFQ", "resolution": "new", "project": "P-4H1Z414P"}
+{"at": "2026-12-16T23:58:28Z", "action": "review_resolved", "review": "R-4DCZ2ER8", "resolution": "new", "project": "P-3ESE17FZ"}
+{"at": "2026-12-16T23:58:28Z", "action": "review_resolved", "review": "R-3HJ2J163", "resolution": "new", "project": "P-ECQ2MT7D"}
+{"at": "2026-12-16T23:58:28Z", "action": "review_resolved", "review": "R-K1G6XGS0", "resolution": "new", "project": "P-ZBF8R29C"}
+{"at": "2026-12-16T23:59:47Z", "action": "geo_tagged", "sites": 13, "as_of": "2026-12-16"}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-J19RX85H", "parcel": "36:201:0033", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-J19RX85H", "parcel": "36:201:0020", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-J19RX85H", "parcel": "36:201:0021", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:22Z", "action": "corrected", "project": "P-VNKAZ7BW", "field": "geometry", "old": {"type": "Point", "coordinates": [-111.8023, 40.3761]}, "new": {"type": "Point", "coordinates": [-111.8029, 40.3762]}, "source": "utah-pmn-notice:1124635"}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-EN6GPPPF", "parcel": "13:065:0045", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-EN6GPPPF", "parcel": "13:065:0057", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-EN6GPPPF", "parcel": "13:064:0060", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:22Z", "action": "corrected", "project": "P-8NJG8WBA", "field": "geometry", "old": {"type": "Point", "coordinates": [-111.8047, 40.3586]}, "new": {"type": "Point", "coordinates": [-111.8033, 40.356]}, "source": "utah-pmn-notice:1121057"}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-N22ABCBQ", "parcel": "13:067:0132", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:22Z", "action": "corrected", "project": "P-SFNNK0CQ", "field": "geometry", "old": {"type": "Point", "coordinates": [-111.8002, 40.348]}, "new": {"type": "Point", "coordinates": [-111.7981, 40.3505]}, "source": "utah-pmn-notice:1125113"}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-BKA0TSSZ", "parcel": "67:018:0204", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-BKA0TSSZ", "parcel": "12:056:0174", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-BKA0TSSZ", "parcel": "67:018:0205", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-BKA0TSSZ", "parcel": "67:018:0206", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:22Z", "action": "parcel_added", "site": "S-BKA0TSSZ", "parcel": "12:056:0168", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:23Z", "action": "parcel_added", "site": "S-BKA0TSSZ", "parcel": "12:056:0166", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:23Z", "action": "parcel_added", "site": "S-BKA0TSSZ", "parcel": "12:056:0165", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:23Z", "action": "parcel_added", "site": "S-BKA0TSSZ", "parcel": "12:056:0175", "derived_from": null, "retired": []}
+{"at": "2026-12-17T00:00:23Z", "action": "corrected", "project": "P-Y1AAZF01", "field": "geometry", "old": {"type": "Point", "coordinates": [-111.8243, 40.393]}, "new": {"type": "Point", "coordinates": [-111.8198, 40.3948]}, "source": "utah-pmn-notice:1125113#mitchell-meadows-d"}
+{"at": "2026-12-17T00:00:34Z", "action": "geo_tagged", "sites": 4, "as_of": "2026-12-17"}
+{"at": "2026-12-17T00:00:36Z", "action": "review_resolved", "review": "R-BXAHEYQN", "resolution": "dismiss", "project": "P-Y1AAZF01"}
+{"at": "2026-12-17T00:00:36Z", "action": "review_resolved", "review": "R-9TNK9V53", "resolution": "dismiss", "project": "P-VRZBN1YT"}
+{"at": "2026-12-17T00:00:36Z", "action": "review_resolved", "review": "R-MQTPSNP2", "resolution": "dismiss", "project": "P-4H1Z414P"}

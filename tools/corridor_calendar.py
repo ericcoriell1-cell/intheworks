@@ -156,7 +156,10 @@ def build_items(content: Path, slug, base_url, projects=None, today=None):
 
 CITY_HALLS = {"Lehi": "Lehi City Hall, 131 N. 100 E., Lehi, UT",
               "Saratoga Springs": "Saratoga Springs City Hall, 319 S. Saratoga Road, Saratoga Springs, UT",
-              "Eagle Mountain": "Eagle Mountain City Hall, 1650 E. Stagecoach Run, Eagle Mountain, UT"}
+              "Eagle Mountain": "Eagle Mountain City Hall, 1650 E. Stagecoach Run, Eagle Mountain, UT",
+              "American Fork": "American Fork City Hall, 31 N. Church St., American Fork, UT",
+              "Vineyard": "Vineyard City Hall, 125 S. Main St., Vineyard, UT",
+              "Utah County": "Utah County Administration Building, Room 1400, 100 E. Center St., Provo, UT"}
 
 
 def calendar_doc(slug, name, items, base_url, updated):

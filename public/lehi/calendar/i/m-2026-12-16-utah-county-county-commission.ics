@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:m-2026-12-16-utah-county-county-commission@intheworksnews.com
+DTSTAMP:20261216T000000Z
+DTSTART:20261216T210000Z
+DTEND:20261216T230000Z
+SUMMARY:Utah County County Commission
+LOCATION:Utah County Administration Building\, Room 1400\, 100 E. Center S
+ t.\, Provo\, UT
+DESCRIPTION:2 PM. Agenda: https://www.utah.gov/pmn/sitemap/notice/1131355.
+ html How to comment: https://intheworksnews.com/lehi/meetings/
+CATEGORIES:Public meetings
+URL:https://www.utah.gov/pmn/sitemap/notice/1131355.html
+END:VEVENT
+END:VCALENDAR

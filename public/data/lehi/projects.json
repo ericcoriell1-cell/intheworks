@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "corridor": "lehi",
- "name": "Lehi · Saratoga Springs · Eagle Mountain",
+ "name": "North Utah County",
  "view": {
   "center": [
-   -111.93,
-   40.36
+   -111.86,
+   40.37
   ],
-  "zoom": 10.6
+  "zoom": 10.3
  },
  "note": "Free map: major newsworthy projects only, refreshed weekly with the issue. status is one of review | approved | building | done. geometry is GeoJSON (WGS84); location_note explains approximate locations. decides points to a key in deciders. id is the permanent project ID (never changes); slug is the page name. Parcels, sources and geography live in content/registry/ (see README).",
  "statuses": {
@@ -53,6 +53,44 @@
    "where": "1650 E. Stagecoach Run",
    "comment": "Speak during public comment at the 7 PM meeting, or send a written comment through the city's public comment form.",
    "link": "https://emcity.jotform.com/form/210114916201136"
+  },
+  "af-council": {
+   "body": "American Fork City Council",
+   "city": "American Fork",
+   "next": "2nd and 4th Tuesdays, 7 PM (Jan 12 and Jan 26 on the regular schedule)",
+   "where": "City Hall, 31 N. Church Street",
+   "comment": "Speak during the public comment period at the start of the regular session (two minutes per person), or at a scheduled public hearing.",
+   "link": "https://www.utah.gov/pmn/sitemap/publicbody/180.html",
+   "link_label": "Agendas on the state notice site"
+  },
+  "af-pc": {
+   "body": "American Fork Planning Commission",
+   "city": "American Fork",
+   "next": "1st and 3rd Wednesdays, 6:30 PM (Jan 6 and Jan 20 on the regular schedule)",
+   "where": "City Hall, 31 N. Church Street",
+   "comment": "Speak at the meeting when the item has a public hearing. Site plans and plats get staff review first, then go to the commission.",
+   "link": "https://www.utah.gov/pmn/sitemap/publicbody/183.html",
+   "link_label": "Agendas on the state notice site"
+  },
+  "vineyard-council": {
+   "body": "Vineyard City Council",
+   "city": "Vineyard",
+   "next": "2nd and 4th Tuesdays, 6 PM (Jan 12 and Jan 26 on the regular schedule)",
+   "where": "City Hall, 125 S. Main Street",
+   "comment": "Email the city recorder at robinr@vineyardutah.gov ahead of the meeting, or speak during public comment (three minutes).",
+   "email": "robinr@vineyardutah.gov",
+   "link": "https://www.utah.gov/pmn/sitemap/publicbody/530.html",
+   "link_label": "Agendas on the state notice site"
+  },
+  "vineyard-pc": {
+   "body": "Vineyard Planning Commission",
+   "city": "Vineyard",
+   "next": "1st Wednesday of the month, 7 PM (Jan 6 on the regular schedule)",
+   "where": "City Hall, 125 S. Main Street",
+   "comment": "Email planning@vineyardutah.gov ahead of the meeting, or speak during public comment (three minutes).",
+   "email": "planning@vineyardutah.gov",
+   "link": "https://www.utah.gov/pmn/sitemap/publicbody/531.html",
+   "link_label": "Agendas on the state notice site"
   }
  },
  "projects": [
@@ -3763,6 +3801,825 @@
    },
    "url": "https://intheworksnews.com/lehi/projects/ss-fire-station-3/",
    "short_url": "https://intheworksnews.com/p/P-R45PENGR/"
+  },
+  {
+   "id": "P-VNKAZ7BW",
+   "slug": "payne-properties-zone-change",
+   "title": "Payne Properties zone change",
+   "city": "American Fork",
+   "type": "Zoning",
+   "status": "review",
+   "stage": "Planning commission hearing held Dec 2, where it made a recommendation. The city council decides.",
+   "summary": "A request to rezone about a quarter acre of vacant lots near Jencks Avenue from single-family residential (R4-7500) to commercial (CC-2).",
+   "address": "About 20 S. Jencks Ave.",
+   "decides": "af-council",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8029,
+     40.3762
+    ]
+   },
+   "site": "S-J19RX85H",
+   "cycle_key": "seen:2026-12-02",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-12-02",
+     "kind": "hearing",
+     "label": "Planning commission hearing",
+     "body": "Planning Commission"
+    }
+   ],
+   "parcels": [
+    "36:201:0033",
+    "36:201:0020",
+    "36:201:0021"
+   ],
+   "sources": [
+    {
+     "label": "AF Planning Commission, Dec 2, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1124635.html"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000400",
+    "method": "point",
+    "as_of": "2026-12-17",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/payne-properties-zone-change/",
+   "short_url": "https://intheworksnews.com/p/P-VNKAZ7BW/"
+  },
+  {
+   "id": "P-8NJG8WBA",
+   "slug": "nbff-and-janfran-properties-rezone",
+   "title": "NBFF and JANFRAN Properties rezone",
+   "city": "American Fork",
+   "type": "Housing",
+   "status": "review",
+   "stage": "Planning commission hearing held Nov 18. A zoning ordinance was on the city council's Dec 8 agenda.",
+   "summary": "A request to rezone 18.6 acres from large-lot residential (R1-12,000) to PR-3.0, a planned residential zone that allows a conservation subdivision, where homes are clustered to keep open space.",
+   "address": "About 1000 S. 200 W.",
+   "decides": "af-council",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8033,
+     40.356
+    ]
+   },
+   "site": "S-EN6GPPPF",
+   "cycle_key": "seen:2026-11-18",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-11-18",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-11-18",
+     "kind": "hearing",
+     "label": "Planning commission hearing",
+     "body": "Planning Commission"
+    },
+    {
+     "date": "2026-12-08",
+     "kind": "agenda",
+     "label": "On the city council agenda",
+     "body": "City Council"
+    }
+   ],
+   "location_note": "Pin marks the middle of the three parcels in the request.",
+   "parcels": [
+    "13:065:0045",
+    "13:065:0057",
+    "13:064:0060"
+   ],
+   "sources": [
+    {
+     "label": "AF Planning Commission, Nov 18, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1121057.html"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-17",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/nbff-and-janfran-properties-rezone/",
+   "short_url": "https://intheworksnews.com/p/P-8NJG8WBA/"
+  },
+  {
+   "id": "P-ZTHTESN1",
+   "slug": "silver-fox-office",
+   "title": "Silver Fox Office",
+   "city": "American Fork",
+   "type": "Office",
+   "status": "review",
+   "stage": "Went to the planning commission Nov 4.",
+   "summary": "A commercial site plan for an office building on about 0.4 acre in the CC-2 commercial zone.",
+   "address": "52 N. 350 W.",
+   "decides": "af-pc",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8089,
+     40.3783
+    ]
+   },
+   "site": "S-4BJW80E4",
+   "cycle_key": "seen:2026-11-04",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-11-04",
+   "last_seen": "2026-11-04",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-11-04",
+     "kind": "review",
+     "label": "Planning commission review",
+     "body": "Planning Commission"
+    }
+   ],
+   "location_note": "Approximate. Placed from the street address on the agenda; no parcel matched yet.",
+   "parcels": [],
+   "sources": [
+    {
+     "label": "AF Planning Commission, Nov 4, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1117311.html"
+    }
+   ],
+   "precision": "approximate",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000207",
+    "method": "point",
+    "as_of": "2026-12-16",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/silver-fox-office/",
+   "short_url": "https://intheworksnews.com/p/P-ZTHTESN1/"
+  },
+  {
+   "id": "P-F7QE2VWX",
+   "slug": "dunbric-development",
+   "title": "Dunbric Development",
+   "city": "American Fork",
+   "type": "Housing",
+   "status": "review",
+   "stage": "Staff review committee recommendation Nov 2; went to the planning commission Nov 18.",
+   "summary": "A site plan for 1.19 acres on Center Street in the R4-7500 residential zone.",
+   "address": "179 N. Center St.",
+   "decides": "af-pc",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.79915,
+     40.38057
+    ]
+   },
+   "site": "S-Q7M0ZRDJ",
+   "cycle_key": "seen:2026-11-02",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-11-02",
+   "last_seen": "2026-11-02",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-11-02",
+     "kind": "review",
+     "label": "Staff review committee",
+     "body": "Development Review Committee"
+    },
+    {
+     "date": "2026-11-18",
+     "kind": "review",
+     "label": "Planning commission review",
+     "body": "Planning Commission"
+    }
+   ],
+   "parcels": [
+    "02:037:0053"
+   ],
+   "sources": [
+    {
+     "label": "AF Development Review Committee, Nov 2, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1119093.html"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000208",
+    "method": "point",
+    "as_of": "2026-12-16",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/dunbric-development/",
+   "short_url": "https://intheworksnews.com/p/P-F7QE2VWX/"
+  },
+  {
+   "id": "P-XYP9J820",
+   "slug": "built-bar-lab-addition",
+   "title": "Built Bar lab addition",
+   "city": "American Fork",
+   "type": "Office and industrial",
+   "status": "review",
+   "stage": "Staff review committee looked at it Nov 9.",
+   "summary": "A second addition to Built Bar's lab on a 4.24-acre site in the PI-1 planned industrial zone.",
+   "address": "713 S. Utah Valley Dr.",
+   "decides": "af-pc",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.77967,
+     40.36042
+    ]
+   },
+   "site": "S-CHBWY5AT",
+   "cycle_key": "seen:2026-11-09",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-11-09",
+   "last_seen": "2026-11-09",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-11-09",
+     "kind": "review",
+     "label": "Staff review committee",
+     "body": "Development Review Committee"
+    }
+   ],
+   "parcels": [
+    "57:077:0002"
+   ],
+   "sources": [
+    {
+     "label": "AF Development Review Committee, Nov 9, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1121143.html"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000400",
+    "method": "point",
+    "as_of": "2026-12-16",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/built-bar-lab-addition/",
+   "short_url": "https://intheworksnews.com/p/P-XYP9J820/"
+  },
+  {
+   "id": "P-SFNNK0CQ",
+   "slug": "timpview-logistics-center",
+   "title": "Timpview Logistics Center",
+   "city": "American Fork",
+   "type": "Office and industrial",
+   "status": "review",
+   "stage": "City council hearing Nov 10 on the right-of-way. Final plat went to the staff review committee Nov 23.",
+   "summary": "A final plat for a 21.5-acre logistics center in the PI-1 planned industrial zone near 1500 South. The city council held a hearing Nov 10 on giving up part of a road right-of-way for the project.",
+   "address": "About 41 W. 1500 S.",
+   "decides": "af-council",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7981,
+     40.3505
+    ]
+   },
+   "site": "S-N22ABCBQ",
+   "cycle_key": "seen:2026-11-23",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-11-10",
+     "kind": "hearing",
+     "label": "City council hearing on right-of-way",
+     "body": "City Council"
+    },
+    {
+     "date": "2026-11-23",
+     "kind": "review",
+     "label": "Final plat at staff review committee",
+     "body": "Development Review Committee"
+    }
+   ],
+   "parcels": [
+    "13:067:0132"
+   ],
+   "sources": [
+    {
+     "label": "AF Development Review Committee, Nov 23, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1125113.html"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-17",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/timpview-logistics-center/",
+   "short_url": "https://intheworksnews.com/p/P-SFNNK0CQ/"
+  },
+  {
+   "id": "P-Y1AAZF01",
+   "slug": "mitchell-meadows-plat-d",
+   "title": "Mitchell Meadows Plat D",
+   "city": "American Fork",
+   "type": "Housing",
+   "status": "review",
+   "stage": "Preliminary plan went to the staff review committee Nov 23.",
+   "summary": "A preliminary plan for a 5.5-acre subdivision in the R1-12,000 large-lot residential zone.",
+   "address": "About 840 N. 900 W.",
+   "decides": "af-pc",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8198,
+     40.3948
+    ]
+   },
+   "site": "S-BKA0TSSZ",
+   "cycle_key": "seen:2026-11-23",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-11-23",
+     "kind": "review",
+     "label": "Staff review committee",
+     "body": "Development Review Committee"
+    }
+   ],
+   "location_note": "Pin marks the middle of the eight parcels in the plan.",
+   "parcels": [
+    "67:018:0204",
+    "12:056:0174",
+    "67:018:0205",
+    "67:018:0206",
+    "12:056:0168",
+    "12:056:0166",
+    "12:056:0165",
+    "12:056:0175"
+   ],
+   "sources": [
+    {
+     "label": "AF Development Review Committee, Nov 23, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1125113#mitchell-meadows-d.html"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000206",
+    "method": "point",
+    "as_of": "2026-12-17",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/mitchell-meadows-plat-d/",
+   "short_url": "https://intheworksnews.com/p/P-Y1AAZF01/"
+  },
+  {
+   "id": "P-9HHBS6E7",
+   "slug": "north-pointe-business-park-building-c",
+   "title": "North Pointe Business Park Building C",
+   "city": "American Fork",
+   "type": "Business park",
+   "status": "review",
+   "stage": "Amended plat went to the staff review committee Dec 7.",
+   "summary": "An amended plat for Building C of North Pointe Business Park, a 5.06-acre lot in the PI-1 planned industrial zone.",
+   "address": "825 E. 1180 S.",
+   "decides": "af-pc",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.77613,
+     40.35316
+    ]
+   },
+   "site": "S-CYK8JQ7H",
+   "cycle_key": "seen:2026-12-07",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-12-07",
+     "kind": "review",
+     "label": "Staff review committee",
+     "body": "Development Review Committee"
+    }
+   ],
+   "parcels": [
+    "47:256:0003"
+   ],
+   "sources": [
+    {
+     "label": "AF Development Review Committee, Dec 7, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128323.html"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-16",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/north-pointe-business-park-building-c/",
+   "short_url": "https://intheworksnews.com/p/P-9HHBS6E7/"
+  },
+  {
+   "id": "P-VRZBN1YT",
+   "slug": "harbor-road-annexation-plat-e-no-2",
+   "title": "Harbor Road Annexation Plat E No. 2",
+   "city": "American Fork",
+   "type": "Annexation",
+   "status": "review",
+   "stage": "City council took up the petition Dec 8.",
+   "summary": "A petition to bring 62.7 acres of unincorporated land into American Fork along Harbor Road.",
+   "address": "About 1100 S. 500 W.",
+   "decides": "af-council",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8131,
+     40.3567
+    ]
+   },
+   "site": "S-B2DGW7H4",
+   "cycle_key": "seen:2026-12-08",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "kind": "agenda",
+     "label": "On the city council agenda",
+     "body": "City Council"
+    }
+   ],
+   "location_note": "Approximate. Marks the general area; annexation boundaries aren't drawn.",
+   "parcels": [],
+   "sources": [
+    {
+     "label": "AF City Council, Dec 8, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129349#harbor-road-e2.html"
+    }
+   ],
+   "precision": "approximate",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": null,
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-16",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/harbor-road-annexation-plat-e-no-2/",
+   "short_url": "https://intheworksnews.com/p/P-VRZBN1YT/"
+  },
+  {
+   "id": "P-4H1Z414P",
+   "slug": "julie-clark-annexation-no-2",
+   "title": "Julie Clark Annexation No. 2",
+   "city": "American Fork",
+   "type": "Annexation",
+   "status": "review",
+   "stage": "City council took up the petition Dec 8.",
+   "summary": "A petition to bring 22.9 acres of unincorporated land into American Fork.",
+   "address": "About 1500 S. 500 W.",
+   "decides": "af-council",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8131,
+     40.3492
+    ]
+   },
+   "site": "S-70S4BXS0",
+   "cycle_key": "seen:2026-12-08",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "kind": "agenda",
+     "label": "On the city council agenda",
+     "body": "City Council"
+    }
+   ],
+   "location_note": "Approximate. Marks the general area; annexation boundaries aren't drawn.",
+   "parcels": [],
+   "sources": [
+    {
+     "label": "AF City Council, Dec 8, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129349#julie-clark-2.html"
+    }
+   ],
+   "precision": "approximate",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": null,
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-16",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/julie-clark-annexation-no-2/",
+   "short_url": "https://intheworksnews.com/p/P-4H1Z414P/"
+  },
+  {
+   "id": "P-3ESE17FZ",
+   "slug": "620-south-annexation",
+   "title": "620 South Annexation",
+   "city": "American Fork",
+   "type": "Annexation",
+   "status": "review",
+   "stage": "Annexation ordinance was on the city council's Dec 8 agenda.",
+   "summary": "An ordinance to annex 6.8 acres into American Fork with R1-12,000 large-lot residential zoning.",
+   "address": "About 700 W. 620 S.",
+   "decides": "af-council",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8187,
+     40.3657
+    ]
+   },
+   "site": "S-DT2W93HS",
+   "cycle_key": "seen:2026-12-08",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-12-08",
+     "kind": "agenda",
+     "label": "On the city council agenda",
+     "body": "City Council"
+    }
+   ],
+   "location_note": "Approximate. Marks the general area; annexation boundaries aren't drawn.",
+   "parcels": [],
+   "sources": [
+    {
+     "label": "AF City Council, Dec 8, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129349#620-south.html"
+    }
+   ],
+   "precision": "approximate",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-16",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/620-south-annexation/",
+   "short_url": "https://intheworksnews.com/p/P-3ESE17FZ/"
+  },
+  {
+   "id": "P-ECQ2MT7D",
+   "slug": "christensen-harbor-road-plat-a-annexation",
+   "title": "Christensen-Harbor Road Plat A Annexation",
+   "city": "American Fork",
+   "type": "Annexation",
+   "status": "review",
+   "stage": "City council took up the petition Oct 27.",
+   "summary": "A petition to bring 9.6 acres of unincorporated land into American Fork.",
+   "address": "About 800 S. 100 W.",
+   "decides": "af-council",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8019,
+     40.3623
+    ]
+   },
+   "site": "S-8AT9PK44",
+   "cycle_key": "seen:2026-10-27",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-10-27",
+   "last_seen": "2026-10-27",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-10-27",
+     "kind": "agenda",
+     "label": "On the city council agenda",
+     "body": "City Council"
+    }
+   ],
+   "location_note": "Approximate. Marks the general area; annexation boundaries aren't drawn.",
+   "parcels": [],
+   "sources": [
+    {
+     "label": "AF City Council, Oct 27, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1117967.html"
+    }
+   ],
+   "precision": "approximate",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-16",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/christensen-harbor-road-plat-a-annexation/",
+   "short_url": "https://intheworksnews.com/p/P-ECQ2MT7D/"
+  },
+  {
+   "id": "P-ZBF8R29C",
+   "slug": "east-lake-at-geneva-lot-6-building",
+   "title": "East Lake at Geneva Lot 6 building",
+   "city": "Vineyard",
+   "type": "Office and industrial",
+   "status": "approved",
+   "stage": "Site plan approved May 2025. A small change (moving the dumpster enclosure) went to the planning commission Oct 7; no action was taken and commissioners asked for more landscaping detail.",
+   "summary": "A 59,000-square-foot manufacturing, warehouse and office building in Vineyard's manufacturing zone. The site plan was approved in May 2025.",
+   "address": "151 E. 1750 N.",
+   "decides": "vineyard-pc",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.74996,
+     40.3294
+    ]
+   },
+   "site": "S-HHVDY7WF",
+   "cycle_key": "seen:2026-10-07",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-10-07",
+   "last_seen": "2026-10-07",
+   "first_issue": null,
+   "milestones": [
+    {
+     "date": "2026-10-07",
+     "kind": "review",
+     "label": "Planning commission review of a site plan change",
+     "body": "Planning Commission"
+    }
+   ],
+   "parcels": [
+    "38:559:0004"
+   ],
+   "sources": [
+    {
+     "label": "Vineyard Planning Commission, Oct 7, 2026",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1112263.html"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904992709",
+    "place": "4980420",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84059",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-16",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/lehi/projects/east-lake-at-geneva-lot-6-building/",
+   "short_url": "https://intheworksnews.com/p/P-ZBF8R29C/"
   }
  ]
 }

@@ -42,7 +42,7 @@ LOCATIONS = [
         "name": "North Utah County",
         "state": "UT",
         "tag": "NORTH UTAH COUNTY",
-        "towns": "Lehi · Saratoga Springs · Eagle Mountain",
+        "towns": "Lehi · Saratoga Springs · Eagle Mountain · American Fork · Vineyard",
         "footer": "North Utah County, Utah",
         # Towns the free Thursday email covers. The map and calendar can show more towns than this;
         # pages then say which towns the email covers (newsletter_note).
@@ -400,7 +400,7 @@ def build_project_pages():
         for p in data["projects"]:
             d = data["deciders"].get(p.get("decides") or "")
             if d:
-                extra = f' <a href="{html.escape(d["link"])}">Agendas and comment form</a>' if d.get("link") else ""
+                extra = f' <a href="{html.escape(d["link"])}">{html.escape(d.get("link_label") or "Agendas and comment form")}</a>' if d.get("link") else ""
                 import urllib.parse as up
                 acts = []
                 body_name = d["body"].replace(d["city"] + " ", "")
@@ -495,7 +495,10 @@ def build_redirects():
 # ---------- calendar files (.ics) for public meetings ----------
 CITY_HALLS = {"Lehi": "Lehi City Hall, 131 N. 100 E., Lehi, UT",
               "Saratoga Springs": "Saratoga Springs City Hall, 319 S. Saratoga Road, Saratoga Springs, UT",
-              "Eagle Mountain": "Eagle Mountain City Hall, 1650 E. Stagecoach Run, Eagle Mountain, UT"}
+              "Eagle Mountain": "Eagle Mountain City Hall, 1650 E. Stagecoach Run, Eagle Mountain, UT",
+              "American Fork": "American Fork City Hall, 31 N. Church St., American Fork, UT",
+              "Vineyard": "Vineyard City Hall, 125 S. Main St., Vineyard, UT",
+              "Utah County": "Utah County Administration Building, Room 1400, 100 E. Center St., Provo, UT"}
 
 
 def _slug(t):
@@ -555,7 +558,7 @@ def write_meeting_ics(slug):
                  f"DTSTART:{start.astimezone(utc).strftime('%Y%m%dT%H%M%SZ')}",
                  f"DTEND:{end.astimezone(utc).strftime('%Y%m%dT%H%M%SZ')}",
                  f"SUMMARY:{_ics_escape(m['city'] + ' ' + m['body'])}",
-                 f"LOCATION:{_ics_escape(CITY_HALLS.get(m['city'], m['city']))}",
+                 f"LOCATION:{_ics_escape(m.get('where') or CITY_HALLS.get(m['city'], m['city']))}",
                  f"DESCRIPTION:{_ics_escape(desc)}",
                  f"URL:{m.get('agenda') or BASE_URL + '/' + slug + '/meetings/'}",
                  "END:VEVENT", "END:VCALENDAR"]
