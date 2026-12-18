@@ -230,3 +230,14 @@ def test_attribute_sources_keep_every_observation(db):
         with db.transaction():
             db.execute("set local role anon")
             db.execute("select * from registry.attribute_sources")
+
+
+def test_whole_catalog_syncs_into_ops_sources(db):
+    """Every row in config/sources.json must pass the ops.sources constraints (method, status, ...)."""
+    import json
+    from collectors.store import PostgresStore
+    root = pathlib.Path(__file__).resolve().parents[2]
+    catalog = json.loads((root / "pipeline" / "config" / "sources.json").read_text())["sources"]
+    PostgresStore(DSN).sync_sources(catalog)
+    ids = {r[0] for r in db.execute("select source_id from ops.sources").fetchall()}
+    assert {s["source_id"] for s in catalog} <= ids
