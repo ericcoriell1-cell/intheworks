@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+PRODID:-//WordPress - MECv7.39.0//EN
+X-ORIGINAL-URL:https://eaglemountain.gov/
+X-WR-CALNAME:Eagle Mountain City
+X-WR-CALDESC:Ascend Together
+X-WR-TIMEZONE:America/Denver
+BEGIN:VTIMEZONE
+TZID:America/Denver
+X-LIC-LOCATION:America/Denver
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+DTSTART:20260308T030000
+RRULE:FREQ=YEARLY;BYMONTH=03;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+DTSTART:20261101T010000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+X-MS-OLK-FORCEINSPECTOROPEN:TRUE
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-3401a4cd973f3f886f48e73974c0cd67@eaglemountain.gov
+DTSTART;TZID=America/Denver:20261223T160000
+DTEND;TZID=America/Denver:20261223T160000
+DTSTAMP:20261125T120651Z
+CREATED:20261125
+LAST-MODIFIED:20261125
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:Toy Closet Closes
+DESCRIPTION:\nThe library is pleased to offer a Holiday Toy Closet to support families in need this season. Eagle Mountain residents and individuals who work in Eagle Mountain are welcome to visit and select one toy per child living in the home at no cost. No registration is required, however, families must provide proof of residency or local employment before receiving toys. Acceptable forms of verification include a library card, utility bill, employee badge, or similar documentation. We hope this small gesture brings joy and comfort to local families during the holidays.\n
+URL:https://eaglemountain.gov/events/toy-closet-closes-2/
+CATEGORIES:Library
+LOCATION:1650 E Stagecoach Run Eagle Mountain, UT 84005
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2025/08/EM-Library-Toy-Closet.jpeg?ver=1776189285
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-43a0340391b5cdbed42a609a0c2361a5@eaglemountain.gov
+DTSTART;TZID=America/Denver:20261223T080000
+DTEND;TZID=America/Denver:20261223T173000
+DTSTAMP:20261216T095417Z
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:Library Closes Early
+DESCRIPTION:\nThe Eagle Mountain Public Library will close early (5:30 PM) on December 23 and remain closed through December 26 in holiday observance. \n
+URL:https://eaglemountain.gov/events/library-closes-early-7/
+CATEGORIES:Holiday,Library,Office Closure
+LOCATION:1650 E Stagecoach Run Eagle Mountain, UT 84005
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/library-10-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-6c7a107981f9c2a0ed55efce297bd1e2@eaglemountain.gov
+DTSTART;TZID=America/Denver:20261224T000000
+DTEND;TZID=America/Denver:20261226T000000
+DTSTAMP:20261130T102137Z
+CREATED:20261130
+LAST-MODIFIED:20261130
+PRIORITY:5
+SEQUENCE:2
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed
+DESCRIPTION:\nIn observance of Christmas, City offices will be closed December 24 and 25. We apologize for any inconvenience.\n\n\n\n\n
+URL:https://eaglemountain.gov/events/city-offices-closed/
+CATEGORIES:Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2024/10/city-hall-1-scaled-e1759343125477.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-fbb25c1fc3c9ad12a80d06b6218932d8@eaglemountain.gov
+DTSTART;TZID=America/Denver:20261224T100000
+DTEND;TZID=America/Denver:20261226T200000
+DTSTAMP:20261125T121753Z
+CREATED:20261125
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:2
+TRANSP:OPAQUE
+SUMMARY:Library Closed
+DESCRIPTION:\nThe Eagle Mountain Public Library will close early (5:30 PM) on December 23 and remain closed through December 26 in holiday observance. \n\n\n\n\n
+URL:https://eaglemountain.gov/events/library-closed-24/
+CATEGORIES:Library
+LOCATION:1650 E Stagecoach Run Eagle Mountain, UT 84005
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/library-10-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-352d47cf1a528e7f85aca7ef55669802@eaglemountain.gov
+DTSTART;TZID=America/Denver:20261231T113000
+DTEND;TZID=America/Denver:20261231T123000
+DTSTAMP:20261125T121024Z
+CREATED:20261125
+LAST-MODIFIED:20261125
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:Noon Year’s Eve
+DESCRIPTION:\nNoon Year’s Eve Party (All Ages) Come ring in 2027 early with an easy craft, silly dance party, noise makers, and count down to noon! Due to limited space, tickets are required for this event. These will be available at the front desk 30 minutes prior to the event. Everyone is invited to meet in the Eagle Mountain City Council Chambers.\n
+URL:https://eaglemountain.gov/events/noon-years-eve-3/
+CATEGORIES:Holiday,Library
+LOCATION:1650 E. Stagecoach Run, Eagle Mountain, UT 84005
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2025/12/EMC-Noon-Years-Eve.jpg?ver=1776268758
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-bef5b4d93c3ae02ace550506a9a936de@eaglemountain.gov
+DTSTART;TZID=America/Denver:20261231T173000
+DTEND;TZID=America/Denver:20261231T173000
+DTSTAMP:20261125T122313Z
+CREATED:20261125
+LAST-MODIFIED:20261125
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:Library Closes Early
+DESCRIPTION:\nWe apologize for any inconvenience.\n\n\n\n\n
+URL:https://eaglemountain.gov/events/library-closes-early-6/
+CATEGORIES:Library
+LOCATION:1650 E Stagecoach Run Eagle Mountain, UT 84005
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/library-10-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-b54b3dca23a2737365dc418ab508152b@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270101T000000
+DTEND;TZID=America/Denver:20270102T000000
+DTSTAMP:20261130T111429Z
+CREATED:20261130
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:2
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed for New Year’s Day
+DESCRIPTION:\nEagle Mountain City offices will be closed Friday, January 1, in observance of New Year’s Day. The City wishes residents a happy and healthy start to 2027.\n\n\n\nQuestions? Call Customer Service at 801-789-6600 once City offices reopen. Emmie, the City’s A.I. assistant, can help 24/7, 365 days a year.\n
+URL:https://eaglemountain.gov/events/city-offices-closed-new-years-day-2027/
+CATEGORIES:Holiday,Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/city-hall-sunset-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-8480ce3751484ef6ea7471ad04eaa9a7@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270105T100000
+DTEND;TZID=America/Denver:20270105T130000
+DTSTAMP:20261215T162604Z
+CREATED:20261215
+LAST-MODIFIED:20261215
+PRIORITY:5
+SEQUENCE:2
+TRANSP:OPAQUE
+SUMMARY:Senior Center Reopens After Holidays
+DESCRIPTION:\nEagle Mountain Senior Center Reopens After Holiday Break\n\n\n\nAfter closing in mid-December 2026 for the holidays, the Senior Center will reopen on January 5, 2027.\n\n\n\nStarting in January 2027, BINGO (2nd Tuesday) &amp; End of Month Activities (4th Tuesday) will be held from 12:30-2 PM.\n\n\n\n\n
+URL:https://eaglemountain.gov/events/senior-center-reopens-after-holidays/
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-4042483f5c2c4015e2a6abd47aa76b6f@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270105T160000
+DURATION:PT5H
+DTSTAMP:20251215T112330Z
+RDATE;TZID=America/Denver:20260106T160000,20260120T160000,20260203T160000,20260217T160000,20260303T160000,20260407T160000,20260421T160000,20260505T160000,20260519T160000,20260602T160000,20260616T160000,20260707T160000,20260721T160000,20260804T160000,20260818T160000,20260901T160000,20260915T160000,20261006T160000,20261020T160000,20261104T160000,20261117T160000,20261201T160000,20261215T160000,20270105T160000,20270119T160000,20270202T160000,20270216T160000,20270302T160000,20270316T160000,20270406T160000,20270420T160000,20270504T160000,20270518T160000,20270601T160000,20270615T160000,20270706T160000,20270720T160000,20270803T160000,20270817T160000,20270907T160000,20270921T160000,20271005T160000,20271019T160000,20271103T160000,20271116T160000,20271207T160000
+CREATED:20251215
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:12
+TRANSP:OPAQUE
+SUMMARY:City Council Meeting
+DESCRIPTION:\nCity Council Meeting\n\n\n\nWork Sessions begin at 4 p.m. Policy Sessions begin at 7 p.m.\n\n\n\nThe public is invited to participate in all City Council meetings and may monitor or listen to open portions of electronic meetings by using the link below.\n\n\n\n\n  Join meeting\n\n\n\n\nIf you need special accommodation to participate in a City Council meeting, please call the City Recorder’s Office at least three working days prior to the meeting at 801-789-6611 ( http://801-789-6611 ).\n
+URL:https://eaglemountain.gov/events/city-council/
+CATEGORIES:Public Meeting
+LOCATION:1650 East Stagecoach Run, Eagle Mountain, Utah
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2025/02/City-Council-Presentation.jpg?ver=1775670881
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-7c9c91549db01dade28af2b8d897536a@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270112T173000
+DURATION:PT2H
+DTSTAMP:20261216T132334Z
+RDATE;TZID=America/Denver:20270112T173000,20270126T173000,20270209T173000,20270223T173000,20270309T173000,20270323T173000,20270413T173000,20270427T173000,20270511T173000,20270525T173000,20270608T173000,20270622T173000,20270713T173000,20270727T173000,20270810T173000,20270824T173000,20270914T173000,20270928T173000,20271012T173000,20271026T173000,20271109T173000,20271123T173000,20271214T173000,20271228T173000
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:2
+TRANSP:OPAQUE
+SUMMARY:Planning Commission
+DESCRIPTION:\nPlanning Commission\n\n\n\nWork Session: 5:30 PM \n\n\n\nWork Session is a time for the Planning Commission to receive and discuss information pertaining to future agenda items. No action is taken in this session. \n\n\n\nPolicy Session: 6:30 PM  \n\n\n\nDuring Policy Session, the Planning Commission may take action on the meeting’s agenda items. \n\n\n\nMeeting Schedule \n\n\n\nPlanning Commission meetings generally take place the 2nd and 4th Tuesdays of each month.\n\n\n\n\n  Public Meetings Portal\n\n
+URL:https://eaglemountain.gov/events/planning-commission-2/
+CATEGORIES:Public Meeting
+LOCATION:1650 E. Stagecoach Run, Eagle Mountain, UT 84005
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/11/city-hall-council-chambers-2-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-ee85e073c07e87d0df12a23e4ce7bb4e@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270118T000000
+DTEND;TZID=America/Denver:20270119T000000
+DTSTAMP:20261216T142524Z
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed for Martin Luther King Jr. Day
+DESCRIPTION:\nEagle Mountain City offices will be closed Monday, January 18, in observance of Martin Luther King Jr. Day (MLK Day). The holiday honors Dr. King’s life and his lasting work for civil rights, equality and service to others.\n\n\n\nQuestions? Call Customer Service at 801-789-6600 once City offices reopen. Emmie, the City’s A.I. assistant, can help 24/7, 365 days a year.\n
+URL:https://eaglemountain.gov/events/city-offices-closed-mlk-day-2027/
+CATEGORIES:Holiday,Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/city-hall-sunset-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-f03f48732b859ddd3d3fdd90c2d2d8bb@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270125T173000
+DURATION:PT3H
+DTSTAMP:20261217T154001Z
+RDATE;TZID=America/Denver:20270125T173000,20270201T173000,20270208T173000,20270301T173000,20270308T173000,20270315T173000,20270322T173000,20270329T173000,20270904T173000,20270911T173000,20270913T173000,20270920T173000,20270927T173000
+CREATED:20261217
+LAST-MODIFIED:20261217
+PRIORITY:5
+SEQUENCE:2
+TRANSP:OPAQUE
+SUMMARY:R.A.D. Women
+DESCRIPTION:\nRegister for any of these classes at the link below. \n\n\n\n\n  Register now\n\n\n\n\nBasic “Mini” Class5:30-8:30 PMJanuary 25February 1, 8Spring Session5:30-8:30 PMMarch 1, 8, 15, 22, 29Fall Session5:30-8:30 PMSeptember 4, 11, 13, 20, 27Weapons/Advanced TBD\n
+URL:https://eaglemountain.gov/events/r-a-d-women-4/
+CATEGORIES:Things to do
+LOCATION:1650 E. Stagecoach Run, Eagle Mountain, UT 84005
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2025/02/Girl-Self-Defense.jpeg?ver=1775670591
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-45ebd93b65d907b7f84545b9aed9af8f@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270206T190000
+DTEND;TZID=America/Denver:20270206T213000
+DTSTAMP:20261211T114420Z
+CREATED:20261211
+LAST-MODIFIED:20261211
+PRIORITY:5
+SEQUENCE:3
+TRANSP:OPAQUE
+SUMMARY:Youth Council Sweethearts Dance
+DESCRIPTION:\nYouth Council Sweethearts Dance\n\n\n\nTeens, grab your friends and get ready for a fun night out! The Eagle Mountain Youth City Council is hosting its annual Sweethearts Dance, and every teen in Cedar Valley ages 14 to 18 is invited.\n\n\n\nAdmission is free, and so is the food. Semi-formal attire is encouraged, so dress up a little and come ready to dance.\n\n\n\nThe Youth Council plans this night to give local teens a fun, positive place to hang out, meet new people, and strengthen friendships. They believe that when teens feel more connected, schools become kinder places, with less bullying.\n\n\n\nWant to help plan events like this one? Teens interested in joining the Youth City Council can learn more at eaglemountain.gov.\n\n\n\nQuestions? Call 801-789-6600 or email info@eaglemountain.gov ( mailto:info@eaglemountain.gov ).\n\n\n\nWe can’t wait to see you there!\n
+URL:https://eaglemountain.gov/events/2027-youth-council-sweethearts-dance/
+LOCATION:1713 Erickson Knoll Ln, Eagle Mountain, UT 84005
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-d5a44bdaee01bac1c4490d1aded4c0d8@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270215T000000
+DTEND;TZID=America/Denver:20270216T000000
+DTSTAMP:20261216T142609Z
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed for Presidents Day
+DESCRIPTION:\nEagle Mountain City offices will be closed Monday, February 15, for Presidents Day. The holiday honors George Washington, Abraham Lincoln and the leaders who have served as President of the United States.\n\n\n\nQuestions? Call Customer Service at 801-789-6600 once City offices reopen. Emmie, the City’s A.I. assistant, can help 24/7, 365 days a year.\n
+URL:https://eaglemountain.gov/events/city-offices-closed-presidents-day-2027/
+CATEGORIES:Holiday,Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/city-hall-sunset-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-5eb1147cf31f1efda0047bcbfbe67783@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270412T100000
+DURATION:PT2H
+DTSTAMP:20261217T162424Z
+RDATE;TZID=America/Denver:20270412T100000,20270419T100000,20270426T100000,20270503T100000,20270510T100000,20270517T100000,20270607T100000,20270608T100000,20270609T100000,20270610T100000,20270611T100000,20270612T100000,20270809T100000,20270810T100000,20270811T100000,20270812T100000,20270813T100000,20270814T100000,20271025T100000,20271101T100000,20271108T100000,20271115T100000,20271122T100000,20271129T100000
+CREATED:20261217
+LAST-MODIFIED:20261217
+PRIORITY:5
+SEQUENCE:2
+TRANSP:OPAQUE
+SUMMARY:r.a.d. KIDS
+DESCRIPTION:\nRegister for any of these classes at the link below.\n\n\n\n\n  Register now\n\n\n\n\nSpring Daytime10 AM-12 PMApril 12, 19, 26May 3, 10, 17Summer (ages 8-12)10 AM – 12 PMJune 7, 8, 9, 10, 11, 12Summer (ages 5-7)10 AM-12 PMAugust 9, 10, 11, 12, 13, 14Fall Daytime10 AM-12 PMOctober 25November 1, 8, 15, 22, 29\n
+URL:https://eaglemountain.gov/events/r-a-d-kids-3/
+CATEGORIES:Things to do
+LOCATION:1650 E. Stagecoach Run, Eagle Mountain, UT 84005
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2024/10/kids-self-defense-scaled.jpeg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-eadd2c9c45ec261d4ae66276556fbd55@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270531T000000
+DTEND;TZID=America/Denver:20270601T000000
+DTSTAMP:20261216T142654Z
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed for Memorial Day
+DESCRIPTION:\nEagle Mountain City offices will be closed Monday, May 31, for Memorial Day. It is a day to remember and honor the men and women who gave their lives while serving in the U.S. military.\n\n\n\nQuestions? Call Customer Service at 801-789-6600 once City offices reopen. Emmie, the City’s A.I. assistant, can help 24/7, 365 days a year.\n
+URL:https://eaglemountain.gov/events/city-offices-closed-memorial-day-2027/
+CATEGORIES:Holiday,Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/city-hall-sunset-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-825ab77fe4eb3419db2fc9c6ceff7146@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270705T000000
+DTEND;TZID=America/Denver:20270706T000000
+DTSTAMP:20261216T142712Z
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed for Independence Day
+DESCRIPTION:\nWith the Fourth of July falling on a Sunday this year, Eagle Mountain City offices will be closed Monday, July 5, in observance of Independence Day. The City wishes residents a safe and happy celebration of the nation’s independence.\n\n\n\nQuestions? Call Customer Service at 801-789-6600 once City offices reopen. Emmie, the City’s A.I. assistant, can help 24/7, 365 days a year.\n
+URL:https://eaglemountain.gov/events/city-offices-closed-independence-day-2027/
+CATEGORIES:Holiday,Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/city-hall-sunset-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-950b5a3a313f74ceb036a5196ef6f735@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270723T000000
+DTEND;TZID=America/Denver:20270724T000000
+DTSTAMP:20261216T142756Z
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed for Pioneer Day
+DESCRIPTION:\nPioneer Day falls on a Saturday this year, so Eagle Mountain City offices will be closed Friday, July 23. The Utah state holiday commemorates the arrival of the first pioneers in the Salt Lake Valley on July 24, 1847.\n\n\n\nQuestions? Call Customer Service at 801-789-6600 once City offices reopen. Emmie, the City’s A.I. assistant, can help 24/7, 365 days a year.\n
+URL:https://eaglemountain.gov/events/city-offices-closed-pioneer-day-2027/
+CATEGORIES:Holiday,Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/city-hall-sunset-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-676146e02384d1b95d54608ca2c60009@eaglemountain.gov
+DTSTART;TZID=America/Denver:20270906T000000
+DTEND;TZID=America/Denver:20270907T000000
+DTSTAMP:20261216T142815Z
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed for Labor Day
+DESCRIPTION:\nEagle Mountain City offices will be closed Monday, September 6, for Labor Day. The holiday recognizes the hard work and contributions of American workers.\n\n\n\nQuestions? Call Customer Service at 801-789-6600 once City offices reopen. Emmie, the City’s A.I. assistant, can help 24/7, 365 days a year.\n
+URL:https://eaglemountain.gov/events/city-offices-closed-labor-day-2027/
+CATEGORIES:Holiday,Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/city-hall-sunset-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-d8f61eea4538fcd3385ffac099a1280c@eaglemountain.gov
+DTSTART;TZID=America/Denver:20271111T000000
+DTEND;TZID=America/Denver:20271112T000000
+DTSTAMP:20261216T142900Z
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed for Veterans Day
+DESCRIPTION:\nEagle Mountain City offices will be closed Thursday, November 11, for Veterans Day. The City joins the nation in thanking and honoring all who have served in the U.S. Armed Forces.\n\n\n\nQuestions? Call Customer Service at 801-789-6600 once City offices reopen. Emmie, the City’s A.I. assistant, can help 24/7, 365 days a year.\n
+URL:https://eaglemountain.gov/events/city-offices-closed-veterans-day-2027/
+CATEGORIES:Holiday,Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/city-hall-sunset-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-b0cf1ee86c16266cb50942fcaac40fe8@eaglemountain.gov
+DTSTART;TZID=America/Denver:20271125T000000
+DTEND;TZID=America/Denver:20271127T000000
+DTSTAMP:20261216T142919Z
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed for Thanksgiving
+DESCRIPTION:\nEagle Mountain City offices will be closed Thursday, November 25, and Friday, November 26, for the Thanksgiving holiday. The City wishes residents a happy Thanksgiving with family, friends and neighbors.\n\n\n\nQuestions? Call Customer Service at 801-789-6600 once City offices reopen. Emmie, the City’s A.I. assistant, can help 24/7, 365 days a year.\n
+URL:https://eaglemountain.gov/events/city-offices-closed-thanksgiving-2027/
+CATEGORIES:Holiday,Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/city-hall-sunset-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-ad801013f6b931f32fd2ac60bfab8126@eaglemountain.gov
+DTSTART;TZID=America/Denver:20271223T000000
+DTEND;TZID=America/Denver:20271225T000000
+DTSTAMP:20261216T143004Z
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed for Christmas
+DESCRIPTION:\nChristmas falls on a Saturday this year, so Eagle Mountain City offices will be closed Thursday, December 23, and Friday, December 24, for the Christmas holiday. The City wishes everyone a merry Christmas and a joyful holiday season.\n\n\n\nQuestions? Call Customer Service at 801-789-6600 once City offices reopen. Emmie, the City’s A.I. assistant, can help 24/7, 365 days a year.\n
+URL:https://eaglemountain.gov/events/city-offices-closed-christmas-2027/
+CATEGORIES:Holiday,Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/city-hall-sunset-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-5c268beaeaed497f6d7b38ed84745895@eaglemountain.gov
+DTSTART;TZID=America/Denver:20271231T000000
+DTEND;TZID=America/Denver:20280101T000000
+DTSTAMP:20261216T143022Z
+CREATED:20261216
+LAST-MODIFIED:20261216
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:City Offices Closed for New Year’s Day
+DESCRIPTION:\nNew Year’s Day falls on a Saturday, so Eagle Mountain City offices will be closed Friday, December 31, in observance of the holiday. The City wishes residents a happy and healthy 2028.\n\n\n\nQuestions? Call Customer Service at 801-789-6600 once City offices reopen. Emmie, the City’s A.I. assistant, can help 24/7, 365 days a year.\n
+URL:https://eaglemountain.gov/events/city-offices-closed-new-years-day-2028/
+CATEGORIES:Holiday,Office Closure
+ATTACH;FMTTYPE=image/jpeg:https://eaglemountain.gov/wp-content/uploads/2026/10/city-hall-sunset-scaled.jpg
+END:VEVENT
+END:VCALENDAR

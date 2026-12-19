@@ -35,9 +35,9 @@
      "note": "lehi-gis-maps-lehi.hub.arcgis.com: only service line inventory + flood hazard."
     },
     "events": {
-     "status": "blocked",
-     "source": "ut-events-lehi",
-     "note": "events.lehi-ut.gov returns 403. Needs a feed or permission from Lehi. Thanksgiving Point covers part."
+     "status": "live",
+     "source": "ut-events-thanksgiving-point",
+     "note": "Thanksgiving Point only (about 3 weeks ahead). Lehi city calendar still blocked (403): needs a feed or permission."
     },
     "library": {
      "status": "unchecked",
@@ -81,9 +81,9 @@
      "status": "unchecked"
     },
     "events": {
-     "status": "file",
+     "status": "live",
      "source": "ut-events-saratoga-springs",
-     "note": "Weekly via old events_scraper + import_events by hand; catalog says feed but no collector code."
+     "note": "Daily on Railway (ut-events), exported to content/lehi/events.json daily once EXPORT_DATABASE_URL is set."
     },
     "library": {
      "status": "unchecked"
@@ -123,9 +123,9 @@
      "note": "Instant app is a utilities map; dashboard is economic stats."
     },
     "events": {
-     "status": "file",
+     "status": "live",
      "source": "ut-events-eagle-mountain",
-     "note": "Old events_scraper by hand; no collector code."
+     "note": "Daily on Railway (ut-events)."
     },
     "library": {
      "status": "unchecked"
@@ -163,14 +163,14 @@
      "status": "unchecked"
     },
     "events": {
-     "status": "file",
+     "status": "live",
      "source": "ut-events-american-fork",
-     "note": "Library, aquatics, closures via old events_scraper; the catalog's other category ids are empty."
+     "note": "Categories 14, 24, 29 only; the others are empty. Daily on Railway."
     },
     "library": {
-     "status": "file",
+     "status": "live",
      "source": "ut-events-american-fork",
-     "note": "Category 29 programs and 14 closures, by hand."
+     "note": "Library programs (29) and closures (14)."
     },
     "schools": {
      "status": "unchecked"
@@ -207,7 +207,7 @@
     "events": {
      "status": "stale_source",
      "source": "ut-events-vineyard",
-     "note": "Revize JSON has nothing after Nov 30 2026: city calendar not maintained."
+     "note": "Collector runs daily (ut-events-vineyard) but the city's Revize calendar has nothing after Nov 30 2026, so it returns zero events. The run is flagged each day until the city updates it."
     },
     "library": {
      "status": "unchecked"
