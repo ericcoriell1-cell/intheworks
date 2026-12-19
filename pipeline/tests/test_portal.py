@@ -170,6 +170,64 @@ def test_watch_areas_are_personal_and_pro_only(db):
     sync(db, plan="pro")
 
 
+def test_criteria_notes_and_pipeline(db):
+    import psycopg
+    acct = account_id(db)
+    assert call(db, OWNER, "select public.portal_criteria_get(%s)", (acct,)) is None
+    c = call(db, OWNER, "select public.portal_criteria_set(%s, %s, %s, %s, %s::jsonb, true)",
+             (acct, ["Lehi"], ["Retail"], [], AREA))
+    assert c["towns"] == ["Lehi"] and c["statuses"] == ["review", "approved"] and c["alerts"] is True
+    c = call(db, OWNER, "select public.portal_criteria_set(%s, %s, %s, %s, null, false)", (acct, [], [], ["review", "building"]))
+    assert c["statuses"] == ["review", "building"] and c["bounds"] is None
+    assert call(db, OWNER, "select public.portal_criteria_get(%s)", (acct,))["alerts"] is False
+    for bad in ('["nope"]', '["review", "gone"]'):
+        with pytest.raises(psycopg.errors.Error):
+            call(db, OWNER, "select public.portal_criteria_set(%s, '{}', '{}', %s::text[], null, false)", (acct, "{" + bad.strip("[]").replace('"', "") + "}"))
+    call(db, OWNER, "select public.portal_criteria_clear(%s)", (acct,))
+    assert call(db, OWNER, "select public.portal_criteria_get(%s)", (acct,)) is None
+    # Notes are private; empty text removes; only projects in this market.
+    call(db, OWNER, "select public.portal_note_set(%s, 'P-PORTAL01', %s)", (acct, " call the engineer "))
+    ws = call(db, OWNER, "select public.portal_workspace(%s)", (acct,))
+    assert ws["notes"] == {"P-PORTAL01": "call the engineer"} and ws["shared"] is False
+    for pid in ("P-PORTAL02", "P-PORTAL03", "P-NOPE"):   # not reviewed, other market, missing
+        with pytest.raises(psycopg.errors.Error):
+            call(db, OWNER, "select public.portal_note_set(%s, %s, 'x')", (acct, pid))
+    # Pro: the stage is the caller's own.
+    call(db, OWNER, "select public.portal_stage_set(%s, 'P-PORTAL01', 'bidding')", (acct,))
+    assert call(db, OWNER, "select public.portal_workspace(%s)", (acct,))["stages"]["P-PORTAL01"]["stage"] == "bidding"
+    with pytest.raises(psycopg.errors.Error):
+        call(db, OWNER, "select public.portal_stage_set(%s, 'P-PORTAL01', 'maybe')", (acct,))
+    # Team: one shared stage per project, with who set it.
+    sync(db, plan="team")
+    assert call(db, OWNER, "select public.portal_workspace(%s)", (acct,))["stages"] == {}
+    call(db, OWNER, "select public.portal_stage_set(%s, 'P-PORTAL01', 'won')", (acct,))
+    st = call(db, OWNER, "select public.portal_workspace(%s)", (acct,))
+    assert st["shared"] is True and st["stages"]["P-PORTAL01"]["stage"] == "won" and st["stages"]["P-PORTAL01"]["by"] == "owner"
+    call(db, OWNER, "select public.portal_stage_set(%s, 'P-PORTAL01', null)", (acct,))
+    assert call(db, OWNER, "select public.portal_workspace(%s)", (acct,))["stages"] == {}
+    # Brief gets none of it, and strangers never get in.
+    sync(db, plan="brief")
+    assert call(db, OWNER, "select public.portal_criteria_get(%s)", (acct,)) is None
+    for sql in ("select public.portal_note_set(%s, 'P-PORTAL01', 'x')", "select public.portal_stage_set(%s, 'P-PORTAL01', 'won')"):
+        with pytest.raises(psycopg.errors.InsufficientPrivilege) as e:
+            call(db, OWNER, sql, (acct,))
+        assert e.value.diag.message_hint == "plan"
+    with pytest.raises(psycopg.errors.InsufficientPrivilege):
+        call(db, STRANGER, "select public.portal_workspace(%s)", (acct,))
+    sync(db, plan="pro")
+
+
+def test_meetings_feed_the_week_calendar(db):
+    import psycopg
+    acct = account_id(db)
+    meetings = call(db, OWNER, "select public.portal_meetings(%s)", (acct,))
+    assert len(meetings) == 4 and {m["city"] for m in meetings} == {"Lehi", "Saratoga Springs"}
+    with pytest.raises(psycopg.errors.InsufficientPrivilege):
+        call(db, STRANGER, "select public.portal_meetings(%s)", (acct,))
+    with pytest.raises(psycopg.errors.InsufficientPrivilege):
+        call(db, None, "select public.portal_meetings(%s)", (acct,), role="anon")
+
+
 def test_strangers_and_the_public_key_get_nothing(db):
     import psycopg
     with pytest.raises(psycopg.errors.InsufficientPrivilege):

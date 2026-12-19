@@ -59,8 +59,8 @@
     if (!demoData) demoData = await (await fetch('demo.json')).json();
     const plan = ['brief', 'pro', 'team'].includes(DEMO) ? DEMO : 'pro';
     const feats = { brief: ['issue', 'tracker', 'party_names', 'follow', 'calendar', 'map_projects', 'issue_search'] };
-    feats.pro = feats.brief.concat(['search', 'saved_views', 'watch_areas', 'alerts', 'permits', 'transfers', 'downloads', 'contacts']);
-    feats.team = feats.pro.concat(['share', 'crm_export', 'deck', 'assign', 'invoice']);
+    feats.pro = feats.brief.concat(['search', 'saved_views', 'watch_areas', 'alerts', 'permits', 'transfers', 'downloads', 'contacts', 'criteria', 'workspace']);
+    feats.team = feats.pro.concat(['share', 'crm_export', 'deck', 'assign', 'invoice', 'team_pipeline']);
     const limit = { brief: 1, pro: 2, team: 6 }[plan];
     if (name === 'portal_session') return { user: { email: 'you@example.com' }, aal: 'aal2', accounts: [{
       account_id: 'demo', name: 'Sample Builders', corridor: 'lehi', market: 'North Utah County', plan, status: 'trialing', live: true,
@@ -79,6 +79,13 @@
       demoData.areas.push(w); return w;
     }
     if (name === 'portal_delete_watch_area') { demoData.areas = (demoData.areas || []).filter((w) => w.id !== a.p_id); return null; }
+    if (name === 'portal_criteria_get') return demoData.crit || null;
+    if (name === 'portal_criteria_set') { demoData.crit = { towns: a.p_towns, types: a.p_types, statuses: a.p_statuses?.length ? a.p_statuses : ['review', 'approved'], bounds: a.p_bounds, alerts: a.p_alerts }; return demoData.crit; }
+    if (name === 'portal_criteria_clear') { demoData.crit = null; return null; }
+    if (name === 'portal_workspace') { demoData.notes = demoData.notes || {}; demoData.stages = demoData.stages || {}; return { shared: plan === 'team', notes: demoData.notes, stages: demoData.stages }; }
+    if (name === 'portal_note_set') { demoData.notes = demoData.notes || {}; const t = String(a.p_body || '').trim(); if (t) demoData.notes[a.p_project] = t; else delete demoData.notes[a.p_project]; return null; }
+    if (name === 'portal_stage_set') { demoData.stages = demoData.stages || {}; if (a.p_stage) demoData.stages[a.p_project] = { stage: a.p_stage, by: plan === 'team' ? 'you' : undefined, updated_at: new Date().toISOString() }; else delete demoData.stages[a.p_project]; return null; }
+    if (name === 'portal_meetings') return demoData.meetings || [];
     if (name === 'portal_follow') { demoData.follows = demoData.follows || {}; demoData.follows[a.p_project] = a.p_on; return a.p_on; }
     if (name === 'portal_team') return demoTeam;
     if (name === 'portal_invite') {
@@ -233,6 +240,8 @@
       if (h.startsWith('p/')) await projectPage(decodeURIComponent(h.slice(2)));
       else if (h === 'projects') await projectList();
       else if (h === 'map') await mapPage();
+      else if (h === 'mine') await minePage();
+      else if (h === 'criteria') await criteriaPage();
       else if (h === 'account') await account();
       else await week();
     } catch (e) {
@@ -243,6 +252,108 @@
     main.focus({ preventScroll: true });
   }
 
+  // My projects: starred projects, with a light pipeline (Pro and Team) and the person's own notes.
+  const stageSel = (id, cur) => `<select class="field stage" data-stage="${esc(id)}" aria-label="Pipeline stage"><option value="">No stage</option>${STAGES.map(([k, v]) => `<option value="${k}" ${cur === k ? 'selected' : ''}>${v}</option>`).join('')}</select>`;
+  async function minePage() {
+    const ps = await projects();
+    const ws = has('workspace') ? await rpc('portal_workspace', { p_account: S.acct.account_id }) : { notes: {}, stages: {} };
+    S.ws = ws;
+    const mine = ps.filter((p) => p.followed || ws.stages[p.id]);
+    const card = (p) => `<div class="pcard" data-id="${esc(p.id)}"><a class="link" href="#/p/${esc(p.id)}">${esc(p.title)}</a>${isNew(p) ? ' <span class="tag ok">New</span>' : ''}
+      <div class="muted small">${esc(p.city || '')} · ${esc(STATUS[p.status] || p.status)}${p.next_meeting ? ' · next ' + esc(day(p.next_meeting.date)) : ''}</div>
+      ${ws.notes[p.id] ? `<div class="pnote small">${esc(ws.notes[p.id].split('\n')[0].slice(0, 120))}</div>` : ''}
+      ${has('workspace') ? stageSel(p.id, ws.stages[p.id]?.stage) : ''}${ws.stages[p.id]?.by && ws.shared ? `<div class="muted small">Set by ${esc(ws.stages[p.id].by)}</div>` : ''}</div>`;
+    const wk = has('workspace');
+    const cols = wk ? [['', 'Starred'], ...STAGES] : [['', 'Starred']];
+    main.innerHTML = `<div class="kicker">${esc(S.acct.market)}</div><h1>My projects</h1>
+      <p class="soft">${wk ? (ws.shared ? 'Stars are yours. Pipeline stages are shared with your team. Notes are private to you.' : 'Stars, pipeline stages and notes are private to you.') : 'Star a project to keep it here. Pipeline stages and notes come with <b>Pro</b>.'}
+        ${wk ? 'Drag a card to another lane to change its stage.' : ''}</p>
+      ${mine.length ? '' : '<div class="note">Nothing here yet. Tap the ☆ next to a project on the Projects tab or open one and press Follow. It lands in Starred, and you can drag it along your pipeline.</div>'}
+      <div class="board">${cols.map(([k, v]) => { const items = mine.filter((p) => (ws.stages[p.id]?.stage || '') === k);
+        return `<section class="bcol" data-lane="${k}"><h2>${esc(v)} <span class="muted small">${items.length}</span></h2>${items.map(card).join('')}<p class="muted small empty">${k ? 'Drop a project here' : 'Starred projects wait here'}</p></section>`; }).join('')}</div>`;
+    if (wk) {
+      main.querySelectorAll('.pcard').forEach((c) => { c.draggable = true; c.ondragstart = (e) => { e.dataTransfer.setData('text/plain', c.dataset.id); e.dataTransfer.effectAllowed = 'move'; c.classList.add('drag'); }; c.ondragend = () => c.classList.remove('drag'); });
+      main.querySelectorAll('.bcol').forEach((l) => {
+        l.ondragover = (e) => { e.preventDefault(); l.classList.add('over'); };
+        l.ondragleave = () => l.classList.remove('over');
+        l.ondrop = async (e) => {
+          e.preventDefault(); l.classList.remove('over');
+          const id = e.dataTransfer.getData('text/plain'), p = ps.find((x) => x.id === id); if (!p) return;
+          try {
+            if (!l.dataset.lane && !p.followed) { await rpc('portal_follow', { p_account: S.acct.account_id, p_project: id, p_on: true }); p.followed = true; }
+            await rpc('portal_stage_set', { p_account: S.acct.account_id, p_project: id, p_stage: l.dataset.lane || null }); minePage();
+          } catch (er) { toast(er.message); }
+        };
+      });
+    }
+    main.querySelectorAll('[data-stage]').forEach((sel) => sel.onchange = async () => {
+      try { await rpc('portal_stage_set', { p_account: S.acct.account_id, p_project: sel.dataset.stage, p_stage: sel.value || null }); toast('Saved.'); minePage(); }
+      catch (e) { toast(e.message); }
+    });
+  }
+
+  // My criteria: a short walk-through. The result drives Top opportunities on the map.
+  async function criteriaPage() {
+    const ps = await projects();
+    if (!has('criteria')) { main.innerHTML = `<h1>My criteria</h1><div class="note">Saved criteria come with <b>Pro</b>. Tell Zoned your towns, project types and stages once, and Top opportunities fills itself with new matches. <a href="${CFG.site}/pricing/">See plans</a></div>`; return; }
+    const saved = await rpc('portal_criteria_get', { p_account: S.acct.account_id });
+    const towns = [...new Set(ps.map((p) => p.city).filter(Boolean))].sort();
+    const ctypes = [...new Set(ps.map((p) => p.type).filter((t) => t && !NOT_COMMERCIAL.has(t)))].sort();
+    const d = { towns: new Set(saved?.towns || []), types: new Set(saved?.types || []), st: new Set(saved?.statuses?.length ? saved.statuses : ['review', 'approved']), bounds: saved?.bounds || null, alerts: !!saved?.alerts };
+    const ST = [['review', 'In review'], ['approved', 'Approved'], ['building', 'Under construction'], ['done', 'Open or finished']];
+    const STEPS = [['Choose your towns', 'Pick the towns you work in. Leave all unchecked to cover every town.'],
+      ['Choose your project types', 'Pick the kinds of projects you want. Leave all unchecked for every commercial type.'],
+      ['Choose your stages', 'Most people want projects still in review or approved, before construction starts.'],
+      ['Narrow it to an area (optional)', 'Move and zoom the map to the area you care about, then press Use this view. Skip this step to cover the whole market.'],
+      ['Get told about new matches', 'Review your choices, then save.']];
+    let step = 0, cmap = null;
+    const draft = () => ({ towns: [...d.towns], types: [...d.types], statuses: [...d.st], bounds: d.bounds });
+    const nm = () => ps.filter((p) => matches(p, draft())).length;
+    const list = (name, items, set) => `<div class="chks">${items.map(([k, v]) => `<label class="chk"><input type="checkbox" name="${name}" value="${esc(k)}" ${set.has(k) ? 'checked' : ''}> ${esc(v)}</label>`).join('')}</div>`;
+    const sum = (set, all) => set.size ? [...set].join(', ') : all;
+    async function render() {
+      if (cmap) { cmap.remove(); cmap = null; }
+      const [h, t] = STEPS[step];
+      const body = [() => list('towns', towns.map((x) => [x, x]), d.towns), () => list('types', ctypes.map((x) => [x, x]), d.types), () => list('st', ST, d.st),
+        () => '<div id="cm" class="cmap"></div><p class="small" id="cat"></p><div class="crbtns"><button type="button" class="ghost" id="cuse">Use this view</button><button type="button" class="ghost" id="cclr">Cover the whole market</button></div>',
+        () => `<dl class="mini"><dt>Towns</dt><dd>${esc(sum(d.towns, 'All towns'))}</dd><dt>Types</dt><dd>${esc(sum(d.types, 'All commercial types'))}</dd>
+          <dt>Stages</dt><dd>${esc(ST.filter(([k]) => d.st.has(k)).map(([, v]) => v).join(', ') || 'In review, Approved')}</dd><dt>Area</dt><dd>${d.bounds ? 'The area you chose on the map' : 'Whole market'}</dd></dl>
+          <label class="crrow"><input type="checkbox" id="cal" ${d.alerts ? 'checked' : ''}> Alert me the same day a new match is posted <span class="muted small">(we save this now; alerts switch on when they launch)</span></label>
+          <p class="muted small">New matches are tagged <span class="tag ok">New</span> for a week. Project size isn't a choice yet because city filings don't list one.</p>`][step]();
+      main.innerHTML = `<div class="kicker">Step ${step + 1} of ${STEPS.length}</div><h1>${h}</h1><p class="soft">${t}</p>
+        <div class="crwiz">${body}</div>
+        <p class="crcount" id="cn"></p>
+        <div class="crbtns">${step ? '<button class="ghost" id="cback">Back</button>' : ''}${step < STEPS.length - 1 ? '<button class="btn" id="cnext">Next</button>' : '<button class="btn" id="csave">Save my criteria</button>'}
+          ${saved || step === STEPS.length - 1 ? '<button class="ghost" id="creset">Start over with the default view</button>' : ''}</div>`;
+      const upd = () => { $('#cn').textContent = `${nm()} project${nm() === 1 ? '' : 's'} match so far.`; };
+      upd();
+      main.querySelectorAll('.chks input').forEach((i) => i.onchange = () => { const set = { towns: d.towns, types: d.types, st: d.st }[i.name]; i.checked ? set.add(i.value) : set.delete(i.value); upd(); });
+      if ($('#cal')) $('#cal').onchange = (e) => { d.alerts = e.target.checked; };
+      if ($('#cback')) $('#cback').onclick = () => { step--; render(); };
+      if ($('#cnext')) $('#cnext').onclick = () => { step++; render(); };
+      $('#creset')?.addEventListener('click', async () => { try { await rpc('portal_criteria_clear', { p_account: S.acct.account_id }); toast('Back to the default view.'); location.hash = '#/map'; } catch (e) { toast(e.message); } });
+      if ($('#csave')) $('#csave').onclick = async () => {
+        try {
+          await rpc('portal_criteria_set', { p_account: S.acct.account_id, p_towns: [...d.towns], p_types: [...d.types], p_statuses: [...d.st], p_bounds: d.bounds, p_alerts: d.alerts });
+          S.mv = 'top'; toast('Saved. Top opportunities now follows your criteria.'); location.hash = '#/map';
+        } catch (er) { toast(er.hint === 'plan' ? 'Saved criteria come with Pro.' : er.message); }
+      };
+      if (step === 3) {
+        try { await loadMapLib(); } catch (e) { $('#cm').innerHTML = `<p class="err" style="padding:16px">${esc(e.message)}</p>`; return; }
+        if (!$('#cm')) return;
+        cmap = new maplibregl.Map({ container: 'cm', style: 'https://tiles.openfreemap.org/styles/positron', attributionControl: { compact: true } });
+        cmap.addControl(new maplibregl.NavigationControl({ showCompass: false }));
+        const box = d.bounds ? [[d.bounds[0], d.bounds[1]], [d.bounds[2], d.bounds[3]]] : (() => { const l = ps.filter((p) => p.geometry).map((p) => bbox(p.geometry)); const a = l.reduce((m, b) => [Math.min(m[0], b[0]), Math.min(m[1], b[1]), Math.max(m[2], b[2]), Math.max(m[3], b[3])], [180, 90, -180, -90]); return [[a[0], a[1]], [a[2], a[3]]]; })();
+        cmap.fitBounds(box, { padding: 30, duration: 0 });
+        const say = () => { $('#cat').textContent = d.bounds ? 'Using the area you set. Projects outside it won\'t show.' : 'Covering the whole market.'; };
+        say();
+        $('#cuse').onclick = () => { const v = cmap.getBounds(), r = (n) => Math.round(n * 1e5) / 1e5; d.bounds = [r(v.getWest()), r(v.getSouth()), r(v.getEast()), r(v.getNorth())]; say(); upd(); };
+        $('#cclr').onclick = () => { d.bounds = null; say(); upd(); };
+      }
+    }
+    render();
+  }
+
   async function week() {
     const ps = await projects();
     const today = iso(), soon = iso(45), recent = iso(-14);
@@ -250,6 +361,7 @@
     const changed = ps.filter((p) => (p.last_seen || '') >= iso(-7)).length;
     const events = [];
     ps.forEach((p) => (p.milestones || []).forEach((m) => events.push({ ...m, p })));
+    const meetings = (await rpc('portal_meetings', { p_account: S.acct.account_id })) || [];
     const upcoming = events.filter((e) => e.date >= today && e.date <= soon).sort((a, b) => a.date.localeCompare(b.date));
     const past = events.filter((e) => e.date < today && e.date >= recent).sort((a, b) => b.date.localeCompare(a.date));
     const list = upcoming.length ? upcoming : past;
@@ -263,6 +375,7 @@
         <div class="stat"><b>${count('approved')}</b><span>Approved, not yet building</span></div>
         <div class="stat"><b>${count('building')}</b><span>Under construction</span></div>
       </div>
+      <section class="card wkcal" id="wk"></section>
       <div class="cols"><section class="card wide"><h2>${upcoming.length ? 'Coming up on agendas' : 'Recently on agendas'}</h2>
         <p class="muted small">From city agendas and project milestones. The city's posting is the official record.</p>
         ${list.slice(0, 12).map((e) => `<div class="row"><div class="when">${day(e.date)}</div><div><a class="link" href="#/p/${esc(e.p.id)}">${esc(e.p.title)}</a>
@@ -274,6 +387,31 @@
           : '<p class="soft">Tap the star on any project to follow it. Its hearings go into your private calendar feed.</p>'}
         <p style="margin-top:12px"><a href="#/projects">All ${ps.length} projects</a></p>
       </section></div>`;
+    // Calendar week: meetings (with agenda links and the projects on each agenda) and project milestones, on their days.
+    const byId = Object.fromEntries(ps.map((p) => [p.id, p]));
+    const onAgenda = new Set(meetings.flatMap((m) => (m.projects || []).map((id) => m.date + id)));
+    const evs = [...meetings.map((m) => ({ ...m, kind: 'meeting' })), ...events.filter((e) => !onAgenda.has(e.date + e.p.id)).map((e) => ({ date: e.date, kind: 'project', label: e.label, p: e.p, body: e.body }))];
+    const monOff = -((new Date().getDay() + 6) % 7);
+    const wkday = (d) => { const [y, m, dd] = d.split('-'); return `${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(+y, +m - 1, +dd).getDay()]} ${MON[+m - 1]} ${+dd}`; };
+    const evHtml = (e) => e.kind === 'project'
+      ? `<a class="ev pj" href="#/p/${esc(e.p.id)}"><b>${esc(e.label)}</b><span class="small muted">${esc(e.p.title)}${e.p.city ? ' · ' + esc(e.p.city) : ''}</span></a>`
+      : `<details class="ev mt"><summary><b>${esc(e.city)} ${esc(e.body)}</b><span class="small muted">${esc(e.time || '')}${e.confirmed ? '' : ' · expected'}</span></summary>
+          <div class="evbody small">${e.highlights ? `<p>${esc(e.highlights)}</p>` : ''}
+          ${(e.projects || []).filter((id) => byId[id]).map((id) => `<a class="link" href="#/p/${esc(id)}">${esc(byId[id].title)}</a>`).join('<br>')}
+          ${e.agenda ? `<p style="margin-top:6px"><a href="${esc(e.agenda)}" rel="noopener" target="_blank">City agenda</a> <span class="muted">(the city's posting is the official record)</span></p>` : ''}</div></details>`;
+    S.wk = S.wk || 0;
+    const calDraw = () => {
+      const days = Array.from({ length: 7 }, (_, i) => iso(monOff + 7 * S.wk + i));
+      const inWeek = days.reduce((n, d) => n + evs.filter((e) => e.date === d).length, 0);
+      const next = evs.map((e) => e.date).filter((d) => d > days[6]).sort()[0];
+      $('#wk').innerHTML = `<div class="wkhead"><h2>${S.wk === 0 ? 'This week' : `Week of ${day(days[0])}`}</h2><span class="grow"></span>
+          <button class="ghost small" data-w="-1" aria-label="Previous week">‹ Prev</button><button class="ghost small" data-w="0">This week</button><button class="ghost small" data-w="1" aria-label="Next week">Next ›</button></div>
+        <div class="wkgrid">${days.map((d) => `<div class="wkday ${d === today ? 'today' : ''}"><div class="wkdate">${wkday(d)}</div>${evs.filter((e) => e.date === d).sort((a, b) => (a.kind > b.kind) - (a.kind < b.kind)).map(evHtml).join('') || '<div class="muted small">Nothing dated</div>'}</div>`).join('')}</div>
+        ${inWeek ? '' : `<p class="muted small">Nothing dated this week.${next ? ` <button class="ghost small" id="wknext">Jump to ${esc(day(next))}</button>` : ''}</p>`}`;
+      main.querySelectorAll('[data-w]').forEach((b) => b.onclick = () => { S.wk = b.dataset.w === '0' ? 0 : S.wk + +b.dataset.w; calDraw(); });
+      if ($('#wknext')) $('#wknext').onclick = () => { const t = new Date(next + 'T12:00:00'), n = new Date(); n.setHours(12, 0, 0, 0); S.wk = Math.floor(Math.round((t - n) / 864e5 - monOff) / 7); calDraw(); };
+    };
+    calDraw();
   }
 
   function followBtn(p) {
@@ -294,15 +432,17 @@
     const cities = ['All', ...[...new Set(ps.map((p) => p.city).filter(Boolean))].sort()];
     const types = [...new Set(ps.map((p) => p.type).filter(Boolean))].sort();
     const search = has('search');
+    let shownRows = [];
     const draw = () => {
       const f = S.f, q = f.q.toLowerCase();
-      const rows = ps.filter((p) => (f.city === 'All' || p.city === f.city)
+      const rows = shownRows = ps.filter((p) => (f.city === 'All' || p.city === f.city)
         && (!search || ((!f.type || p.type === f.type) && (!f.status || p.status === f.status)
           && (!q || [p.title, p.address, p.summary, p.id, p.application_no, ...(p.parcels || []), ...(p.parties || []).map((x) => x.name)].join(' ').toLowerCase().includes(q)))));
       $('#rows').innerHTML = rows.map((p) => `<tr><td><a class="link" href="#/p/${esc(p.id)}">${esc(p.title)}</a><div class="muted small">${esc(p.address || '')}</div></td>
         <td>${esc(p.city || '')}</td><td>${esc(p.type || '')}</td><td>${chip(p.status)}</td><td class="small" style="font-family:var(--mono)">${day(p.last_seen)}</td><td>${followBtn(p)}</td></tr>`).join('')
         || '<tr><td colspan="6" class="muted">No projects match.</td></tr>';
       $('#n').textContent = `${rows.length} of ${ps.length}`;
+      $('#exs').textContent = `Export this list (${rows.length})`; $('#exf').textContent = `Export favorites (${ps.filter((p) => p.followed).length})`;
       main.querySelectorAll('[data-city]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.city === f.city)));
       wireFollow(draw);
     };
@@ -312,7 +452,10 @@
         <select class="field" id="ty" aria-label="Type"><option value="">All types</option>${types.map((t) => `<option ${t === S.f.type ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
         <select class="field" id="st" aria-label="Status"><option value="">All statuses</option>${Object.entries(STATUS).map(([k, v]) => `<option value="${k}" ${k === S.f.status ? 'selected' : ''}>${v}</option>`).join('')}</select></div>`
       : '<div class="note">Brief shows every project, newest first, by town. Search, filters and downloads come with <b>Pro</b>.</div>'}
-      <p class="muted small" id="n"></p>
+      <div class="exbar"><p class="muted small" id="n"></p><span class="grow"></span>
+        <button class="ghost small" id="exs" title="Downloads the projects listed below, with your town, search and filter choices applied"></button>
+        <button class="ghost small" id="exf" title="Downloads every project you've starred"></button></div>
+      <p class="muted small" id="exh">Export this list downloads exactly the projects shown below, with your filters applied. Export favorites downloads the projects you've starred.</p>
       <div class="tablebox"><table><thead><tr><th style="width:40%">Project</th><th>Town</th><th>Type</th><th>Status</th><th>Updated</th><th>Follow</th></tr></thead><tbody id="rows"></tbody></table></div>`;
     main.querySelectorAll('[data-city]').forEach((b) => b.onclick = () => { S.f.city = b.dataset.city; draw(); });
     if (search) {
@@ -320,6 +463,13 @@
       $('#ty').onchange = (e) => { S.f.type = e.target.value; draw(); };
       $('#st').onchange = (e) => { S.f.status = e.target.value; draw(); };
     }
+    const dl = (rows, what) => {
+      if (!has('downloads')) return toast('Downloads come with Pro.');
+      if (!rows.length) return toast(`No ${what} to export.`);
+      exportCsv(rows); toast(`Exported ${rows.length} project${rows.length === 1 ? '' : 's'}.`);
+    };
+    $('#exs').onclick = () => dl(shownRows, 'projects in this list');
+    $('#exf').onclick = () => dl(ps.filter((p) => p.followed), 'favorites (tap a star first)');
     draw();
   }
 
@@ -355,10 +505,22 @@
   const TOP_N = 8;
   const isCommercial = (p) => !!p.type && !NOT_COMMERCIAL.has(p.type);
   // Commercial, not built yet. Soonest decision meeting first, then under review before approved, then newest.
-  function topPicks(ps) {
-    return ps.filter((p) => isCommercial(p) && p.status in AHEAD && p.geometry)
+  const isNew = (p) => (p.first_seen || '') >= iso(-7);
+  const STAGES = [['watching', 'Watching'], ['contacted', 'Contacted'], ['bidding', 'Bidding'], ['won', 'Won'], ['lost', 'Lost']];
+  // Without saved criteria: commercial, not built yet. With them: the person's own towns, types, stages and optional map area.
+  function matches(p, c) {
+    if (!p.geometry) return false;
+    if (!c) return isCommercial(p) && p.status in AHEAD;
+    if (!(c.statuses?.length ? c.statuses : ['review', 'approved']).includes(p.status)) return false;
+    if (c.towns?.length && !c.towns.includes(p.city)) return false;
+    if (!(c.types?.length ? c.types.includes(p.type) : isCommercial(p))) return false;
+    if (c.bounds) { const b = bbox(p.geometry), x = (b[0] + b[2]) / 2, y = (b[1] + b[3]) / 2; if (x < c.bounds[0] || x > c.bounds[2] || y < c.bounds[1] || y > c.bounds[3]) return false; }
+    return true;
+  }
+  function topPicks(ps, c) {
+    return ps.filter((p) => matches(p, c))
       .sort((a, b) => (a.next_meeting?.date || '9999').localeCompare(b.next_meeting?.date || '9999')
-        || AHEAD[a.status] - AHEAD[b.status] || (b.last_seen || '').localeCompare(a.last_seen || ''))
+        || (AHEAD[a.status] ?? 2) - (AHEAD[b.status] ?? 2) || (b.last_seen || '').localeCompare(a.last_seen || ''))
       .slice(0, TOP_N);
   }
   const partyOf = (p, role) => (p.parties || []).filter((x) => x.role === role);
@@ -394,25 +556,16 @@
     const mf = S.mf || (S.mf = { towns: new Set(), status: new Set(MAP_STATUS.map(([k]) => k)) });
     if (!S.mv) S.mv = 'top';
     const placed = ps.filter((p) => p.geometry).map((p) => ({ p, b: bbox(p.geometry) }));
-    const picks = topPicks(ps);
-    const areas = has('watch_areas') ? (await rpc('portal_watch_areas', { p_account: S.acct.account_id }) || []) : [];
+    const crit = has('criteria') ? await rpc('portal_criteria_get', { p_account: S.acct.account_id }) : null;
+    const picks = topPicks(ps, crit);
+    const nMatch = ps.filter((p) => matches(p, crit)).length;
     const count = (k) => ps.filter((p) => p.status === k && (!mf.towns.size || mf.towns.has(p.city))).length;
-    main.innerHTML = `<section class="aha">
-        <div class="ahatxt"><div class="kicker" id="kick"></div><h1 id="headline"></h1><p class="muted" id="subline"></p></div>
-        <div class="ahabtns">
-          <button class="btn big" id="exp"></button>
-          <button class="btn big alt" id="wa">Save this watch area</button>
-        </div>
-      </section>
-      <div class="viewsw" role="group" aria-label="View"><button class="pill" data-v="top">Top opportunities</button><button class="pill" data-v="all">All projects</button></div>
-      <p class="note" id="upsell" hidden>Export and watch areas come with <b>Pro</b>. Brief shows every project and the names on the filings. <a href="${CFG.site}/pricing/">See plans</a></p>
-      <form class="waform" id="waf" hidden><label>Name this area <input class="field" id="wan" maxlength="80" required></label>
-        <button class="btn">Save</button><button type="button" class="ghost" id="wax">Cancel</button></form>
-      <div class="areas" id="areas" ${areas.length ? '' : 'hidden'}><span class="muted small">Saved areas:</span>${areas.map((w) =>
-        `<span class="area"><button class="pill" data-a="${esc(w.id)}">${esc(w.name)}</button><button class="x" data-d="${esc(w.id)}" aria-label="Remove ${esc(w.name)}">×</button></span>`).join('')}</div>
+    main.innerHTML = `<div class="maptool"><div class="viewsw" role="group" aria-label="View"><button class="pill" data-v="top">Top opportunities</button><button class="pill" data-v="all">All projects</button></div>
+        <a class="ghost small" href="#/criteria">${crit ? 'Edit my criteria' : 'Set my criteria'}</a></div>
       <div class="mapgrid">
         <div class="mapbox"><div id="map" role="region" aria-label="Project map"></div></div>
         <aside class="mapside">
+          <h2 id="sh" class="sidehead"></h2>
           <div id="filters">
             <details class="townsel" id="towns"><summary class="field"><span id="townlbl"></span></summary>
               <div class="townmenu">${towns.map((t) => `<label><input type="checkbox" value="${esc(t)}" ${mf.towns.has(t) ? 'checked' : ''}> ${esc(t)}</label>`).join('')}
@@ -425,7 +578,7 @@
         </aside>
       </div>`;
     const keep = (p) => mf.status.has(p.status) && (!mf.towns.size || mf.towns.has(p.city));
-    let map, rows = [];
+    let map;
     const fitTo = (list) => {
       if (!map || !list.length) return;
       const all = list.reduce((a, { b }) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])], [180, 90, -180, -90]);
@@ -447,34 +600,28 @@
       });
       if (map && map.getSource('p')) map.getSource('p').setData({ type: 'FeatureCollection', features: shown.filter(({ p }) => !top || p.geometry.type !== 'Point').map(({ p }) => ({ type: 'Feature', id: p.id, geometry: p.geometry, properties: { id: p.id, title: p.title, status: p.status } })) });
       if (top) {
-        rows = picks;
-        $('#kick').textContent = 'Start here';
-        $('#headline').textContent = `${picks.length} commercial projects ahead of construction in ${S.acct.market}`;
-        $('#subline').textContent = 'Soonest decision meeting first. Applicant, contractor and meeting date for each, ready to export.';
-        $('#mn').textContent = `Top ${picks.length} of ${ps.filter((p) => isCommercial(p) && p.status in AHEAD && p.geometry).length} with a mapped location`;
+        $('#sh').textContent = crit ? `${nMatch} project${nMatch === 1 ? '' : 's'} match your criteria` : 'Top commercial opportunities';
+        $('#mn').textContent = `Top ${picks.length} of ${nMatch} with a mapped location`;
         $('#ml').className = 'mlist picks';
         $('#ml').innerHTML = picks.map((p, i) => `<li><span class="rk">${i + 1}</span><div>
-          <a class="link" href="#/p/${esc(p.id)}">${esc(p.title)}</a>
+          <a class="link" href="#/p/${esc(p.id)}">${esc(p.title)}</a>${isNew(p) ? ' <span class="tag ok">New</span>' : ''}
           <div class="muted small">${esc(p.city || '')} · ${esc(p.type || '')} · ${chip(p.status)}</div>
           <dl class="mini"><dt>Applicant</dt><dd>${partyHtml(p, 'applicant')}</dd><dt>Contractor</dt><dd>${partyHtml(p, 'general_contractor')}</dd><dt>Next meeting</dt><dd>${meetingHtml(p)}</dd></dl></div></li>`).join('')
-          || '<li class="muted small">No commercial projects are waiting on a decision right now.</li>';
+          || `<li class="muted small">${crit ? 'Nothing matches your criteria right now. New matches will show here.' : 'No commercial projects are waiting on a decision right now.'}</li>`;
       } else {
         let inView = shown;
         if (map) {
           const v = map.getBounds(), w = v.getWest(), so = v.getSouth(), e = v.getEast(), n = v.getNorth();
           inView = shown.filter(({ b }) => b[0] <= e && b[2] >= w && b[1] <= n && b[3] >= so);
         }
-        rows = inView.map((x) => x.p);
+        const rows = inView.map((x) => x.p);
         const off = ps.filter((p) => !p.geometry && keep(p)).length;
-        $('#kick').textContent = 'All projects';
-        $('#headline').textContent = `${rows.length} project${rows.length === 1 ? '' : 's'} on screen`;
-        $('#subline').textContent = 'Move or zoom the map and the list follows.';
+        $('#sh').textContent = `${rows.length} project${rows.length === 1 ? '' : 's'} on screen`;
         $('#mn').textContent = off ? `${off} not on the map yet` : '';
         $('#ml').className = 'mlist';
         $('#ml').innerHTML = rows.map((p) => `<li><a class="link" href="#/p/${esc(p.id)}"><span class="dot" style="background:${MAP_COLOR[p.status] || '#999'}"></span>${esc(p.title)}</a>
           <div class="muted small">${esc(p.city || '')}${p.type ? ' · ' + esc(p.type) : ''}</div></li>`).join('') || '<li class="muted small">Nothing here. Zoom out or move the map.</li>';
       }
-      $('#exp').textContent = `Export this view to CSV${rows.length ? ` (${rows.length})` : ''}`;
     };
     main.querySelectorAll('[data-v]').forEach((b) => b.onclick = () => { S.mv = b.dataset.v; draw(); fitTo(S.mv === 'top' ? placed.filter((x) => picks.includes(x.p)) : placed); });
     main.querySelectorAll('#towns input').forEach((i) => i.onchange = () => { i.checked ? mf.towns.add(i.value) : mf.towns.delete(i.value); draw(); });
@@ -482,40 +629,12 @@
     document.addEventListener('click', function close(e) { const d = $('#towns'); if (!d) return document.removeEventListener('click', close); if (!d.contains(e.target)) d.open = false; });
     main.querySelectorAll('.stgrid input').forEach((i) => i.onchange = () => { i.checked ? mf.status.add(i.value) : mf.status.delete(i.value); draw(); });
 
-    const upsell = () => { $('#upsell').hidden = false; $('#upsell').scrollIntoView({ block: 'nearest' }); };
-    $('#exp').onclick = () => { if (!has('downloads')) return upsell(); if (!rows.length) return toast('Nothing to export in this view.'); exportCsv(rows); toast(`Exported ${rows.length} project${rows.length === 1 ? '' : 's'}.`); };
-    $('#wa').onclick = () => {
-      if (!has('watch_areas')) return upsell();
-      $('#wan').value = S.mv === 'top' ? `Top commercial, ${S.acct.market}` : (mf.towns.size ? [...mf.towns].join(', ') : S.acct.market);
-      $('#waf').hidden = false; $('#wan').focus(); $('#wan').select();
-    };
-    $('#wax').onclick = () => { $('#waf').hidden = true; };
-    $('#waf').onsubmit = async (ev) => {
-      ev.preventDefault();
-      if (!map) return toast('The map is still loading.');
-      const v = map.getBounds(), r = (n) => Math.round(n * 1e5) / 1e5;
-      const btn = ev.submitter; btn.disabled = true;
-      try {
-        await rpc('portal_save_watch_area', { p_account: S.acct.account_id, p_name: $('#wan').value, p_bounds: [r(v.getWest()), r(v.getSouth()), r(v.getEast()), r(v.getNorth())],
-          p_filters: { view: S.mv, towns: [...mf.towns], statuses: [...mf.status] } });
-        toast('Saved to your watch areas. Alerts for saved areas switch on with the next update.');
-        S.pendingArea = null; return mapPage();
-      } catch (e) { toast(e.message); btn.disabled = false; }
-    };
-    main.querySelectorAll('[data-a]').forEach((b) => b.onclick = () => {
-      const w = areas.find((x) => x.id === b.dataset.a); if (!w) return;
-      S.mv = 'all'; mf.towns = new Set(w.filters?.towns || []); mf.status = new Set(w.filters?.statuses?.length ? w.filters.statuses : MAP_STATUS.map(([k]) => k));
-      S.pendingArea = w.bounds; mapPage();
-    });
-    main.querySelectorAll('[data-d]').forEach((b) => b.onclick = async () => { await rpc('portal_delete_watch_area', { p_account: S.acct.account_id, p_id: b.dataset.d }); toast('Removed.'); mapPage(); });
-
     draw();
     try { await loadMapLib(); } catch (e) { $('#map').innerHTML = `<p class="err" style="padding:16px">${esc(e.message)}. The list still works.</p>`; return; }
     if (!$('#map')) return;   // left the page while the map loaded
     map = new maplibregl.Map({ container: 'map', style: 'https://tiles.openfreemap.org/styles/positron', attributionControl: { compact: true } });
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }));
-    if (S.pendingArea) { const [w, s2, e, n] = S.pendingArea; map.fitBounds([[w, s2], [e, n]], { duration: 0 }); S.pendingArea = null; }
-    else fitTo(S.mv === 'top' ? placed.filter((x) => picks.includes(x.p)) : placed);
+    fitTo(S.mv === 'top' ? placed.filter((x) => picks.includes(x.p)) : placed);
     map.on('load', () => {
       const color = ['match', ['get', 'status'], ...Object.entries(MAP_COLOR).flat(), '#999'];
       map.addSource('p', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
@@ -536,6 +655,7 @@
     const p = (await projects()).find((x) => x.id === id);
     if (!p) { main.innerHTML = '<p>That project isn\'t in your corridor. <a href="#/projects">All projects</a></p>'; return; }
     const d = p.decider || {};
+    const ws = has('workspace') ? await rpc('portal_workspace', { p_account: S.acct.account_id }) : { notes: {}, stages: {} };
     const ms = (p.milestones || []).map((m) => `<div class="row"><div class="when">${day(m.date)}</div><div>${esc(m.label)}${m.body ? `<div class="muted small">${esc(m.body)}</div>` : ''}</div></div>`).join('');
     const src = (p.sources || []).map((s) => `<div class="row"><div class="when">${day(s.date)}</div><div><a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.label || 'City document')}</a></div></div>`).join('');
     const ut = S.acct.corridor === 'lehi';
@@ -555,6 +675,11 @@
       </div><aside style="display:flex;flex-direction:column;gap:20px">
         <section class="card"><button class="btn" style="width:100%" data-followbig="1">${p.followed ? '★ Following' : '☆ Follow this project'}</button>
           <p class="small soft" style="margin-top:10px">Followed projects' hearings go into your private calendar feed (Team and billing).</p></section>
+        ${has('workspace') ? `<section class="card"><h2>Your workspace</h2>
+          <label class="small muted" for="pstage">Pipeline stage${ws.shared ? ' (shared with your team)' : ''}</label>${stageSel(p.id, ws.stages[p.id]?.stage).replace('class="field stage"', 'class="field stage" id="pstage"')}
+          <label class="small muted" for="pnote" style="display:block;margin-top:10px">Private note</label>
+          <textarea class="field" id="pnote" rows="5" maxlength="4000" placeholder="Who you called, what to bid, anything to remember">${esc(ws.notes[p.id] || '')}</textarea>
+          <button class="btn" id="pnsave" style="margin-top:8px">Save note</button></section>` : ''}
         <section class="card"><h2>Details</h2><dl>
           ${p.address ? `<div class="kv"><dt>Address</dt><dd>${esc(p.address)}${map ? ` · <a href="${map}" rel="noopener" target="_blank">Map</a>` : ''}</dd></div>` : ''}
           ${parcels ? `<div class="kv"><dt>Parcels</dt><dd>${parcels}</dd></div>` : ''}
@@ -564,6 +689,10 @@
             ${d.comment ? `<div class="small muted">${esc(d.comment)}</div>` : ''}</dd></div></dl></section>
         <section class="card"><h2>Names on the filings</h2>${parties || '<p class="soft small">Applicant and engineer names appear here as they are read from city filings.</p>'}${contactNote}</section>
       </aside></div>`;
+    const ps0 = main.querySelector('#pstage');
+    if (ps0) ps0.onchange = async () => { try { await rpc('portal_stage_set', { p_account: S.acct.account_id, p_project: p.id, p_stage: ps0.value || null }); toast('Saved.'); } catch (e) { toast(e.message); } };
+    const pn = main.querySelector('#pnsave');
+    if (pn) pn.onclick = async () => { try { await rpc('portal_note_set', { p_account: S.acct.account_id, p_project: p.id, p_body: main.querySelector('#pnote').value }); toast('Note saved.'); } catch (e) { toast(e.message); } };
     const b = main.querySelector('[data-followbig]');
     b.onclick = async () => {
       b.disabled = true;
