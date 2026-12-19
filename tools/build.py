@@ -394,8 +394,8 @@ def parcel_link(pid):
 def zoned_banner(p):
     """Pro upsell on project pages for people who work on or near projects. The claim is about when a project
     first appears (a city agenda), which the project record supports; we have no data for a lead time in months."""
-    if p.get("status") == "done":
-        return ""
+    if p.get("status") == "done" or p.get("type") not in zoned.COMMERCIAL:
+        return ""  # commercial project types only: that is who Zoned is for
     return ('<aside class="zbanner"><div><b>Are you a local contractor, broker or lender?</b>'
             '<span>Zoned shows you projects like this one when they first reach a city agenda, before the permit.</span></div>'
             '<a class="btn dark" href="https://zoned.intheworksnews.com/?ref=project">See Zoned &rarr;</a></aside>')
