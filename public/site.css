@@ -459,3 +459,17 @@ nav a.zn:hover{background:#000;color:#F6C460}
 .zbanner b{display:block;color:var(--ink)}
 .zbanner span{display:block;margin-top:4px;color:#33403B;font-size:15px}
 .zbanner .btn{margin:0;white-space:nowrap}
+/* Map: projects with no published location, and the legend for pin styles */
+.noaddr{margin-top:14px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.noaddr>summary{cursor:pointer;padding:12px 14px;font-weight:600;list-style:none}
+.noaddr>summary::-webkit-details-marker{display:none}
+.noaddr>summary::before{content:"▸ ";color:var(--muted)}
+.noaddr[open]>summary::before{content:"▾ "}
+.noaddr>summary b{background:var(--line);border-radius:999px;padding:1px 8px;font-size:13px;margin-left:6px}
+.noaddr>.m{padding:0 14px 8px}
+.noaddr .plist{max-height:320px;overflow:auto;border-top:1px solid var(--line)}
+.noaddr[hidden]{display:none}
+.legend{font-size:13px;color:var(--muted);margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.lg{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:4px}
+.lg.solid{background:#0F5C45}.lg.hollow{background:#fff;border:3px solid #0F5C45;box-sizing:border-box}
+.lg.wash{border-radius:3px;background:rgba(15,92,69,.12);border:1.5px dashed #0F5C45;box-sizing:border-box}
