@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-6fa91d188ce101cc@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270212T013000Z
+DTEND:20270212T023000Z
+SUMMARY:Dementia Caregiver Support Group
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6:30 PM to 7:30 PM. This group\, in partnership with MAG Utah\
+ , offers education\, shared experiences\, and support for those caring fo
+ r someone with dementia. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=12285
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12285
+END:VEVENT
+END:VCALENDAR

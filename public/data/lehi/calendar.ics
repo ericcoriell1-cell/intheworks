@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:pm-P-F7QE2VWX-2026-11-18-review@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Dunbric Development: planning commission review
@@ -22,7 +22,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/dunbric-developm
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-8NJG8WBA-2026-11-18-hearing@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:NBFF and JANFRAN Properties rezone: planning commission hearing
@@ -37,7 +37,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/nbff-and-janfran
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-Y1AAZF01-2026-11-23-review@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Mitchell Meadows Plat D: staff review committee
@@ -51,7 +51,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/mitchell-meadows
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-SFNNK0CQ-2026-11-23-review@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Timpview Logistics Center: final plat at staff review committee
@@ -66,7 +66,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/timpview-logisti
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-VNKAZ7BW-2026-12-02-hearing@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Payne Properties zone change: planning commission hearing
@@ -80,8 +80,37 @@ URL:https://intheworksnews.com/north-utah-county/projects/payne-properties
  -zone-change/
 END:VEVENT
 BEGIN:VEVENT
+UID:pm-P-BJZ7KJS7-2026-12-02-agenda@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Public Works expansion site plan amendment: on the planning commis
+ sion agenda
+LOCATION:Vineyard Planning Commission
+DESCRIPTION:On the planning commission's Dec 2 agenda. Project: Public Wor
+ ks expansion site plan amendment https://intheworksnews.com/north-utah-co
+ unty/projects/public-works-expansion-site-plan-amendment/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/public-works-exp
+ ansion-site-plan-amendment/
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-P-6BFJ1W92-2026-12-02-agenda@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Sunlight Bilingual Preschool: on the planning commission agenda
+LOCATION:Vineyard Planning Commission
+DESCRIPTION:On the planning commission's Dec 2 agenda as a conditional use
+  permit. Project: Sunlight Bilingual Preschool https://intheworksnews.com
+ /north-utah-county/projects/sunlight-bilingual-preschool/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/sunlight-bilingu
+ al-preschool/
+END:VEVENT
+BEGIN:VEVENT
 UID:pm-P-9HHBS6E7-2026-12-07-review@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:North Pointe Business Park Building C: staff review committee
@@ -95,7 +124,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/north-pointe-bus
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-KDNXJ302-2026-12-08-agenda@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:2300 West widening: funding agreements on the city council agenda
@@ -110,7 +139,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/2300-west-wideni
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-3ESE17FZ-2026-12-08-agenda@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:620 South Annexation: on the city council agenda
@@ -124,7 +153,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/620-south-annexa
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-VRZBN1YT-2026-12-08-agenda@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Harbor Road Annexation Plat E No. 2: on the city council agenda
@@ -138,7 +167,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/harbor-road-anne
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-ERKGEHE6-2026-12-08-vote@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Holiday gas station and car wash\, Wildflower: city council consid
@@ -154,7 +183,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/holiday-wildflow
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-4H1Z414P-2026-12-08-agenda@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Julie Clark Annexation No. 2: on the city council agenda
@@ -168,7 +197,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/julie-clark-anne
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-8NJG8WBA-2026-12-08-agenda@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:NBFF and JANFRAN Properties rezone: on the city council agenda
@@ -183,7 +212,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/nbff-and-janfran
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-R45PENGR-2026-12-08-hearing@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Saratoga Springs Fire Station 3: hearing on borrowing up to $25 mi
@@ -197,7 +226,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/ss-fire-station-
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-B64MKK6B-2026-12-10-hearing@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Accessory apartments in Hidden Canyon: planning commission hearing
@@ -211,7 +240,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/hidden-canyon-ad
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-P3WEZ04N-2026-12-10-review@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:School district support services building: planning commission rev
@@ -227,7 +256,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/lake-mountain-su
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-QFS0RSQJ-2026-12-10-review@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Tesla Superchargers by Home Depot: planning commission review
@@ -241,7 +270,7 @@ URL:https://intheworksnews.com/north-utah-county/projects/tesla-supercharg
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-P-T17G2GH1-2026-12-10-hearing@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:West Lake Market shopping center: planning commission hearing
@@ -254,8 +283,22 @@ URL:https://intheworksnews.com/north-utah-county/projects/west-lake-market
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:pm-P-HVYT87D8-2026-12-14-review@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Alvera Pergola and Barbeque Patio: staff review committee
+LOCATION:American Fork Development Review Committee
+DESCRIPTION:Staff review committee acted on the request Dec 14. Project: A
+ lvera Pergola and Barbeque Patio https://intheworksnews.com/north-utah-co
+ unty/projects/alvera-pergola-and-barbeque-patio/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/alvera-pergola-a
+ nd-barbeque-patio/
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2026-12-15-eagle-mountain-city-council@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261215T230000Z
 DTEND:20261216T040000Z
 SUMMARY:Eagle Mountain City Council
@@ -272,32 +315,8 @@ CATEGORIES:Public meetings,Project milestones
 URL:https://www.utah.gov/pmn/sitemap/notice/1130251.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-8344480b1582e298@intheworksnews.com
-DTSTAMP:20261216T000000Z
-DTSTART:20261215T230000Z
-SUMMARY:Luminaria
-LOCATION:Thanksgiving Point (Ashton Gardens)
-DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
- ing wonderland where the lights are only the beginning. Details: https://
- thanksgivingpoint.org/events/luminaria/
-CATEGORIES:Community events
-URL:https://thanksgivingpoint.org/events/luminaria/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-11199e3f7ac4f5fa@intheworksnews.com
-DTSTAMP:20261216T000000Z
-DTSTART:20261216T160000Z
-DTEND:20261216T220000Z
-SUMMARY:American Red Cross Blood Drive
-LOCATION:1650 E. Stagecoach Run\, Eagle Mountain\, UT 84005
-DESCRIPTION:9 AM to 3 PM. Details: https://eaglemountain.gov/events/americ
- an-red-cross-blood-drive/
-CATEGORIES:Community events
-URL:https://eaglemountain.gov/events/american-red-cross-blood-drive/
-END:VEVENT
-BEGIN:VEVENT
 UID:m-2026-12-16-utah-county-county-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261216T210000Z
 DTEND:20261216T230000Z
 SUMMARY:Utah County County Commission
@@ -310,82 +329,22 @@ CATEGORIES:Public meetings
 URL:https://www.utah.gov/pmn/sitemap/notice/1131355.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-58562d6d66cad04d@intheworksnews.com
-DTSTAMP:20261216T000000Z
-DTSTART:20261216T230000Z
-SUMMARY:Luminaria
-LOCATION:Thanksgiving Point (Ashton Gardens)
-DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
- ing wonderland where the lights are only the beginning. Details: https://
- thanksgivingpoint.org/events/luminaria/
-CATEGORIES:Community events
-URL:https://thanksgivingpoint.org/events/luminaria/
-END:VEVENT
-BEGIN:VEVENT
 UID:m-2026-12-16-american-fork-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261217T013000Z
 DTEND:20261217T033000Z
 SUMMARY:American Fork Planning Commission
 LOCATION:American Fork City Hall\, 31 N. Church St.\, American Fork\, UT
-DESCRIPTION:6:30 PM. Agenda: https://www.utah.gov/pmn/sitemap/notice/11308
- 27.html How to comment: https://intheworksnews.com/north-utah-county/meet
- ings/
-CATEGORIES:Public meetings
+DESCRIPTION:6:30 PM. Project: Lawn Thumbs Mowing Company https://inthework
+ snews.com/north-utah-county/projects/lawn-thumbs-mowing-company/ Agenda: 
+ https://www.utah.gov/pmn/sitemap/notice/1130827.html How to comment: http
+ s://intheworksnews.com/north-utah-county/meetings/
+CATEGORIES:Public meetings,Project milestones
 URL:https://www.utah.gov/pmn/sitemap/notice/1130827.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-e18040fa1fb9cb95@intheworksnews.com
-DTSTAMP:20261216T000000Z
-DTSTART:20261217T023000Z
-DTEND:20261217T030000Z
-SUMMARY:Celebrate in Saratoga - Letters to Santa Due
-LOCATION:City Hall - 319 S SARATOGA RD Saratoga Springs UT 84045-9600
-DESCRIPTION:7:30 PM to 8 PM. Details: https://www.saratogasprings-ut.gov/c
- alendar.aspx?EID=6736
-CATEGORIES:Community events
-URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6736
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-6be9d987b7607ba6@intheworksnews.com
-DTSTAMP:20261216T000000Z
-DTSTART:20261217T230000Z
-SUMMARY:Luminaria
-LOCATION:Thanksgiving Point (Ashton Gardens)
-DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
- ing wonderland where the lights are only the beginning. Details: https://
- thanksgivingpoint.org/events/luminaria/
-CATEGORIES:Community events
-URL:https://thanksgivingpoint.org/events/luminaria/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-50448d97b4668152@intheworksnews.com
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Bag the Leaf
-DESCRIPTION:Eagle Mountain City’s Stormwater Department is bringing back
-  the Bag the Leaf program this fall to help residents properly dispose of
-  leaves and keep them out of the stormwater system. Details: https://eagl
- emountain.gov/events/bag-the-leaf/
-CATEGORIES:Community events
-URL:https://eaglemountain.gov/events/bag-the-leaf/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-1ac470d83f230d33@intheworksnews.com
-DTSTAMP:20261216T000000Z
-DTSTART:20261218T230000Z
-SUMMARY:Luminaria
-LOCATION:Thanksgiving Point (Ashton Gardens)
-DESCRIPTION:4 PM. Thanksgiving Point Ashton Gardens transforms into a glow
- ing wonderland where the lights are only the beginning. Details: https://
- thanksgivingpoint.org/events/luminaria/
-CATEGORIES:Community events
-URL:https://thanksgivingpoint.org/events/luminaria/
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-ce75f5f717586a61@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261219T160000Z
 SUMMARY:Breakfast with Santa
 LOCATION:Thanksgiving Point (Other)
@@ -395,8 +354,34 @@ CATEGORIES:Community events
 URL:https://thanksgivingpoint.org/events/breakfast-with-santa/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-efe2e8a27d3abf04@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:12 PM to 2 PM. Join us for fantasy adventuring fun and friends
+ hip! Details: https://www.americanfork.gov/calendar.aspx?EID=10981
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=10981
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e829cc0751cbd182@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T210000Z
+DTEND:20261219T230000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:2 PM to 4 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=10964
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=10964
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-60588c30cc5f192e@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261219T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -407,8 +392,91 @@ CATEGORIES:Community events
 URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
+UID:pm-P-9BN88DPP-2026-12-21-review@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Baker Estates Plat B: staff review committee
+LOCATION:American Fork Development Review Committee
+DESCRIPTION:Staff review committee takes up the preliminary plan Dec 21. P
+ roject: Baker Estates Plat B https://intheworksnews.com/north-utah-county
+ /projects/baker-estates-plat-b/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/baker-estates-pl
+ at-b/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-84892be7cdc72dd8@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261221T161500Z
+DTEND:20261221T164500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:9:15 AM to 9:45 AM. Storytime with Miss Kathleen including son
+ gs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months 
+ to 2 years and their caregivers. Details: https://www.americanfork.gov/ca
+ lendar.aspx?EID=9967
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=9967
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a286ce286e38506d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261221T170000Z
+DTEND:20261221T173000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=10019
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=10019
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7b7a7613423968d3@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261221T180000Z
+DTEND:20261221T190000Z
+SUMMARY:Little Art Explorers
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:11 AM to 12 PM. Children ages 3-5 with a grown-up can join us 
+ anytime between 11 AM and 12 PM where they will explore\, discover\, and 
+ create with different art materials and techniques in this open-ended art
+  class. Details: https://www.americanfork.gov/calendar.aspx?EID=11358
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11358
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d67af3a37db68520@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261221T200000Z
+DTEND:20261221T220000Z
+SUMMARY:Winter Break Drop-In Activities
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:1 PM to 3 PM. Looking for something fun to do over winter brea
+ k? Details: https://www.americanfork.gov/calendar.aspx?EID=11525
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11525
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-806922b93b44b25c@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261221T220000Z
+DTEND:20261222T000000Z
+SUMMARY:Teen Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:3 PM to 5 PM. Teens ages 12-17 are invited to a writing lesson
+  from our professional editor presenter. Details: https://www.americanfor
+ k.gov/calendar.aspx?EID=10935
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=10935
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-20880410cf3d5a30@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261221T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -419,8 +487,46 @@ CATEGORIES:Community events
 URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-b1b0d453d089614b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261222T013000Z
+DTEND:20261222T030000Z
+SUMMARY:"Out of This World" Solstice Celebration
+LOCATION:Library - 64 S 100 E American Fork UT 84003
+DESCRIPTION:6:30 PM to 8 PM. Pause\, reflect\, reconnect with nature\, and
+  celebrate light at the library this Winter Solstice. Details: https://ww
+ w.americanfork.gov/calendar.aspx?EID=11517
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11517
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ebfacea0c5374e39@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261222T200000Z
+DTEND:20261222T220000Z
+SUMMARY:Winter Break Drop-In Activities
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:1 PM to 3 PM. Looking for something fun to do over winter brea
+ k? Details: https://www.americanfork.gov/calendar.aspx?EID=11526
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11526
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3f273f54a98a0719@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261222T230000Z
+DTEND:20261223T010000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 6 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=11004
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11004
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-eb646ef1a9ae52fa@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261222T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -431,8 +537,49 @@ CATEGORIES:Community events
 URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-211b1658156c1def@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261223T010000Z
+DTEND:20261223T033000Z
+SUMMARY:Dungeons & Dragons (Adults)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6 PM to 8:30 PM. Join us for a fantasy role-playing game of ad
+ venture and excitement! Details: https://www.americanfork.gov/calendar.as
+ px?EID=11294
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11294
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fe6e2d8e5828a128@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261223T150000Z
+DTEND:20261224T003000Z
+SUMMARY:Library Closes Early
+LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
+DESCRIPTION:8 AM to 5:30 PM. The Eagle Mountain Public Library will close 
+ early (5:30 PM) on December 23 and remain closed through December 26 in h
+ oliday observance. Details: https://eaglemountain.gov/events/library-clos
+ es-early-7/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/library-closes-early-7/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7bebbf4ac476b5b3@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261223T200000Z
+DTEND:20261223T220000Z
+SUMMARY:Winter Break Drop-In Activities
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:1 PM to 3 PM. Looking for something fun to do over winter brea
+ k? Details: https://www.americanfork.gov/calendar.aspx?EID=11527
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11527
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-7db1712c0b437ede@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261223T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -444,7 +591,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3cc2c0de0ba02dcd@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261223T230000Z
 SUMMARY:Toy Closet Closes
 LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
@@ -455,21 +602,8 @@ CATEGORIES:Community events
 URL:https://eaglemountain.gov/events/toy-closet-closes-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-be1c269abe6f982f@intheworksnews.com
-DTSTAMP:20261216T000000Z
-DTSTART:20261224T003000Z
-DTEND:20261227T030000Z
-SUMMARY:Library Closed
-LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
-DESCRIPTION:5:30 PM. The Eagle Mountain Public Library will close early (5
- :30 PM) on December 23 and remain closed through December 26 in holiday o
- bservance. Details: https://eaglemountain.gov/events/library-closed-24/
-CATEGORIES:Closures
-URL:https://eaglemountain.gov/events/library-closed-24/
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-67aaa708dbcee692@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261226
 SUMMARY:City Offices Closed
@@ -478,8 +612,44 @@ CATEGORIES:Closures
 URL:https://eaglemountain.gov/events/city-offices-closed/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-2756cb0aaec0825b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261226
+SUMMARY:LIBRARY CLOSED
+LOCATION:American Fork UT 84003
+DESCRIPTION:Details: https://www.americanfork.gov/calendar.aspx?EID=11506
+CATEGORIES:Closures
+URL:https://www.americanfork.gov/calendar.aspx?EID=11506
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a490cc13b2f8dc45@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261224T120000Z
+DTEND:20261224T230000Z
+SUMMARY:Christmas Eve (Facility Hours 5:00am - 4:00pm)
+LOCATION:American Fork UT 84003
+DESCRIPTION:5 AM to 4 PM. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=11466
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11466
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0fd95ed5d8b293d6@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261224T170000Z
+DTEND:20261227T030000Z
+SUMMARY:Library Closed
+LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
+DESCRIPTION:10 AM. The Eagle Mountain Public Library will close early (5:3
+ 0 PM) on December 23 and remain closed through December 26 in holiday obs
+ ervance. Details: https://eaglemountain.gov/events/library-closed-24/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/library-closed-24/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-a258b650107a15ed@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261224T200000Z
 DTEND:20261225T010000Z
 SUMMARY:City Offices Closed at 1 PM
@@ -490,8 +660,19 @@ CATEGORIES:Closures
 URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6803
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-6c015581da9a0688@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day (CLOSED)
+LOCATION:American Fork UT 84003
+DESCRIPTION:Details: https://www.americanfork.gov/calendar.aspx?EID=11465
+CATEGORIES:Closures
+URL:https://www.americanfork.gov/calendar.aspx?EID=11465
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-fb10a48cd6a92d25@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261225T140000Z
 DTEND:20261226T010000Z
 SUMMARY:City Offices Closed
@@ -502,8 +683,34 @@ CATEGORIES:Closures
 URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6701
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-3f3819500373c163@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:12 PM to 2 PM. Join us for fantasy adventuring fun and friends
+ hip! Details: https://www.americanfork.gov/calendar.aspx?EID=10982
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=10982
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-783374f6af505f3f@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261226T210000Z
+DTEND:20261226T230000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:2 PM to 4 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=10965
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=10965
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-13bcc955c2199306@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261226T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -514,8 +721,62 @@ CATEGORIES:Community events
 URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c1abbfcfc8439577@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261228T161500Z
+DTEND:20261228T164500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:9:15 AM to 9:45 AM. Storytime with Miss Kathleen including son
+ gs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months 
+ to 2 years and their caregivers. Details: https://www.americanfork.gov/ca
+ lendar.aspx?EID=9968
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=9968
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-717771604caa78f3@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261228T170000Z
+DTEND:20261228T173000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=10020
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=10020
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0341783a8e0afbd7@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261228T200000Z
+DTEND:20261228T220000Z
+SUMMARY:Winter Break Drop-In Activities
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:1 PM to 3 PM. Looking for something fun to do over winter brea
+ k? Details: https://www.americanfork.gov/calendar.aspx?EID=11528
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11528
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4d9d04ea2923f752@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261228T220000Z
+DTEND:20261229T000000Z
+SUMMARY:Teen Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:3 PM to 5 PM. Teens ages 12-17 are invited to a writing lesson
+  from our professional editor presenter. Details: https://www.americanfor
+ k.gov/calendar.aspx?EID=10936
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=10936
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-7e154f493fd8b00c@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261228T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -526,8 +787,33 @@ CATEGORIES:Community events
 URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-153b18fa45c1038d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261229T200000Z
+DTEND:20261229T220000Z
+SUMMARY:Winter Break Drop-In Activities
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:1 PM to 3 PM. Looking for something fun to do over winter brea
+ k? Details: https://www.americanfork.gov/calendar.aspx?EID=11529
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11529
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-80d7ea59f35806d2@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261229T230000Z
+DTEND:20261230T010000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 6 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=11005
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11005
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-7995b6141e0355e8@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261229T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -538,8 +824,35 @@ CATEGORIES:Community events
 URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-5ad2cc61810f4337@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261230T010000Z
+DTEND:20261230T033000Z
+SUMMARY:Dungeons & Dragons (Adults)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6 PM to 8:30 PM. Join us for a fantasy role-playing game of ad
+ venture and excitement! Details: https://www.americanfork.gov/calendar.as
+ px?EID=11295
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11295
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fc49264b6e03b8d4@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261230T200000Z
+DTEND:20261230T220000Z
+SUMMARY:Winter Break Drop-In Activities
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:1 PM to 3 PM. Looking for something fun to do over winter brea
+ k? Details: https://www.americanfork.gov/calendar.aspx?EID=11530
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11530
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-aaf5d556db0c44e4@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261230T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -551,7 +864,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b55da702e8f5ee69@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Luminaria New Year's Eve Celebration
@@ -564,7 +877,7 @@ URL:https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebrati
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b741892fa38f1992@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Noon Year's Eve
@@ -577,8 +890,34 @@ CATEGORIES:Community events
 URL:https://thanksgivingpoint.org/events/noon-years-eve/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-82aa23d188a01d94@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261231T120000Z
+DTEND:20261231T190000Z
+SUMMARY:New Year's Eve Hours (5:00am - 6:00pm)
+LOCATION:American Fork UT 84003
+DESCRIPTION:5 AM to 12 PM. Details: https://www.americanfork.gov/calendar.
+ aspx?EID=11481
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11481
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d9e8c274657f1c2d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
+SUMMARY:Noon Year's Eve
+LOCATION:Library - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 12 PM. Countdown to noon with us! Enjoy festive activ
+ ities\, creative crafts\, and a celebratory countdown complete with cheer
+ ing\, music\, and New Year's fun for the whole family. Details: https://w
+ ww.americanfork.gov/calendar.aspx?EID=11531
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11531
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-57397fee8fb6752c@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261231T183000Z
 DTEND:20261231T193000Z
 SUMMARY:Noon Year’s Eve
@@ -592,7 +931,7 @@ URL:https://eaglemountain.gov/events/noon-years-eve-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ac4c96f1dde691d2@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261231T220000Z
 DTEND:20270101T010000Z
 SUMMARY:City Offices Closed at 3 PM
@@ -604,7 +943,7 @@ URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6804
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-776029fc847c95f1@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261231T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -615,8 +954,20 @@ CATEGORIES:Community events
 URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-b4fac6e0fc82ebf8@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270101T000000Z
+DTEND:20270101T040000Z
+SUMMARY:LIBRARY CLOSES AT 5:00 PM
+LOCATION:Library - 64 South 100 East American Fork UT 84003
+DESCRIPTION:5 PM to 9 PM. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=10126
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=10126
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-b09945a003f4086e@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270101T003000Z
 SUMMARY:Library Closes Early
 LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
@@ -627,7 +978,7 @@ URL:https://eaglemountain.gov/events/library-closes-early-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-88c32ec0fd310576@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Luminaria New Year's Eve Celebration
@@ -639,8 +990,34 @@ URL:https://thanksgivingpoint.org/events/luminaria-new-years-eve-celebrati
  on/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-e00b51a665db2c8b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:City Offices Closed for New Year’s Day
+DESCRIPTION:Eagle Mountain City offices will be closed Friday\, January 1\
+ , in observance of New Year’s Day. The City wishes residents a happy an
+ d healthy start to 2027. Questions? Details: https://eaglemountain.gov/ev
+ ents/city-offices-closed-new-years-day-2027/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/city-offices-closed-new-years-day-202
+ 7/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d7a0afdba8d523c0@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270101T130000Z
+DTEND:20270102T030000Z
+SUMMARY:New Year's Day Hours (6:00am - 8:00pm)
+LOCATION:American Fork UT 84003
+DESCRIPTION:6 AM to 8 PM. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=11484
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11484
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-15792b0e10abff01@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270101T140000Z
 DTEND:20270102T010000Z
 SUMMARY:City Offices Closed
@@ -652,19 +1029,20 @@ CATEGORIES:Closures
 URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=6702
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-52b4a5c55445b5f6@intheworksnews.com
-DTSTAMP:20261216T000000Z
-DTSTART:20270101T150000Z
-DTEND:20270101T160000Z
-SUMMARY:City Office Closure
-DESCRIPTION:8 AM to 9 AM. Details: https://eaglemountain.gov/events/city-o
- ffice-closure/
+UID:ev-22392a6fd7a9353c@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270101T160000Z
+DTEND:20270102T040000Z
+SUMMARY:LIBRARY CLOSED
+LOCATION:Library - 64 South 100 East American Fork UT 84003
+DESCRIPTION:9 AM to 9 PM. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=10124
 CATEGORIES:Closures
-URL:https://eaglemountain.gov/events/city-office-closure/
+URL:https://www.americanfork.gov/calendar.aspx?EID=10124
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-142539b077e4d6dd@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270101T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -675,8 +1053,34 @@ CATEGORIES:Community events
 URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-b3fff0c4cb25c116@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:12 PM to 2 PM. Join us for fantasy adventuring fun and friends
+ hip! Details: https://www.americanfork.gov/calendar.aspx?EID=11913
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11913
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cf31a37675f503fb@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270102T210000Z
+DTEND:20270102T230000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:2 PM to 4 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=11964
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11964
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-51b8d5fa1aca1c09@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270102T230000Z
 SUMMARY:Luminaria
 LOCATION:Thanksgiving Point (Ashton Gardens)
@@ -688,7 +1092,7 @@ URL:https://thanksgivingpoint.org/events/luminaria/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e65f647ed93fdf87@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270103T010000Z
 DTEND:20270103T030000Z
 SUMMARY:Thir-Tea Celebration
@@ -700,8 +1104,186 @@ CATEGORIES:Community events
 URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7238
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-ebc54dcec0cbdc1b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Mon/Wed January Public Swim Lessons Begin
+LOCATION:American Fork UT 84003
+DESCRIPTION:Details: https://www.americanfork.gov/calendar.aspx?EID=11500
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11500
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-28ed34cf75d69695@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270104T161500Z
+DTEND:20270104T164500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:9:15 AM to 9:45 AM. Storytime with Miss Kathleen including son
+ gs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months 
+ to 2 years and their caregivers. Details: https://www.americanfork.gov/ca
+ lendar.aspx?EID=11705
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11705
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8e3beee56ce6f9a1@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270104T170000Z
+DTEND:20270107T050000Z
+SUMMARY:American Fork Fitness Center's 60 Hour Online Membership Sale
+LOCATION:American Fork Fitness Center’s 60 Hour Membership Sale The Bigg
+ est Membership Sale of the Year Is Coming! Mark your calendars! The Ameri
+ can Fork Fitness Center’s annual  60 Hour Membership Sale is back\, an
+ d it’s your opportunity to save big on an annual membership! For just 6
+ 0 hours\, you can take advantage of  up to $100 off annual family member
+ ships \, plus additional discounts on other membership categories. Whethe
+ r you’re looking to get back into a fitness routine\, make more time fo
+ r your health\, or find activities the whole family can enjoy\, now is th
+ e perfect time to join or renew your membership! Sale Dates & Times Monda
+ y\, January 4\, 2027\, at 10:00 AM through Wednesday\, January 6\, 2027\,
+  at 10:00 PM That’s only 60 hours to take advantage of these special of
+ fers! More Savings. More Excitement! In addition to fantastic membership 
+ discounts\, we’ll be hosting  drawings and giveaways throughout the sa
+ le! You won’t want to miss the extra opportunities to win. Stay Connect
+ ed! Follow the American Fork Fitness Center on Facebook and Instagram for
+  upcoming announcements\, giveaway details\, sale updates\, and more info
+ rmation as we get closer to the big event. Set a reminder\, spread the wo
+ rd\, and get ready to save! This is the biggest membership sale of the ye
+ ar\, and you won’t want to miss your chance to make 2027 your best year
+  yet! Please note: Sale discounts apply to annual memberships paid in ful
+ l. Additional membership discounts and promotional details will be announ
+ ced as the sale approaches. - American Fork UT 84003
+DESCRIPTION:10 AM. Details: https://www.americanfork.gov/calendar.aspx?EID
+ =11480
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11480
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b882e1b50f3b842e@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270104T170000Z
+DTEND:20270104T173000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11757
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11757
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e1e151e1f6092174@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270104T220000Z
+DTEND:20270105T000000Z
+SUMMARY:Teen Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:3 PM to 5 PM. Teens ages 12-17 are invited to a writing lesson
+  from our professional editor presenter. Details: https://www.americanfor
+ k.gov/calendar.aspx?EID=12119
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12119
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-735bebe0dc845621@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270104T230000Z
+DTEND:20270105T000000Z
+SUMMARY:Tween Remix Room
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Drop in\, hang out\, and mix things up! From han
+ ds-on challenges and games to creative projects and relaxing activities\,
+  there's something different to enjoy each time. Details: https://www.ame
+ ricanfork.gov/calendar.aspx?EID=12348
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12348
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5f1ad5630741af60@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270105T010000Z
+DTEND:20270105T013000Z
+SUMMARY:Pajama Storytime
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6 PM to 6:30 PM. Snuggle up in your pjs for stories\, songs\, 
+ and bedtime fun at this cozy storytime with Miss Erin. Details: https://w
+ ww.americanfork.gov/calendar.aspx?EID=11389
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11389
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1b1e95829d9c9956@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270105T020000Z
+DTEND:20270105T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12308
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12308
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9445ac2c6e9e1b31@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270105T170000Z
+DTEND:20270105T200000Z
+SUMMARY:Senior Center Reopens After Holidays
+DESCRIPTION:10 AM to 1 PM. Eagle Mountain Senior Center Reopens After Holi
+ day Break After closing in mid-December 2026 for the holidays\, the Senio
+ r Center will reopen on January 5\, 2027. Starting in January 2027\, BING
+ O (2nd… Details: https://eaglemountain.gov/events/senior-center-reopens
+ -after-holidays/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/senior-center-reopens-after-holidays/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-916a3506294d9e5e@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270105T170000Z
+DTEND:20270105T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11586
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11586
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-719b2add941c9cd7@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270105T173000Z
+DTEND:20270105T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11620
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11620
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ee8f4abb9417e5c8@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270105T180000Z
+DTEND:20270105T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11654
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11654
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-05-eagle-mountain-city-council@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270105T230000Z
 DTEND:20270106T040000Z
 SUMMARY:Eagle Mountain City Council
@@ -712,8 +1294,32 @@ DESCRIPTION:4 PM work session · 7 PM meeting. How to comment: https://int
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-2c6fb981423adf71@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270105T230000Z
+DTEND:20270106T010000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 6 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=12015
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12015
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-58c431b7186121b7@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270105T230000Z
+DTEND:20270106T000000Z
+SUMMARY:Pop Up Lounge
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 5 PM. Low-key activities with different vibes each wee
+ k. Details: https://www.americanfork.gov/calendar.aspx?EID=12350
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12350
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-05-saratoga-springs-city-council@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270106T010000Z
 DTEND:20270106T030000Z
 SUMMARY:Saratoga Springs City Council
@@ -724,8 +1330,59 @@ DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/north-utah-co
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-e51065d0136422c5@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270106T010000Z
+DTEND:20270106T030000Z
+SUMMARY:Dungeons & Dragons (Adults)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6 PM to 8 PM. Join us for a fantasy role-playing game of adven
+ ture and excitement! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=12067
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12067
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f147443e3a8891b9@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270106T170000Z
+DTEND:20270106T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11587
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11587
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c396b8d83ee1879f@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270106T173000Z
+DTEND:20270106T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11621
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11621
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3dedcd6639347567@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270106T180000Z
+DTEND:20270106T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11655
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11655
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-06-utah-county-county-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270106T210000Z
 DTEND:20270106T230000Z
 SUMMARY:Utah County County Commission
@@ -738,7 +1395,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-06-american-fork-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270107T013000Z
 DTEND:20270107T033000Z
 SUMMARY:American Fork Planning Commission
@@ -750,7 +1407,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-06-vineyard-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270107T020000Z
 DTEND:20270107T040000Z
 SUMMARY:Vineyard Planning Commission
@@ -761,8 +1418,378 @@ DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/north-utah-co
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-a0d10203d9460b13@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270107T020000Z
+DTEND:20270107T033000Z
+SUMMARY:Switch It Up
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 8:30 PM. Join us for a fun teen gaming activity where 
+ you can challenge friends to Mario Kart or Super Smash Bros. on the Ninte
+ ndo Switch! Details: https://www.americanfork.gov/calendar.aspx?EID=12418
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12418
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-61bfb09b74907785@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270107T173000Z
+DTEND:20270107T180000Z
+SUMMARY:Bilingual Storytime
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:10:30 AM to 11 AM. Cuentos\, música\, y actividades en españ
+ ol/ingles para los niños y sus padres o encargados -- Stories\, music\, 
+ and activities in English/Spanish for children and their caregivers. Deta
+ ils: https://www.americanfork.gov/calendar.aspx?EID=11688
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11688
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5ba94d0cf1260c4c@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270107T230000Z
+DTEND:20270108T000000Z
+SUMMARY:Choose Your Own Adventure Book Club
+LOCATION:Library Conference Room - 64 S 100 S American Fork UT 84003
+DESCRIPTION:4 PM to 5 PM. We'll read a provided CYOA book together and vot
+ e on which path to take! Details: https://www.americanfork.gov/calendar.a
+ spx?EID=11188
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11188
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d3b7b17218953106@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270107T230000Z
+DTEND:20270108T000000Z
+SUMMARY:Kids' Adventure Zone
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Adventures await at the library for kids ages 6-
+ 8. Join us for a fun story followed by themed activities and hands-on cra
+ fts. Details: https://www.americanfork.gov/calendar.aspx?EID=11326
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11326
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7a467a003ff20395@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270108T000000Z
+DTEND:20270108T013000Z
+SUMMARY:Dungeon Master Club (Adults)
+LOCATION:Library Meeting Room 2 - 64 S 100 E American Fork UT 84003
+DESCRIPTION:5 PM to 6:30 PM. Whether you are just getting started or have 
+ been a Dungeon Master for years we are here to support one another and le
+ arn how to DM even better! Details: https://www.americanfork.gov/calendar
+ .aspx?EID=12235
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12235
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4e98eafc15cb1aa4@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270108T020000Z
+DTEND:20270108T040000Z
+SUMMARY:Adult Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 9 PM. If you want support and help with your novel or 
+ even just learning how to write better we are here for you on your journe
+ y! Details: https://www.americanfork.gov/calendar.aspx?EID=12183
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12183
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-17987e5fa4211da5@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270108T020000Z
+DTEND:20270108T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12309
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12309
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4c56bf39d981dea2@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270108T020000Z
+DTEND:20270108T030000Z
+SUMMARY:Reset & Renew
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 8 PM. A reflective class designed to help you look bac
+ k at the past year and reset your mind and energy for a fresh\, inspired 
+ start. Details: https://www.americanfork.gov/calendar.aspx?EID=11508
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11508
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-09ffb9d8cd9d0e56@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270108T171500Z
+DTEND:20270108T174500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:15 AM to 10:45 AM. Storytime with Miss Kathleen including s
+ ongs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 month
+ s to 2 years and their caregivers. Details: https://www.americanfork.gov/
+ calendar.aspx?EID=11809
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11809
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a43cca1d60874adc@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270108T180000Z
+DTEND:20270108T183000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11859
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11859
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-493f3c86982f220f@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270109T190000Z
+DTEND:20270109T210000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:12 PM to 2 PM. Join us for fantasy adventuring fun and friends
+ hip! Details: https://www.americanfork.gov/calendar.aspx?EID=11914
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11914
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-73af6484133ce869@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270109T210000Z
+DTEND:20270109T230000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:2 PM to 4 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=11965
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11965
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cde819c64e415927@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270111T161500Z
+DTEND:20270111T164500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:9:15 AM to 9:45 AM. Storytime with Miss Kathleen including son
+ gs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months 
+ to 2 years and their caregivers. Details: https://www.americanfork.gov/ca
+ lendar.aspx?EID=11706
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11706
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-098e67644f218a38@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270111T170000Z
+DTEND:20270111T173000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11758
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11758
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-57b05b37cb576e4b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270111T180000Z
+DTEND:20270111T183000Z
+SUMMARY:Music Time
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:11 AM to 11:30 AM. Sing\, move\, shake\, and play at this inte
+ ractive music class! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=11451
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11451
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-01a90c54f71dfa39@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270111T183000Z
+DTEND:20270111T190000Z
+SUMMARY:Music Time
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:11:30 AM to 12 PM. Sing\, move\, shake\, and play at this inte
+ ractive music class! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=12304
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12304
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d081eb943cb1db89@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270111T220000Z
+DTEND:20270112T000000Z
+SUMMARY:Author Write Night (Teens)
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:3 PM to 5 PM. Teens are invited to learn from a new author eac
+ h month! Details: https://www.americanfork.gov/calendar.aspx?EID=12171
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12171
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d398d8296f6bf6c9@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270111T230000Z
+DTEND:20270112T000000Z
+SUMMARY:Tween Remix Room
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Drop in\, hang out\, and mix things up! From han
+ ds-on challenges and games to creative projects and relaxing activities\,
+  there's something different to enjoy each time. Details: https://www.ame
+ ricanfork.gov/calendar.aspx?EID=12349
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12349
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3fc85c58bc68e5dc@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270112T010000Z
+DTEND:20270112T020000Z
+SUMMARY:Read & Recharge: A Silent Book Club
+LOCATION:Library Children's Activity Room  - 64 S 100 E American Fork UT 
+ 84003
+DESCRIPTION:6 PM to 7 PM. Bring a book and we will bring a treat. Details:
+  https://www.americanfork.gov/calendar.aspx?EID=12422
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12422
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ead8f4d6c5dcee03@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270112T020000Z
+DTEND:20270112T030000Z
+SUMMARY:Cozy Craft Community: Beginning Crochet
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 8 PM. Adult craft classes with different activities. D
+ etails: https://www.americanfork.gov/calendar.aspx?EID=12431
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12431
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-49908510c23ae0f6@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270112T020000Z
+DTEND:20270112T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12310
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12310
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-85bafbef434baeda@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270112T020000Z
+DTEND:20270112T030000Z
+SUMMARY:Family Night at the Library
+LOCATION:Library Children's Area - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 8 PM. A Night in the Arctic. Details: https://www.amer
+ icanfork.gov/calendar.aspx?EID=12423
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12423
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8082038be2c1a966@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270112T170000Z
+DTEND:20270112T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11588
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11588
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0bfc77d80571b62c@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270112T173000Z
+DTEND:20270112T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11622
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11622
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-72707d2c0fe028fd@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270112T180000Z
+DTEND:20270112T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11656
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11656
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-962fb3bf59911ded@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270112T224500Z
+DTEND:20270112T234500Z
+SUMMARY:Lego Lab
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:3:45 PM to 4:45 PM. Drop in\, grab some Lego bricks\, and let 
+ your imagination come to life! Details: https://www.americanfork.gov/cale
+ ndar.aspx?EID=12259
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12259
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4d053f4006cbdd06@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270113T010000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 6 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=12016
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12016
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6ffeabecf3695420@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270112T230000Z
+DTEND:20270113T000000Z
+SUMMARY:Pop Up Lounge
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 5 PM. Low-key activities with different vibes each wee
+ k. Details: https://www.americanfork.gov/calendar.aspx?EID=12351
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12351
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-12-eagle-mountain-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270113T003000Z
 DTEND:20270113T033000Z
 SUMMARY:Eagle Mountain Planning Commission
@@ -775,7 +1802,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-12-vineyard-city-council@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T030000Z
 SUMMARY:Vineyard City Council
@@ -786,8 +1813,22 @@ DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/north-utah-co
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-d1c723930c7a4388@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270113T010000Z
+DTEND:20270113T030000Z
+SUMMARY:Dungeons & Dragons (Adults)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6 PM to 8 PM. Join us for a fantasy role-playing game of adven
+ ture and excitement! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=12068
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12068
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-12-american-fork-city-council@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T040000Z
 SUMMARY:American Fork City Council
@@ -799,7 +1840,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-12-lehi-city-council@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270113T020000Z
 DTEND:20270113T040000Z
 SUMMARY:Lehi City Council
@@ -810,8 +1851,112 @@ DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/north-utah-co
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-cc62807a423896dd@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270113T170000Z
+DTEND:20270113T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11589
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11589
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1298ec58836c5400@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270113T173000Z
+DTEND:20270113T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11623
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11623
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7cc67ed85d75cffd@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270113T180000Z
+DTEND:20270113T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11657
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11657
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-12e63f74f6528031@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270113T210000Z
+DTEND:20270114T020000Z
+SUMMARY:High School Swim Meet (RHS\, SKYR @LPHS)
+LOCATION:American Fork UT 84003
+DESCRIPTION:2 PM to 7 PM. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=11490
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11490
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c349da7d557f803a@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270113T230000Z
+DTEND:20270114T000000Z
+SUMMARY:Pokémon Club
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Pokémon lovers ages 6-12 are invited to bring t
+ heir cards to battle\, trade\, and do a fun Pokémon-themed activity! Det
+ ails: https://www.americanfork.gov/calendar.aspx?EID=12267
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12267
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-54d2a82f2e6636f0@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270113T230000Z
+DTEND:20270114T000000Z
+SUMMARY:Teen Creative Collective
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 5 PM. Get creative at our fun monthly hands-on activit
+ y for teens in grades 6-12. Details: https://www.americanfork.gov/calenda
+ r.aspx?EID=11273
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11273
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0485cede78f45c02@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270114T173000Z
+DTEND:20270114T180000Z
+SUMMARY:Bilingual Storytime
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:10:30 AM to 11 AM. Cuentos\, música\, y actividades en españ
+ ol/ingles para los niños y sus padres o encargados -- Stories\, music\, 
+ and activities in English/Spanish for children and their caregivers. Deta
+ ils: https://www.americanfork.gov/calendar.aspx?EID=11689
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11689
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7918c367a95cbe4e@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270114T230000Z
+DTEND:20270115T000000Z
+SUMMARY:Tween Club
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Kids ages 9-12 are invited to a fun monthly acti
+ vity. Details: https://www.americanfork.gov/calendar.aspx?EID=11334
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11334
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-14-saratoga-springs-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270115T010000Z
 DTEND:20270115T030000Z
 SUMMARY:Saratoga Springs Planning Commission
@@ -823,8 +1968,23 @@ DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/north-utah-co
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-685355439baca348@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270115T013000Z
+DTEND:20270115T023000Z
+SUMMARY:Dementia Caregiver Support Group
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6:30 PM to 7:30 PM. This group\, in partnership with MAG Utah\
+ , offers education\, shared experiences\, and support for those caring fo
+ r someone with dementia. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=12284
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12284
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-14-lehi-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270115T020000Z
 DTEND:20270115T040000Z
 SUMMARY:Lehi Planning Commission
@@ -835,8 +1995,125 @@ DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/north-utah-co
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-2f3a126c98a05382@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270115T020000Z
+DTEND:20270115T040000Z
+SUMMARY:Adult Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 9 PM. If you want support and help with your novel or 
+ even just learning how to write better we are here for you on your journe
+ y! Details: https://www.americanfork.gov/calendar.aspx?EID=12184
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12184
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1e84140729a757aa@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270115T020000Z
+DTEND:20270115T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12311
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12311
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b068a7baee5f3d7a@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270115T171500Z
+DTEND:20270115T174500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:15 AM to 10:45 AM. Storytime with Miss Kathleen including s
+ ongs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 month
+ s to 2 years and their caregivers. Details: https://www.americanfork.gov/
+ calendar.aspx?EID=11810
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11810
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0d6f78caa0585c38@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270115T180000Z
+DTEND:20270115T183000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11860
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11860
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f998900d4da42edd@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270115T220000Z
+DTEND:20270116T030000Z
+SUMMARY:HAST swim meet - Winter Invitational
+LOCATION:American Fork UT 84003
+DESCRIPTION:3 PM to 8 PM. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=11491
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11491
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f57ba99ba5507a68@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270116T143000Z
+DTEND:20270116T200000Z
+SUMMARY:HAST swim meet - Winter Invitational
+LOCATION:American Fork UT 84003
+DESCRIPTION:7:30 AM to 1 PM. Details: https://www.americanfork.gov/calenda
+ r.aspx?EID=11492
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11492
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b3d14cdb13c6a3c8@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:12 PM to 2 PM. Join us for fantasy adventuring fun and friends
+ hip! Details: https://www.americanfork.gov/calendar.aspx?EID=11915
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11915
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f0613164b9281daa@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270116T210000Z
+DTEND:20270116T230000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:2 PM to 4 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=11966
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11966
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca05c268a08c04c7@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:City Offices Closed for Martin Luther King Jr. Day
+DESCRIPTION:Eagle Mountain City offices will be closed Monday\, January 18
+ \, in observance of Martin Luther King Jr. Day (MLK Day). The holiday hon
+ ors Dr. King’s life and his lasting work for civil rights\,… Details:
+  https://eaglemountain.gov/events/city-offices-closed-mlk-day-2027/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/city-offices-closed-mlk-day-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-fb111644a05a4547@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270118T140000Z
 DTEND:20270119T010000Z
 SUMMARY:City Offices Closed
@@ -848,8 +2125,57 @@ CATEGORIES:Closures
 URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7209
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-fb2d2cd07707da0d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270118T160000Z
+DTEND:20270119T040000Z
+SUMMARY:LIBRARY CLOSED
+LOCATION:Library - 64 S 100 E American Fork UT 84003
+DESCRIPTION:9 AM to 9 PM. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=11909
+CATEGORIES:Closures
+URL:https://www.americanfork.gov/calendar.aspx?EID=11909
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8ede71c43fff7f87@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270119T170000Z
+DTEND:20270119T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11590
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11590
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c667d3261fd8d10e@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270119T173000Z
+DTEND:20270119T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11624
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11624
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d05722dd675f1b00@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270119T180000Z
+DTEND:20270119T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11658
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11658
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-19-eagle-mountain-city-council@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270119T230000Z
 DTEND:20270120T040000Z
 SUMMARY:Eagle Mountain City Council
@@ -860,8 +2186,32 @@ DESCRIPTION:4 PM work session · 7 PM meeting. How to comment: https://int
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-7b3cd43f7c8af214@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270119T230000Z
+DTEND:20270120T010000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 6 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=12017
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12017
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b54dedb4d510ed20@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270119T230000Z
+DTEND:20270120T000000Z
+SUMMARY:Pop Up Lounge
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 5 PM. Low-key activities with different vibes each wee
+ k. Details: https://www.americanfork.gov/calendar.aspx?EID=12352
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12352
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-19-utah-county-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270120T003000Z
 DTEND:20270120T023000Z
 SUMMARY:Utah County Planning Commission
@@ -874,7 +2224,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-19-saratoga-springs-city-council@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270120T010000Z
 DTEND:20270120T030000Z
 SUMMARY:Saratoga Springs City Council
@@ -885,8 +2235,73 @@ DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/north-utah-co
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-6862d8144bd37005@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270120T010000Z
+DTEND:20270120T030000Z
+SUMMARY:Dungeons & Dragons (Adults)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6 PM to 8 PM. Join us for a fantasy role-playing game of adven
+ ture and excitement! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=12069
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12069
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d3492d77f7e40f35@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270120T020000Z
+DTEND:20270120T033000Z
+SUMMARY:Will it Waffle?
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 8:30 PM. Put your creativity and taste buds to the tes
+ t by trying out unexpected foods in a waffle maker to see what waffles an
+ d what doesn’t! For teens age 12-18. Registration required. Details: ht
+ tps://www.americanfork.gov/calendar.aspx?EID=12424
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12424
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1a534859d47584fe@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270120T170000Z
+DTEND:20270120T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11591
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11591
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0dbb4429656cff5d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270120T173000Z
+DTEND:20270120T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11625
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11625
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6d7399ef07d6ac58@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270120T180000Z
+DTEND:20270120T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11659
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11659
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-20-utah-county-county-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270120T210000Z
 DTEND:20270120T230000Z
 SUMMARY:Utah County County Commission
@@ -898,8 +2313,32 @@ DESCRIPTION:2 PM. How to comment: https://intheworksnews.com/north-utah-co
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c93d970abdff2d45@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270120T210000Z
+DTEND:20270121T020000Z
+SUMMARY:High School Swim Meet - Senior Night
+LOCATION:American Fork UT 84003
+DESCRIPTION:2 PM to 7 PM. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=11493
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11493
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4097d035d4245ecd@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270120T230000Z
+DTEND:20270121T000000Z
+SUMMARY:Project Impact
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 5 PM. Service Club for teens ages 12-18. Details: http
+ s://www.americanfork.gov/calendar.aspx?EID=12275
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12275
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-20-american-fork-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270121T013000Z
 DTEND:20270121T033000Z
 SUMMARY:American Fork Planning Commission
@@ -910,8 +2349,117 @@ DESCRIPTION:6:30 PM. How to comment: https://intheworksnews.com/north-utah
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-1651de5e5ea72214@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270121T173000Z
+DTEND:20270121T180000Z
+SUMMARY:Bilingual Storytime
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:10:30 AM to 11 AM. Cuentos\, música\, y actividades en españ
+ ol/ingles para los niños y sus padres o encargados -- Stories\, music\, 
+ and activities in English/Spanish for children and their caregivers. Deta
+ ils: https://www.americanfork.gov/calendar.aspx?EID=11690
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11690
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e4aa95c311f1ed71@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270121T230000Z
+DTEND:20270122T000000Z
+SUMMARY:Book Buddies
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Join our monthly book club just for kids ages 6-
+ 9. Each month\, we’ll read and talk about a new book\, enjoy fun activi
+ ties\, and have some tasty snacks together. Details: https://www.american
+ fork.gov/calendar.aspx?EID=11351
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11351
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8632f5a106909ce3@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270121T230000Z
+DTEND:20270122T003000Z
+SUMMARY:Coding Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 5:30 PM. Learn block coding from a real engineer! Deta
+ ils: https://www.americanfork.gov/calendar.aspx?EID=12425
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12425
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f24850ad5055db58@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270122T000000Z
+DTEND:20270122T013000Z
+SUMMARY:Dungeons & Dragons Beginner Class
+LOCATION:Library Meeting Room 2 - 64 S 100 E American Fork UT 84003
+DESCRIPTION:5 PM to 6:30 PM. If you feel new to D&D or even would just lik
+ e a refresher on how to play\, come learn from our professional Dungeon M
+ aster how to play and build a character. Details: https://www.americanfor
+ k.gov/calendar.aspx?EID=12247
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12247
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cf7673509713cbc0@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270122T020000Z
+DTEND:20270122T040000Z
+SUMMARY:Adult Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 9 PM. If you want support and help with your novel or 
+ even just learning how to write better we are here for you on your journe
+ y! Details: https://www.americanfork.gov/calendar.aspx?EID=12185
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12185
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c43f0225f681a96c@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270122T020000Z
+DTEND:20270122T030000Z
+SUMMARY:ESL Study Hall
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Independent group study to catch up on past less
+ ons or to have a study day. Details: https://www.americanfork.gov/calenda
+ r.aspx?EID=12342
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12342
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-87abe316c88838ff@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270122T020000Z
+DTEND:20270122T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12313
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12313
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-18a3081c8accde49@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270122T020000Z
+DTEND:20270122T030000Z
+SUMMARY:Kiss & Tell Book Club
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 8 PM. Our romance book club is devoted to the drama an
+ d delight of love stories. Details: https://www.americanfork.gov/calendar
+ .aspx?EID=11054
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11054
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-f8c47e23d899b2ac@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270122T020000Z
 DTEND:20270122T040000Z
 SUMMARY:Miss Saratoga Springs - Mandatory Parent Meeting
@@ -923,8 +2471,245 @@ CATEGORIES:Community events
 URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7241
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-882001ed0aac2de2@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270122T171500Z
+DTEND:20270122T174500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:15 AM to 10:45 AM. Storytime with Miss Kathleen including s
+ ongs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 month
+ s to 2 years and their caregivers. Details: https://www.americanfork.gov/
+ calendar.aspx?EID=11811
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11811
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f7c2a5e7f896d16b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270122T180000Z
+DTEND:20270122T183000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11861
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11861
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d27d95e35c6140ed@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:12 PM to 2 PM. Join us for fantasy adventuring fun and friends
+ hip! Details: https://www.americanfork.gov/calendar.aspx?EID=11916
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11916
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2731dbc2374e3109@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270123T210000Z
+DTEND:20270123T230000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:2 PM to 4 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=11967
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11967
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f205af6a6f823ff7@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270125T161500Z
+DTEND:20270125T164500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:9:15 AM to 9:45 AM. Storytime with Miss Kathleen including son
+ gs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months 
+ to 2 years and their caregivers. Details: https://www.americanfork.gov/ca
+ lendar.aspx?EID=11708
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11708
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b5e7b7846e06b03e@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270125T170000Z
+DTEND:20270125T173000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11760
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11760
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a466ccb1e8b7e7cb@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270125T180000Z
+DTEND:20270125T190000Z
+SUMMARY:Little Art Explorers
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:11 AM to 12 PM. Children ages 3-5 with a grown-up can join us 
+ anytime between 11 AM and 12 PM where they will explore\, discover\, and 
+ create with different art materials and techniques in this open-ended art
+  class. Details: https://www.americanfork.gov/calendar.aspx?EID=11359
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11359
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9938f4c0c0620bc2@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270125T220000Z
+DTEND:20270126T000000Z
+SUMMARY:Teen Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:3 PM to 5 PM. Teens ages 12-17 are invited to a writing lesson
+  from our professional editor presenter. Details: https://www.americanfor
+ k.gov/calendar.aspx?EID=12122
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12122
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ea80e7ffe581d112@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270125T230000Z
+DTEND:20270126T000000Z
+SUMMARY:Pokémon Club
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Pokémon lovers ages 6-12 are invited to bring t
+ heir cards to battle\, trade\, and do a fun Pokémon-themed activity! Det
+ ails: https://www.americanfork.gov/calendar.aspx?EID=12271
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12271
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-505cc0b469c518c4@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270126T003000Z
+DTEND:20270126T033000Z
+SUMMARY:R.A.D. Women
+LOCATION:1650 E. Stagecoach Run\, Eagle Mountain\, UT 84005
+DESCRIPTION:5:30 PM to 8:30 PM. Register for any of these classes at the l
+ ink below. Details: https://eaglemountain.gov/events/r-a-d-women-4/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/r-a-d-women-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-857e700e41c1875b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270126T013000Z
+DTEND:20270126T033000Z
+SUMMARY:Paint Night at the Library
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:6:30 PM to 8:30 PM. Local artist April Terry will guide you th
+ rough creating your own masterpiece. Details: https://www.americanfork.go
+ v/calendar.aspx?EID=12429
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12429
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9a4845d429089d71@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270126T020000Z
+DTEND:20270126T033000Z
+SUMMARY:Adult Bingo Night
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:7 PM to 8:30 PM. Join us for a fun and relaxed game of Bingo a
+ t the library! Details: https://www.americanfork.gov/calendar.aspx?EID=12
+ 302
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12302
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7e04addfe961ff9d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270126T020000Z
+DTEND:20270126T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12314
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12314
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e930eb074215d5e1@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270126T170000Z
+DTEND:20270126T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11592
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11592
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dfdc81e972741974@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270126T173000Z
+DTEND:20270126T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11626
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11626
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3221d4eb6022c1df@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270126T180000Z
+DTEND:20270126T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11660
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11660
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-739e275855e32ece@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270126T230000Z
+DTEND:20270127T010000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 6 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=12018
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12018
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a39d69c3cf5919f2@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270126T230000Z
+DTEND:20270127T000000Z
+SUMMARY:Pop Up Lounge
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 5 PM. Low-key activities with different vibes each wee
+ k. Details: https://www.americanfork.gov/calendar.aspx?EID=12353
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12353
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-26-eagle-mountain-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270127T003000Z
 DTEND:20270127T033000Z
 SUMMARY:Eagle Mountain Planning Commission
@@ -937,7 +2722,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-26-vineyard-city-council@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270127T010000Z
 DTEND:20270127T030000Z
 SUMMARY:Vineyard City Council
@@ -948,8 +2733,22 @@ DESCRIPTION:6 PM. How to comment: https://intheworksnews.com/north-utah-co
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-33525f98248ab784@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270127T010000Z
+DTEND:20270127T030000Z
+SUMMARY:Dungeons & Dragons (Adults)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6 PM to 8 PM. Join us for a fantasy role-playing game of adven
+ ture and excitement! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=12070
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12070
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-26-american-fork-city-council@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270127T020000Z
 DTEND:20270127T040000Z
 SUMMARY:American Fork City Council
@@ -961,7 +2760,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-26-lehi-city-council@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270127T020000Z
 DTEND:20270127T040000Z
 SUMMARY:Lehi City Council
@@ -972,8 +2771,98 @@ DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/north-utah-co
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-abdf67cf5d73b0d3@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270127T020000Z
+DTEND:20270127T033000Z
+SUMMARY:Embroidery Basics
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 8:30 PM. Adult craft classes with different activities
+ . Details: https://www.americanfork.gov/calendar.aspx?EID=12303
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12303
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b7731b7fd1521faa@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270127T170000Z
+DTEND:20270127T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11593
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11593
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-42bc2c49fac792c0@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270127T173000Z
+DTEND:20270127T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11627
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11627
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-da0b6f4c0d685d78@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270127T180000Z
+DTEND:20270127T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11661
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11661
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9426ef237da1c1fc@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270128T010000Z
+DTEND:20270128T020000Z
+SUMMARY:Teen Book Riot
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:6 PM to 7 PM. It's a book club just for teens! Details: https:
+ //www.americanfork.gov/calendar.aspx?EID=12279
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12279
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-49c0904a241eccb4@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270128T173000Z
+DTEND:20270128T180000Z
+SUMMARY:Bilingual Storytime
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:10:30 AM to 11 AM. Cuentos\, música\, y actividades en españ
+ ol/ingles para los niños y sus padres o encargados -- Stories\, music\, 
+ and activities in English/Spanish for children and their caregivers. Deta
+ ils: https://www.americanfork.gov/calendar.aspx?EID=11691
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11691
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-09606966e5e54b95@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270128T224500Z
+DTEND:20270128T234500Z
+SUMMARY:Lego Lab
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:3:45 PM to 4:45 PM. Drop in\, grab some Lego bricks\, and let 
+ your imagination come to life! Details: https://www.americanfork.gov/cale
+ ndar.aspx?EID=12263
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12263
+END:VEVENT
+BEGIN:VEVENT
 UID:m-2027-01-28-saratoga-springs-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270129T010000Z
 DTEND:20270129T030000Z
 SUMMARY:Saratoga Springs Planning Commission
@@ -986,7 +2875,7 @@ CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:m-2027-01-28-lehi-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270129T020000Z
 DTEND:20270129T040000Z
 SUMMARY:Lehi Planning Commission
@@ -997,8 +2886,433 @@ DESCRIPTION:7 PM. How to comment: https://intheworksnews.com/north-utah-co
 CATEGORIES:Public meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-e6c739a91fc2443f@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270129T020000Z
+DTEND:20270129T040000Z
+SUMMARY:Adult Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 9 PM. If you want support and help with your novel or 
+ even just learning how to write better we are here for you on your journe
+ y! Details: https://www.americanfork.gov/calendar.aspx?EID=12186
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12186
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9578bb1d74d5939e@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270129T020000Z
+DTEND:20270129T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12315
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12315
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f477a78201ec0c0d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270129T171500Z
+DTEND:20270129T174500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:15 AM to 10:45 AM. Storytime with Miss Kathleen including s
+ ongs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 month
+ s to 2 years and their caregivers. Details: https://www.americanfork.gov/
+ calendar.aspx?EID=11812
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11812
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bf61f39681d71935@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270129T180000Z
+DTEND:20270129T183000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11862
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11862
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-45dd8753b998cce0@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270130T010000Z
+DTEND:20270130T023000Z
+SUMMARY:Well-Read Dinner
+LOCATION:Library Rotunda - 64 S 100 E American Fork UT 84003
+DESCRIPTION:6 PM to 7:30 PM. Annual dinner for those who read 50 books in 
+ 2026 and turned in their reading log by January 4. Must RSVP by January 1
+ 6 (link will be sent in an email). Details: https://www.americanfork.gov/
+ calendar.aspx?EID=12430
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12430
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-179cb41e8afd43fa@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270130T190000Z
+DTEND:20270130T210000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:12 PM to 2 PM. Join us for fantasy adventuring fun and friends
+ hip! Details: https://www.americanfork.gov/calendar.aspx?EID=11917
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11917
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fdf56267dd1cf9d5@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270130T210000Z
+DTEND:20270130T230000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:2 PM to 4 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=11968
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11968
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-46bc5d81dcfca42a@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270201T161500Z
+DTEND:20270201T164500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:9:15 AM to 9:45 AM. Storytime with Miss Kathleen including son
+ gs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months 
+ to 2 years and their caregivers. Details: https://www.americanfork.gov/ca
+ lendar.aspx?EID=11709
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11709
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0231ce4fdca9bf11@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270201T170000Z
+DTEND:20270201T173000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11761
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11761
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0f6ef65e7c82d8fc@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270201T180000Z
+DTEND:20270201T183000Z
+SUMMARY:Music Time
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:11 AM to 11:30 AM. Sing\, move\, shake\, and play at this inte
+ ractive music class! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=11452
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11452
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-efc73d6b02a4b7a7@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270201T183000Z
+DTEND:20270201T190000Z
+SUMMARY:Music Time
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:11:30 AM to 12 PM. Sing\, move\, shake\, and play at this inte
+ ractive music class! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=12305
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12305
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bead86febab4b855@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270201T220000Z
+DTEND:20270202T000000Z
+SUMMARY:Teen Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:3 PM to 5 PM. Teens ages 12-17 are invited to a writing lesson
+  from our professional editor presenter. Details: https://www.americanfor
+ k.gov/calendar.aspx?EID=12123
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12123
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3e56fe427e18389c@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270202T003000Z
+DTEND:20270202T033000Z
+SUMMARY:R.A.D. Women
+LOCATION:1650 E. Stagecoach Run\, Eagle Mountain\, UT 84005
+DESCRIPTION:5:30 PM to 8:30 PM. Register for any of these classes at the l
+ ink below. Details: https://eaglemountain.gov/events/r-a-d-women-4/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/r-a-d-women-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d12c32f890b06c2d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270202T010000Z
+DTEND:20270202T013000Z
+SUMMARY:Pajama Storytime
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6 PM to 6:30 PM. Snuggle up in your pjs for stories\, songs\, 
+ and bedtime fun at this cozy storytime with Miss Erin. Details: https://w
+ ww.americanfork.gov/calendar.aspx?EID=11390
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11390
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ccbbc32dd4d6efc2@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270202T020000Z
+DTEND:20270202T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12316
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12316
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b8aed444f031e2e3@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270202T170000Z
+DTEND:20270202T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11594
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11594
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-039a06e44651abd6@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270202T173000Z
+DTEND:20270202T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11628
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11628
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-98fc0537adf65b0d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270202T180000Z
+DTEND:20270202T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11662
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11662
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ba876d9a8180d906@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270202T230000Z
+DTEND:20270203T010000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 6 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=12019
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12019
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c9b33e0a88673fac@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270203T010000Z
+DTEND:20270203T030000Z
+SUMMARY:Dungeons & Dragons (Adults)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6 PM to 8 PM. Join us for a fantasy role-playing game of adven
+ ture and excitement! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=12071
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12071
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-aa48360d93935621@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270203T170000Z
+DTEND:20270203T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11595
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11595
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ba29784585915390@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270203T173000Z
+DTEND:20270203T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11629
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11629
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8e34a4e0da03e846@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270203T180000Z
+DTEND:20270203T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11663
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11663
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-df3293beb4ab132d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270204T020000Z
+DTEND:20270204T033000Z
+SUMMARY:Switch It Up
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 8:30 PM. Join us for a fun teen gaming activity where 
+ you can challenge friends to Mario Kart or Super Smash Bros. on the Ninte
+ ndo Switch! Details: https://www.americanfork.gov/calendar.aspx?EID=12419
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12419
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-42ff6a43162072e8@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270204T173000Z
+DTEND:20270204T180000Z
+SUMMARY:Bilingual Storytime
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:10:30 AM to 11 AM. Cuentos\, música\, y actividades en españ
+ ol/ingles para los niños y sus padres o encargados -- Stories\, music\, 
+ and activities in English/Spanish for children and their caregivers. Deta
+ ils: https://www.americanfork.gov/calendar.aspx?EID=11692
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11692
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fa5bb9a65e66e6a7@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270204T230000Z
+DTEND:20270205T000000Z
+SUMMARY:Choose Your Own Adventure Book Club
+LOCATION:Library Conference Room - 64 S 100 S American Fork UT 84003
+DESCRIPTION:4 PM to 5 PM. We'll read a provided CYOA book together and vot
+ e on which path to take! Details: https://www.americanfork.gov/calendar.a
+ spx?EID=11189
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11189
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d9d575c6e4430d49@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270204T230000Z
+DTEND:20270205T000000Z
+SUMMARY:Kids' Adventure Zone
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Adventures await at the library for kids ages 6-
+ 8. Join us for a fun story followed by themed activities and hands-on cra
+ fts. Details: https://www.americanfork.gov/calendar.aspx?EID=11327
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0b00bfac9196f2a3@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270205T000000Z
+DTEND:20270205T013000Z
+SUMMARY:Dungeon Master Club (Adults)
+LOCATION:Library Meeting Room 2 - 64 S 100 E American Fork UT 84003
+DESCRIPTION:5 PM to 6:30 PM. Whether you are just getting started or have 
+ been a Dungeon Master for years we are here to support one another and le
+ arn how to DM even better! Details: https://www.americanfork.gov/calendar
+ .aspx?EID=12236
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12236
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-36deb15de2e92e6b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270205T020000Z
+DTEND:20270205T040000Z
+SUMMARY:Adult Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 9 PM. If you want support and help with your novel or 
+ even just learning how to write better we are here for you on your journe
+ y! Details: https://www.americanfork.gov/calendar.aspx?EID=12187
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12187
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5e28712e79222e02@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270205T020000Z
+DTEND:20270205T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12317
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12317
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-50d952af4a05ab5f@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270205T171500Z
+DTEND:20270205T174500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:15 AM to 10:45 AM. Storytime with Miss Kathleen including s
+ ongs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 month
+ s to 2 years and their caregivers. Details: https://www.americanfork.gov/
+ calendar.aspx?EID=11813
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11813
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b0b1cdd05422e368@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270205T180000Z
+DTEND:20270205T183000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11863
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11863
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-3b2728b97d6eb3da@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270206T000000Z
 DTEND:20270206T020000Z
 SUMMARY:Senior Social - We love Our Seniors
@@ -1011,8 +3325,34 @@ CATEGORIES:Community events
 URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7239
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c807c76c8c7992a5@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270206T190000Z
+DTEND:20270206T210000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:12 PM to 2 PM. Join us for fantasy adventuring fun and friends
+ hip! Details: https://www.americanfork.gov/calendar.aspx?EID=11918
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11918
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1a8071c156eb972a@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270206T210000Z
+DTEND:20270206T230000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:2 PM to 4 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=11969
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11969
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-f895aab1a22a26ab@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20270207T020000Z
 DTEND:20270207T043000Z
 SUMMARY:Youth Council Sweethearts Dance
@@ -1022,5 +3362,515 @@ DESCRIPTION:7 PM to 9:30 PM. Youth Council Sweethearts Dance Teens\, grab
  ntain.gov/events/2027-youth-council-sweethearts-dance/
 CATEGORIES:Community events
 URL:https://eaglemountain.gov/events/2027-youth-council-sweethearts-dance/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-58fdda0fe22a16ce@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270208T161500Z
+DTEND:20270208T164500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:9:15 AM to 9:45 AM. Storytime with Miss Kathleen including son
+ gs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months 
+ to 2 years and their caregivers. Details: https://www.americanfork.gov/ca
+ lendar.aspx?EID=11710
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11710
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cef39ecd05891da8@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270208T170000Z
+DTEND:20270208T173000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11762
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11762
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e1212407f28bab6a@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270208T220000Z
+DTEND:20270209T000000Z
+SUMMARY:Author Write Night (Teens)
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:3 PM to 5 PM. Teens are invited to learn from a new author eac
+ h month! Details: https://www.americanfork.gov/calendar.aspx?EID=12172
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12172
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d5a2f325e0006f3b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270208T220000Z
+DTEND:20270209T000000Z
+SUMMARY:Teen Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:3 PM to 5 PM. Teens ages 12-17 are invited to a writing lesson
+  from our professional editor presenter. Details: https://www.americanfor
+ k.gov/calendar.aspx?EID=12124
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12124
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7bb2976962a056c0@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270209T003000Z
+DTEND:20270209T033000Z
+SUMMARY:R.A.D. Women
+LOCATION:1650 E. Stagecoach Run\, Eagle Mountain\, UT 84005
+DESCRIPTION:5:30 PM to 8:30 PM. Register for any of these classes at the l
+ ink below. Details: https://eaglemountain.gov/events/r-a-d-women-4/
+CATEGORIES:Community events
+URL:https://eaglemountain.gov/events/r-a-d-women-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6d7ff00ce053950a@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270209T020000Z
+DTEND:20270209T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12318
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12318
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2e92558cb7c0b077@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270209T170000Z
+DTEND:20270209T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11596
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11596
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b8af34e7c54e3f75@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270209T173000Z
+DTEND:20270209T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11630
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11630
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-69a0abd52f1aa9e8@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270209T180000Z
+DTEND:20270209T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11664
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11664
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cb5d237e37540b2f@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270209T224500Z
+DTEND:20270209T234500Z
+SUMMARY:Lego Lab
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:3:45 PM to 4:45 PM. Drop in\, grab some Lego bricks\, and let 
+ your imagination come to life! Details: https://www.americanfork.gov/cale
+ ndar.aspx?EID=12260
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12260
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-35b2928f98473316@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270209T230000Z
+DTEND:20270210T010000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 6 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=12020
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12020
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-61074b03c9a669f2@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270210T010000Z
+DTEND:20270210T030000Z
+SUMMARY:Dungeons & Dragons (Adults)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6 PM to 8 PM. Join us for a fantasy role-playing game of adven
+ ture and excitement! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=12072
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12072
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2dd90bbfa9737b58@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270210T170000Z
+DTEND:20270210T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11597
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11597
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-17361b43c987bc33@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270210T173000Z
+DTEND:20270210T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11631
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11631
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-083cdb535711b70a@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270210T180000Z
+DTEND:20270210T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11665
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11665
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ee3935a90056d8cd@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270210T220000Z
+DTEND:20270211T033000Z
+SUMMARY:HAST swim meet - Last Chance Meet
+LOCATION:American Fork UT 84003
+DESCRIPTION:3 PM to 8:30 PM. Details: https://www.americanfork.gov/calenda
+ r.aspx?EID=11494
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11494
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b2dccae2e2553d16@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270210T230000Z
+DTEND:20270211T000000Z
+SUMMARY:Pokémon Club
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Pokémon lovers ages 6-12 are invited to bring t
+ heir cards to battle\, trade\, and do a fun Pokémon-themed activity! Det
+ ails: https://www.americanfork.gov/calendar.aspx?EID=12268
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12268
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-535b51a5a734f209@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270210T230000Z
+DTEND:20270211T000000Z
+SUMMARY:Teen Creative Collective
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 5 PM. Get creative at our fun monthly hands-on activit
+ y for teens in grades 6-12. Details: https://www.americanfork.gov/calenda
+ r.aspx?EID=11274
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11274
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-480ccd270eaa65a6@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270211T173000Z
+DTEND:20270211T180000Z
+SUMMARY:Bilingual Storytime
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:10:30 AM to 11 AM. Cuentos\, música\, y actividades en españ
+ ol/ingles para los niños y sus padres o encargados -- Stories\, music\, 
+ and activities in English/Spanish for children and their caregivers. Deta
+ ils: https://www.americanfork.gov/calendar.aspx?EID=11693
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11693
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a7d314612ab51bf0@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270211T230000Z
+DTEND:20270212T000000Z
+SUMMARY:Tween Club
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Kids ages 9-12 are invited to a fun monthly acti
+ vity. Details: https://www.americanfork.gov/calendar.aspx?EID=11335
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11335
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6fa91d188ce101cc@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270212T013000Z
+DTEND:20270212T023000Z
+SUMMARY:Dementia Caregiver Support Group
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6:30 PM to 7:30 PM. This group\, in partnership with MAG Utah\
+ , offers education\, shared experiences\, and support for those caring fo
+ r someone with dementia. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=12285
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12285
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3e09c005527b3abe@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270212T020000Z
+DTEND:20270212T040000Z
+SUMMARY:Adult Writer's Club
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 9 PM. If you want support and help with your novel or 
+ even just learning how to write better we are here for you on your journe
+ y! Details: https://www.americanfork.gov/calendar.aspx?EID=12188
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12188
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-aef9b59414a522fb@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270212T020000Z
+DTEND:20270212T030000Z
+SUMMARY:ESL Study Hall
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Independent group study to catch up on past less
+ ons or to have a study day. Details: https://www.americanfork.gov/calenda
+ r.aspx?EID=12343
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12343
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8b595c66ff5966f9@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270212T020000Z
+DTEND:20270212T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12319
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12319
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d6d7d6628a1d29c7@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270212T171500Z
+DTEND:20270212T174500Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:15 AM to 10:45 AM. Storytime with Miss Kathleen including s
+ ongs\, rhymes\, bouncing\, and books for babies and toddlers ages 6 month
+ s to 2 years and their caregivers. Details: https://www.americanfork.gov/
+ calendar.aspx?EID=11814
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11814
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f3642de9a3bf0430@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270212T180000Z
+DTEND:20270212T183000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11864
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11864
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-41dd628402a95561@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270213T190000Z
+DTEND:20270213T210000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:12 PM to 2 PM. Join us for fantasy adventuring fun and friends
+ hip! Details: https://www.americanfork.gov/calendar.aspx?EID=11919
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11919
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e390a81f04ba7a8d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270213T210000Z
+DTEND:20270213T230000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:2 PM to 4 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=11970
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11970
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c8ddbd7fb3c57055@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:City Offices Closed for Presidents Day
+DESCRIPTION:Eagle Mountain City offices will be closed Monday\, February 1
+ 5\, for Presidents Day. The holiday honors George Washington\, Abraham Li
+ ncoln and the leaders who have served as President of the United… Detai
+ ls: https://eaglemountain.gov/events/city-offices-closed-presidents-day-2
+ 027/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/city-offices-closed-presidents-day-20
+ 27/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-be72b2ea69468ebc@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270215T140000Z
+DTEND:20270216T010000Z
+SUMMARY:City Offices Closed
+LOCATION:Saratoga Springs UT 84045
+DESCRIPTION:7 AM to 6 PM. City offices closed for Presidents' Day Details:
+  https://www.saratogasprings-ut.gov/calendar.aspx?EID=7210
+CATEGORIES:Closures
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7210
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4baf7ee557688c78@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270215T160000Z
+DTEND:20270216T040000Z
+SUMMARY:LIBRARY CLOSED
+LOCATION:Library - 64 S 100 E American Fork UT 84003
+DESCRIPTION:9 AM to 9 PM. Details: https://www.americanfork.gov/calendar.a
+ spx?EID=11910
+CATEGORIES:Closures
+URL:https://www.americanfork.gov/calendar.aspx?EID=11910
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-63f446d74d18e370@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270215T180000Z
+DTEND:20270215T190000Z
+SUMMARY:Little Art Explorers
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:11 AM to 12 PM. Children ages 3-5 with a grown-up can join us 
+ anytime between 11 AM and 12 PM where they will explore\, discover\, and 
+ create with different art materials and techniques in this open-ended art
+  class. Details: https://www.americanfork.gov/calendar.aspx?EID=11360
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11360
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-03dbc5ccef40cf16@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270216T020000Z
+DTEND:20270216T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12320
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12320
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2832a5f00fd71300@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270216T020000Z
+DTEND:20270216T030000Z
+SUMMARY:Family Night at the Library
+LOCATION:Library Children's Area - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 8 PM. Monthly night of fun and family-friendly activit
+ ies. Details: https://www.americanfork.gov/calendar.aspx?EID=11368
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11368
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3b122251eed91e51@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270216T170000Z
+DTEND:20270216T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11598
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11598
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b5d03c2ea4bcd5c5@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270216T173000Z
+DTEND:20270216T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11632
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11632
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2600155593fbf338@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270216T180000Z
+DTEND:20270216T183000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11666
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11666
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c3db6a3c33414877@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270216T230000Z
+DTEND:20270217T010000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 6 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=12021
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12021
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1743de3bc6acadd6@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270217T010000Z
+DTEND:20270217T030000Z
+SUMMARY:Dungeons & Dragons (Adults)
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:6 PM to 8 PM. Join us for a fantasy role-playing game of adven
+ ture and excitement! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=12073
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12073
 END:VEVENT
 END:VCALENDAR

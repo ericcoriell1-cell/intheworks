@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-HVYT87D8-2026-12-14-review@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Alvera Pergola and Barbeque Patio: staff review committee
+LOCATION:American Fork Development Review Committee
+DESCRIPTION:Staff review committee acted on the request Dec 14. Project: A
+ lvera Pergola and Barbeque Patio https://intheworksnews.com/north-utah-co
+ unty/projects/alvera-pergola-and-barbeque-patio/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/alvera-pergola-a
+ nd-barbeque-patio/
+END:VEVENT
+END:VCALENDAR

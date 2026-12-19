@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-857e700e41c1875b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270126T013000Z
+DTEND:20270126T033000Z
+SUMMARY:Paint Night at the Library
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:6:30 PM to 8:30 PM. Local artist April Terry will guide you th
+ rough creating your own masterpiece. Details: https://www.americanfork.go
+ v/calendar.aspx?EID=12429
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12429
+END:VEVENT
+END:VCALENDAR

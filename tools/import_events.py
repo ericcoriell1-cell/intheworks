@@ -31,6 +31,7 @@ CONTENT = ROOT / "content"
 CITY_CALENDARS = {
     "Saratoga Springs": "https://www.saratogasprings-ut.gov/calendar.aspx",
     "Eagle Mountain": "https://eaglemountain.gov/events/",
+    "American Fork": "https://www.americanfork.gov/calendar.aspx",
     "Lehi": "https://thanksgivingpoint.org/calendar/",
 }
 MEETING = re.compile(r"\b(city council|planning commission|council meeting|work session)\b", re.I)
@@ -94,6 +95,14 @@ def main():
     corridor, src = sys.argv[1], Path(sys.argv[2])
     raw = json.loads(src.read_text())
     out = [e for e in (normalize(x) for x in raw) if e]
+    # the same event can appear in two feeds of one city (e.g. library closures): keep the first
+    seen, uniq = set(), []
+    for e in out:
+        k = (e["city"], e["title"], e["start"], e.get("location"))
+        if k not in seen:
+            seen.add(k)
+            uniq.append(e)
+    out = uniq
     out.sort(key=lambda e: (e["start"], e["title"]))
     sources = sorted({e["source"] for e in out})
     data = {"updated": dt.date.today().isoformat(),

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-ca05c268a08c04c7@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:City Offices Closed for Martin Luther King Jr. Day
+DESCRIPTION:Eagle Mountain City offices will be closed Monday\, January 18
+ \, in observance of Martin Luther King Jr. Day (MLK Day). The holiday hon
+ ors Dr. King’s life and his lasting work for civil rights\,… Details:
+  https://eaglemountain.gov/events/city-offices-closed-mlk-day-2027/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/city-offices-closed-mlk-day-2027/
+END:VEVENT
+END:VCALENDAR

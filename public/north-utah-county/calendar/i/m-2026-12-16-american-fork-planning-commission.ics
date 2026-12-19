@@ -8,15 +8,16 @@ X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:m-2026-12-16-american-fork-planning-commission@intheworksnews.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART:20261217T013000Z
 DTEND:20261217T033000Z
 SUMMARY:American Fork Planning Commission
 LOCATION:American Fork City Hall\, 31 N. Church St.\, American Fork\, UT
-DESCRIPTION:6:30 PM. Agenda: https://www.utah.gov/pmn/sitemap/notice/11308
- 27.html How to comment: https://intheworksnews.com/north-utah-county/meet
- ings/
-CATEGORIES:Public meetings
+DESCRIPTION:6:30 PM. Project: Lawn Thumbs Mowing Company https://inthework
+ snews.com/north-utah-county/projects/lawn-thumbs-mowing-company/ Agenda: 
+ https://www.utah.gov/pmn/sitemap/notice/1130827.html How to comment: http
+ s://intheworksnews.com/north-utah-county/meetings/
+CATEGORIES:Public meetings,Project milestones
 URL:https://www.utah.gov/pmn/sitemap/notice/1130827.html
 END:VEVENT
 END:VCALENDAR

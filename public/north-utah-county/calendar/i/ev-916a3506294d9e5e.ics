@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-916a3506294d9e5e@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270105T170000Z
+DTEND:20270105T173000Z
+SUMMARY:Toddler Tales Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10 AM to 10:30 AM. Join Miss Ann for stories\, movement\, and 
+ more! Details: https://www.americanfork.gov/calendar.aspx?EID=11586
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11586
+END:VEVENT
+END:VCALENDAR

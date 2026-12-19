@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-b8af34e7c54e3f75@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270209T173000Z
+DTEND:20270209T180000Z
+SUMMARY:Preschool Pals Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:10:30 AM to 11 AM. Children ages 3-5 years are invited to join
+  Miss Breeana for songs\, stories\, and more! Details: https://www.americ
+ anfork.gov/calendar.aspx?EID=11630
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11630
+END:VEVENT
+END:VCALENDAR

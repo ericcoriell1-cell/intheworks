@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-e4aa95c311f1ed71@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270121T230000Z
+DTEND:20270122T000000Z
+SUMMARY:Book Buddies
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Join our monthly book club just for kids ages 6-
+ 9. Each month\, we’ll read and talk about a new book\, enjoy fun activi
+ ties\, and have some tasty snacks together. Details: https://www.american
+ fork.gov/calendar.aspx?EID=11351
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11351
+END:VEVENT
+END:VCALENDAR

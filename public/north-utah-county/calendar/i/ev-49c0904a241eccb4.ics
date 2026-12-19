@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-49c0904a241eccb4@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270128T173000Z
+DTEND:20270128T180000Z
+SUMMARY:Bilingual Storytime
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:10:30 AM to 11 AM. Cuentos\, música\, y actividades en españ
+ ol/ingles para los niños y sus padres o encargados -- Stories\, music\, 
+ and activities in English/Spanish for children and their caregivers. Deta
+ ils: https://www.americanfork.gov/calendar.aspx?EID=11691
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11691
+END:VEVENT
+END:VCALENDAR

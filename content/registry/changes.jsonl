@@ -142,3 +142,34 @@
 {"at": "2026-12-17T00:00:36Z", "action": "review_resolved", "review": "R-BXAHEYQN", "resolution": "dismiss", "project": "P-Y1AAZF01"}
 {"at": "2026-12-17T00:00:36Z", "action": "review_resolved", "review": "R-9TNK9V53", "resolution": "dismiss", "project": "P-VRZBN1YT"}
 {"at": "2026-12-17T00:00:36Z", "action": "review_resolved", "review": "R-MQTPSNP2", "resolution": "dismiss", "project": "P-4H1Z414P"}
+{"at": "2026-12-19T05:49:54Z", "action": "site_created", "site": "S-97WDCDWW"}
+{"at": "2026-12-19T05:49:54Z", "action": "project_created", "project": "P-9BN88DPP", "corridor": "lehi", "site": "S-97WDCDWW", "cycle_key": "seen:2026-12-21"}
+{"at": "2026-12-19T05:49:54Z", "action": "source_attached", "project": "P-9BN88DPP", "source": "utah-pmn-notice:1131937", "level": "item"}
+{"at": "2026-12-19T05:49:54Z", "action": "site_created", "site": "S-RVV62SVC"}
+{"at": "2026-12-19T05:49:54Z", "action": "project_created", "project": "P-HVYT87D8", "corridor": "lehi", "site": "S-RVV62SVC", "cycle_key": "seen:2026-12-14"}
+{"at": "2026-12-19T05:49:54Z", "action": "source_attached", "project": "P-HVYT87D8", "source": "utah-pmn-notice:1130365", "level": "item"}
+{"at": "2026-12-19T05:49:54Z", "action": "site_created", "site": "S-SYCMX5JN"}
+{"at": "2026-12-19T05:49:54Z", "action": "project_created", "project": "P-GHA48RHK", "corridor": "lehi", "site": "S-SYCMX5JN", "cycle_key": "seen:2026-12-16"}
+{"at": "2026-12-19T05:49:54Z", "action": "source_attached", "project": "P-GHA48RHK", "source": "utah-pmn-notice:1130827", "level": "item"}
+{"at": "2026-12-19T05:49:54Z", "action": "site_created", "site": "S-ZJXTZM7V"}
+{"at": "2026-12-19T05:49:54Z", "action": "project_created", "project": "P-0ZQMPKDQ", "corridor": "lehi", "site": "S-ZJXTZM7V", "cycle_key": "seen:2026-11-10"}
+{"at": "2026-12-19T05:49:54Z", "action": "source_attached", "project": "P-0ZQMPKDQ", "source": "utah-pmn-notice:1119349", "level": "item"}
+{"at": "2026-12-19T05:49:54Z", "action": "site_created", "site": "S-9W0KRSVG"}
+{"at": "2026-12-19T05:49:54Z", "action": "project_created", "project": "P-82K174T2", "corridor": "lehi", "site": "S-9W0KRSVG", "cycle_key": "app:vineyard:26-0011"}
+{"at": "2026-12-19T05:49:54Z", "action": "source_attached", "project": "P-82K174T2", "source": "utah-pmn-notice:1119349#orchards-7", "level": "item"}
+{"at": "2026-12-19T05:49:54Z", "action": "site_created", "site": "S-BQ7HWWM3"}
+{"at": "2026-12-19T05:49:54Z", "action": "project_created", "project": "P-6BFJ1W92", "corridor": "lehi", "site": "S-BQ7HWWM3", "cycle_key": "seen:2026-12-02"}
+{"at": "2026-12-19T05:49:54Z", "action": "source_attached", "project": "P-6BFJ1W92", "source": "utah-pmn-notice:1127469#sunlight", "level": "item"}
+{"at": "2026-12-19T05:49:54Z", "action": "site_created", "site": "S-3C3F77X0"}
+{"at": "2026-12-19T05:49:54Z", "action": "project_created", "project": "P-BJZ7KJS7", "corridor": "lehi", "site": "S-3C3F77X0", "cycle_key": "app:vineyard:26-0016"}
+{"at": "2026-12-19T05:49:54Z", "action": "source_attached", "project": "P-BJZ7KJS7", "source": "utah-pmn-notice:1127469#public-works", "level": "item"}
+{"at": "2026-12-19T05:50:05Z", "action": "review_resolved", "review": "R-18G4ZW2Y", "resolution": "new", "project": "P-9BN88DPP"}
+{"at": "2026-12-19T05:50:05Z", "action": "review_resolved", "review": "R-KC5GYEDS", "resolution": "new", "project": "P-HVYT87D8"}
+{"at": "2026-12-19T05:50:05Z", "action": "review_resolved", "review": "R-0R9ZPAV7", "resolution": "new", "project": "P-GHA48RHK"}
+{"at": "2026-12-19T05:50:05Z", "action": "review_resolved", "review": "R-DWHSST8W", "resolution": "new", "project": "P-0ZQMPKDQ"}
+{"at": "2026-12-19T05:50:05Z", "action": "review_resolved", "review": "R-S67G187P", "resolution": "new", "project": "P-82K174T2"}
+{"at": "2026-12-19T05:50:05Z", "action": "review_resolved", "review": "R-NSJYDMSX", "resolution": "new", "project": "P-6BFJ1W92"}
+{"at": "2026-12-19T05:50:05Z", "action": "review_resolved", "review": "R-PP66BHW8", "resolution": "new", "project": "P-BJZ7KJS7"}
+{"at": "2026-12-19T05:50:21Z", "action": "geo_tagged", "sites": 7, "as_of": "2026-12-19"}
+{"at": "2026-12-19T05:50:26Z", "action": "review_resolved", "review": "R-J9NSV8ZP", "resolution": "dismiss", "project": "P-VRZBN1YT"}
+{"at": "2026-12-19T05:50:26Z", "action": "review_resolved", "review": "R-W85JQ3QW", "resolution": "dismiss", "project": "P-4H1Z414P"}

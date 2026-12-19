@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-7a467a003ff20395@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270108T000000Z
+DTEND:20270108T013000Z
+SUMMARY:Dungeon Master Club (Adults)
+LOCATION:Library Meeting Room 2 - 64 S 100 E American Fork UT 84003
+DESCRIPTION:5 PM to 6:30 PM. Whether you are just getting started or have 
+ been a Dungeon Master for years we are here to support one another and le
+ arn how to DM even better! Details: https://www.americanfork.gov/calendar
+ .aspx?EID=12235
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12235
+END:VEVENT
+END:VCALENDAR

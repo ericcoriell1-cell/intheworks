@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-19",
  "corridor": "lehi",
  "name": "North Utah County",
  "view": {
@@ -2580,6 +2580,202 @@
      "date": "2026-10-07",
      "kind": "review",
      "label": "Planning commission review of a site plan change",
+     "body": "Planning Commission"
+    }
+   ]
+  },
+  {
+   "id": "P-9BN88DPP",
+   "slug": "baker-estates-plat-b",
+   "title": "Baker Estates Plat B",
+   "city": "American Fork",
+   "type": "Housing",
+   "status": "review",
+   "stage": "Staff review committee takes up the preliminary plan Dec 21.",
+   "summary": "A preliminary plan for a small subdivision on 0.53 acre in the R1-7500 residential zone.",
+   "address": "About 590 N. 270 E.",
+   "decides": "af-pc",
+   "geometry": null,
+   "site": "S-97WDCDWW",
+   "cycle_key": "seen:2026-12-21",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-21",
+     "kind": "review",
+     "label": "Staff review committee",
+     "body": "Development Review Committee"
+    }
+   ]
+  },
+  {
+   "id": "P-HVYT87D8",
+   "slug": "alvera-pergola-and-barbeque-patio",
+   "title": "Alvera Pergola and Barbeque Patio",
+   "city": "American Fork",
+   "type": "Restaurant",
+   "status": "review",
+   "stage": "Staff review committee acted on the request Dec 14.",
+   "summary": "An amended site plan to add a pergola and barbecue patio on a 4.69-acre site in the SC-1 planned shopping center zone.",
+   "address": "688 Nicholes Ln.",
+   "decides": "af-pc",
+   "geometry": null,
+   "site": "S-RVV62SVC",
+   "cycle_key": "seen:2026-12-14",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-14",
+     "kind": "review",
+     "label": "Staff review committee",
+     "body": "Development Review Committee"
+    }
+   ]
+  },
+  {
+   "id": "P-GHA48RHK",
+   "slug": "lawn-thumbs-mowing-company",
+   "title": "Lawn Thumbs Mowing Company",
+   "city": "American Fork",
+   "type": "Business",
+   "status": "review",
+   "stage": "Planning commission was asked Dec 16 to extend the site plan three months.",
+   "summary": "A three-month extension for a site plan for Lawn Thumbs Mowing Company on 0.487 acre in the CC-1 central commercial zone.",
+   "address": "120 N. Grant Ave.",
+   "decides": "af-pc",
+   "geometry": null,
+   "site": "S-SYCMX5JN",
+   "cycle_key": "seen:2026-12-16",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-16",
+     "kind": "review",
+     "label": "Planning commission extension request",
+     "body": "Planning Commission"
+    }
+   ]
+  },
+  {
+   "id": "P-0ZQMPKDQ",
+   "slug": "vineyard-zoning-changes-for-flex-office-and-regional-commerc",
+   "title": "Vineyard zoning changes for flex office and regional commercial zones",
+   "city": "Vineyard",
+   "type": "Zoning",
+   "status": "approved",
+   "stage": "Planning commission held a hearing and voted 6-0 on Nov 10 to recommend approval. The city council decides.",
+   "summary": "Changes to the flex office and industry (FOI) and regional commercial (RC) zones. They would add 'place of public assembly' (indoor or outdoor) as a use and allow district energy systems in both zones.",
+   "address": "Citywide (FOI and RC zones)",
+   "decides": "vineyard-council",
+   "geometry": null,
+   "site": "S-ZJXTZM7V",
+   "cycle_key": "seen:2026-11-10",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-11-10",
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-11-10",
+     "kind": "hearing",
+     "label": "Planning commission hearing and vote",
+     "body": "Planning Commission"
+    }
+   ]
+  },
+  {
+   "id": "P-82K174T2",
+   "slug": "orchards-phase-7-site-plan-amendment",
+   "title": "Orchards Phase 7 site plan amendment",
+   "city": "Vineyard",
+   "type": "Housing",
+   "status": "review",
+   "stage": "Planning commission discussed the amendment Nov 10.",
+   "summary": "A request to change Buildings 50 and 53–64 at The Orchards, near Center Street and the bridge. Covered decks on some units become bedrooms, second-level decks get openings and railings, and storefront glass changes from bronze to white. The developer said the development has about 288 units.",
+   "address": "Near Center St. and the bridge",
+   "decides": "vineyard-pc",
+   "geometry": null,
+   "site": "S-9W0KRSVG",
+   "cycle_key": "app:vineyard:26-0011",
+   "application_no": "26-0011",
+   "scope": "",
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-11-10",
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-11-10",
+     "kind": "review",
+     "label": "Planning commission review",
+     "body": "Planning Commission"
+    }
+   ]
+  },
+  {
+   "id": "P-6BFJ1W92",
+   "slug": "sunlight-bilingual-preschool",
+   "title": "Sunlight Bilingual Preschool",
+   "city": "Vineyard",
+   "type": "Childcare",
+   "status": "review",
+   "stage": "On the planning commission's Dec 2 agenda as a conditional use permit.",
+   "summary": "A conditional use permit request for a bilingual preschool.",
+   "address": "",
+   "decides": "vineyard-pc",
+   "geometry": null,
+   "site": "S-BQ7HWWM3",
+   "cycle_key": "seen:2026-12-02",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-02",
+     "kind": "agenda",
+     "label": "On the planning commission agenda",
+     "body": "Planning Commission"
+    }
+   ]
+  },
+  {
+   "id": "P-BJZ7KJS7",
+   "slug": "public-works-expansion-site-plan-amendment",
+   "title": "Public Works expansion site plan amendment",
+   "city": "Vineyard",
+   "type": "Public works",
+   "status": "review",
+   "stage": "On the planning commission's Dec 2 agenda.",
+   "summary": "A site plan amendment for a city Public Works expansion.",
+   "address": "",
+   "decides": "vineyard-pc",
+   "geometry": null,
+   "site": "S-3C3F77X0",
+   "cycle_key": "app:vineyard:26-0016",
+   "application_no": "26-0016",
+   "scope": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "reviewed": true,
+   "milestones": [
+    {
+     "date": "2026-12-02",
+     "kind": "agenda",
+     "label": "On the planning commission agenda",
      "body": "Planning Commission"
     }
    ]

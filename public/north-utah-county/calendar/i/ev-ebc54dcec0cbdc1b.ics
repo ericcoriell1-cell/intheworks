@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-ebc54dcec0cbdc1b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Mon/Wed January Public Swim Lessons Begin
+LOCATION:American Fork UT 84003
+DESCRIPTION:Details: https://www.americanfork.gov/calendar.aspx?EID=11500
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11500
+END:VEVENT
+END:VCALENDAR

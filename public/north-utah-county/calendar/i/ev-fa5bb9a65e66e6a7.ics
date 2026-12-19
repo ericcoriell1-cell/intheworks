@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-fa5bb9a65e66e6a7@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270204T230000Z
+DTEND:20270205T000000Z
+SUMMARY:Choose Your Own Adventure Book Club
+LOCATION:Library Conference Room - 64 S 100 S American Fork UT 84003
+DESCRIPTION:4 PM to 5 PM. We'll read a provided CYOA book together and vot
+ e on which path to take! Details: https://www.americanfork.gov/calendar.a
+ spx?EID=11189
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11189
+END:VEVENT
+END:VCALENDAR

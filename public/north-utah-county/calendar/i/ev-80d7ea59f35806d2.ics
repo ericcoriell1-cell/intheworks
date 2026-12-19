@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-80d7ea59f35806d2@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261229T230000Z
+DTEND:20261230T010000Z
+SUMMARY:Dungeons & Dragons (Teens)
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:4 PM to 6 PM. Join us for fantasy adventuring fun and friendsh
+ ip! Details: https://www.americanfork.gov/calendar.aspx?EID=11005
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11005
+END:VEVENT
+END:VCALENDAR

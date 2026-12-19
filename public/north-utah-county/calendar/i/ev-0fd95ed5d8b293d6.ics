@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-0fd95ed5d8b293d6@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261224T170000Z
+DTEND:20261227T030000Z
+SUMMARY:Library Closed
+LOCATION:1650 E Stagecoach Run Eagle Mountain\, UT 84005
+DESCRIPTION:10 AM. The Eagle Mountain Public Library will close early (5:3
+ 0 PM) on December 23 and remain closed through December 26 in holiday obs
+ ervance. Details: https://eaglemountain.gov/events/library-closed-24/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/library-closed-24/
+END:VEVENT
+END:VCALENDAR

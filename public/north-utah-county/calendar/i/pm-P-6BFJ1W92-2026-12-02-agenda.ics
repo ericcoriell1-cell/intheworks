@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-6BFJ1W92-2026-12-02-agenda@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Sunlight Bilingual Preschool: on the planning commission agenda
+LOCATION:Vineyard Planning Commission
+DESCRIPTION:On the planning commission's Dec 2 agenda as a conditional use
+  permit. Project: Sunlight Bilingual Preschool https://intheworksnews.com
+ /north-utah-county/projects/sunlight-bilingual-preschool/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/sunlight-bilingu
+ al-preschool/
+END:VEVENT
+END:VCALENDAR

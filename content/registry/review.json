@@ -627,6 +627,220 @@
     "city": "American Fork"
    },
    "resolved": "2026-12-17"
+  },
+  {
+   "id": "R-18G4ZW2Y",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-9BN88DPP",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1131937",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1131937.html",
+     "label": "AF Development Review Committee, Dec 21, 2026"
+    },
+    "name": "Baker Estates Plat B",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-12-21"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-KC5GYEDS",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-HVYT87D8",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1130365",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130365.html",
+     "label": "AF Development Review Committee, Dec 14, 2026"
+    },
+    "name": "Alvera Pergola and Barbeque Patio",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-12-14"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-0R9ZPAV7",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-GHA48RHK",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1130827",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130827.html",
+     "label": "AF Planning Commission, Dec 16, 2026"
+    },
+    "name": "Lawn Thumbs Mowing Company",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-12-16"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-DWHSST8W",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-0ZQMPKDQ",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1119349",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1119349.html",
+     "label": "Vineyard Planning Commission, Nov 10, 2026"
+    },
+    "name": "Vineyard zoning changes for flex office and regional commercial zones",
+    "city": "Vineyard",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-11-10"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-S67G187P",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-82K174T2",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1119349#orchards-7",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1119349.html",
+     "label": "Vineyard Planning Commission, Nov 10, 2026"
+    },
+    "name": "Orchards Phase 7 site plan amendment",
+    "city": "Vineyard",
+    "application_no": "26-0011",
+    "parcels": [],
+    "date": "2026-11-10"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-NSJYDMSX",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-6BFJ1W92",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1127469#sunlight",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127469.html",
+     "label": "Vineyard Planning Commission, Dec 2, 2026"
+    },
+    "name": "Sunlight Bilingual Preschool",
+    "city": "Vineyard",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-12-02"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-PP66BHW8",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-BJZ7KJS7",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "utah-pmn-notice",
+     "key": "1127469#public-works",
+     "level": "item",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127469.html",
+     "label": "Vineyard Planning Commission, Dec 2, 2026"
+    },
+    "name": "Public Works expansion site plan amendment",
+    "city": "Vineyard",
+    "application_no": "26-0016",
+    "parcels": [],
+    "date": "2026-12-02"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-J9NSV8ZP",
+   "created": "2026-12-19",
+   "status": "resolved:dismiss",
+   "kind": "jurisdiction_mismatch",
+   "reason": "source says American Fork; Census puts the point in Lehi CCD (unincorporated)",
+   "rule": null,
+   "project": "P-VRZBN1YT",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "name": "Harbor Road Annexation Plat E No. 2",
+    "city": "American Fork"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-W85JQ3QW",
+   "created": "2026-12-19",
+   "status": "resolved:dismiss",
+   "kind": "jurisdiction_mismatch",
+   "reason": "source says American Fork; Census puts the point in Lehi CCD (unincorporated)",
+   "rule": null,
+   "project": "P-4H1Z414P",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "name": "Julie Clark Annexation No. 2",
+    "city": "American Fork"
+   },
+   "resolved": "2026-12-19"
   }
  ]
 }
