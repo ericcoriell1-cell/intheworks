@@ -228,11 +228,38 @@ def all_sources():
     return "".join(out)
 
 
+_LOAD = None  # set by build(): the free site's load_projects
+# Project types that count as commercial for the proof banner (everything else: housing, annexations,
+# zoning, schools, roads, churches, public works).
+COMMERCIAL = {"Retail", "Restaurant", "Office and industrial", "Medical", "Business park", "Office", "Business",
+              "Fitness", "Childcare", "Health and beauty", "Veterinary", "Mixed use", "Funeral home", "Data centers"}
+
+
+def proof_strip():
+    """Live-data proof: commercial projects on the map today, computed from the published registry at build time.
+    No square footage or dollar totals: the registry has no structured size or value field."""
+    data = _LOAD("lehi") if _LOAD else None
+    ps = [p for p in (data or {}).get("projects", []) if p["type"] in COMMERCIAL and p["status"] != "done"]
+    if not ps:
+        return ""
+    towns = sorted({p["city"] for p in ps})
+    asof = (data or {}).get("updated") or max(p["last_seen"] for p in ps)
+    d = __import__("datetime").date.fromisoformat(asof)
+    when = f"{d.strftime('%b')} {d.day}"
+    n_rev = sum(p["status"] == "review" for p in ps)
+    return (f'<section class="zproof" aria-label="Zoned tracker, live count"><div class="wrap">'
+            f'<div><b>{len(ps)}</b><span>commercial projects tracked in North Utah County right now</span></div>'
+            f'<div><b>{len(towns)}</b><span>towns covered: {esc(', '.join(towns))}</span></div>'
+            f'<div><b>{n_rev}</b><span>still in review, where a call can still win the work</span></div>'
+            f'<p>Counted from our project tracker as of {when}.</p>'
+            f'</div></section>')
+
+
 def expand(text):
     f = load("plans.json")["founding"]
     blocks = {"waitlist": waitlist, "plans_mini": lambda: plans_cards(True), "plans": plans_cards,
               "compare": compare_table, "founding": founding_box, "coverage": coverage_cards,
-              "sources": all_sources}
+              "sources": all_sources, "proof": proof_strip}
     for key, fn in blocks.items():
         if "{{" + key + "}}" in text:
             text = text.replace("{{" + key + "}}", fn())
@@ -315,6 +342,8 @@ def redirect_page(rel, absolute):
 
 def build(write, load_projects):
     """Write public/zoned/: pages from site/zoned/, one page per corridor, and app-ready data."""
+    global _LOAD
+    _LOAD = load_projects
     for src in sorted(PAGES.glob("*.html")):
         text = src.read_text(encoding="utf-8")
         m = re.match(r"\s*<!--(\{.*?\})-->", text, re.S)

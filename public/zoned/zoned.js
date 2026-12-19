@@ -16,3 +16,28 @@ for (const b of bill) {
     if (prices) prices.classList.toggle('y', b.dataset.bill === 'y');
   });
 }
+
+// Who-it's-for tabs (all panels stay visible without JS)
+for (const box of document.querySelectorAll('[data-ztabs]')) {
+  const tabs = [...box.querySelectorAll('[role=tab]')];
+  const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
+  const show = (t, focus) => {
+    tabs.forEach((x, i) => {
+      const on = x === t;
+      x.setAttribute('aria-selected', String(on));
+      x.tabIndex = on ? 0 : -1;
+      panels[i].hidden = !on;
+    });
+    if (focus) t.focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t));
+    t.addEventListener('keydown', e => {
+      const k = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (k) { e.preventDefault(); show(tabs[(i + k + tabs.length) % tabs.length], true); }
+      else if (e.key === 'Home') { e.preventDefault(); show(tabs[0], true); }
+      else if (e.key === 'End') { e.preventDefault(); show(tabs[tabs.length - 1], true); }
+    });
+  });
+  show(tabs[0]);
+}
