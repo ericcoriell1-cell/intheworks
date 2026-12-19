@@ -2,6 +2,7 @@
 
   TEST_DATABASE_URL="host=/tmp/pg port=5433 dbname=itw_test user=postgres" pytest tests/test_portal.py
 """
+import datetime
 import json
 import os
 import pathlib
@@ -36,9 +37,26 @@ def db():
                      (pid, corridor, pid.lower(), "Project " + pid, "seen:" + pid, reviewed))
     conn.execute("insert into registry.milestones (project_id, date, kind, label) values "
                  "('P-PORTAL01', current_date + 7, 'hearing', 'Planning commission hearing')")
-    conn.execute("insert into registry.organizations (org_id, name, kind, data) values "
-                 "('O-PORTAL01', 'Acme Land LLC', 'llc', '{\"contact\": {\"email\": \"dev@acme.test\"}}')")
+    conn.execute("insert into registry.organizations (org_id, name, kind) values ('O-PORTAL01', 'Acme Land LLC', 'llc')")
     conn.execute("insert into registry.project_parties (project_id, org_id, role) values ('P-PORTAL01', 'O-PORTAL01', 'applicant')")
+    # Business contact points: two reviewed and active, one not yet reviewed, one that was replaced.
+    for kind, value, norm, reviewed, status in [("email", "Dev@Acme.test", "dev@acme.test", True, "active"),
+                                                ("phone", "(801) 555-0100", "+18015550100", True, "active"),
+                                                ("email", "draft@acme.test", "draft@acme.test", False, "active"),
+                                                ("email", "old@acme.test", "old@acme.test", True, "superseded")]:
+        conn.execute("insert into registry.contact_points (org_id, kind, value, value_norm, scope, source, evidence, reviewed, reviewed_at, status, valid_to) "
+                     "values ('O-PORTAL01', %s, %s, %s, 'business', 'test', 'test', %s, case when %s then now() end, %s, case when %s = 'superseded' then current_date end)",
+                     (kind, value, norm, reviewed, reviewed, status, status))
+    # A deciding body and its meetings: one already past, the next two ahead.
+    today = datetime.date.today()
+    conn.execute("update registry.projects set decides = 'lehi-council' where project_id = 'P-PORTAL01'")
+    conn.execute("insert into registry.corridor_files (corridor, file, data) values ('lehi', 'projects.meta', %s)",
+                 (json.dumps({"deciders": {"lehi-council": {"body": "Lehi City Council", "city": "Lehi"}}}),))
+    meetings = [{"date": str(today - datetime.timedelta(days=3)), "city": "Lehi", "body": "City Council", "confirmed": True},
+                {"date": str(today + datetime.timedelta(days=9)), "city": "Lehi", "body": "City Council", "confirmed": False},
+                {"date": str(today + datetime.timedelta(days=4)), "city": "Lehi", "body": "Planning Commission", "confirmed": True},
+                {"date": str(today + datetime.timedelta(days=2)), "city": "Saratoga Springs", "body": "City Council", "confirmed": True}]
+    conn.execute("insert into registry.corridor_files (corridor, file, data) values ('lehi', 'meetings', %s)", (json.dumps({"meetings": meetings}),))
     yield conn
     conn.close()
 
@@ -84,12 +102,71 @@ def test_projects_are_reviewed_and_in_corridor_only(db):
     assert ids == ["P-PORTAL01"]
 
 
+def projects(db):
+    return call(db, OWNER, "select public.portal_projects(%s)", (account_id(db),))
+
+
 def test_contacts_are_pro_and_up_names_are_for_everyone(db):
-    [p] = call(db, OWNER, "select public.portal_projects(%s)", (account_id(db),))
-    assert p["parties"] == [{"role": "applicant", "name": "Acme Land LLC", "kind": "llc", "contact": {"email": "dev@acme.test"}}]
+    [p] = projects(db)
+    [party] = p["parties"]
+    assert party["name"] == "Acme Land LLC" and party["role"] == "applicant"
+    # Only reviewed, active business contacts. The draft and the replaced address stay hidden.
+    assert [(c["kind"], c["value"]) for c in party["contacts"]] == [("email", "Dev@Acme.test"), ("phone", "(801) 555-0100")]
     sync(db, plan="brief")
-    [p] = call(db, OWNER, "select public.portal_projects(%s)", (account_id(db),))
+    [p] = projects(db)
     assert p["parties"] == [{"role": "applicant", "name": "Acme Land LLC", "kind": "llc"}]
+    sync(db, plan="pro")
+
+
+def test_suppressed_contacts_never_come_back(db):
+    def shown():
+        [p] = projects(db)
+        return [c["value"] for c in p["parties"][0].get("contacts", [])]
+    db.execute("insert into registry.contact_suppressions (kind, value_norm, reason) values ('phone', '+18015550100', 'removal request')")
+    assert shown() == ["Dev@Acme.test"]
+    db.execute("insert into registry.contact_suppressions (kind, value_norm) values ('domain', 'acme.test')")
+    assert shown() == []                                   # the whole domain is hidden
+    db.execute("delete from registry.contact_suppressions")
+    assert len(shown()) == 2
+    # Nobody can read or edit the list through the API.
+    with pytest.raises(Exception):
+        call(db, OWNER, "select count(*) from registry.contact_suppressions")
+
+
+def test_each_project_carries_the_next_meeting_of_the_body_that_decides_it(db):
+    [p] = projects(db)
+    today = datetime.date.today()
+    # Lehi City Council: the past one is skipped, the next is nine days out. Other bodies and towns don't count.
+    assert p["next_meeting"] == {"date": str(today + datetime.timedelta(days=9)), "body": "Lehi City Council", "city": "Lehi", "confirmed": False}
+    db.execute("update registry.projects set decides = null where project_id = 'P-PORTAL01'")
+    [p] = projects(db)
+    assert "next_meeting" not in p
+    db.execute("update registry.projects set decides = 'lehi-council' where project_id = 'P-PORTAL01'")
+
+
+AREA = '[-111.9, 40.3, -111.8, 40.4]'
+
+
+def test_watch_areas_are_personal_and_pro_only(db):
+    acct = account_id(db)
+    saved = call(db, OWNER, "select public.portal_save_watch_area(%s, %s, %s::jsonb, %s::jsonb)",
+                 (acct, "  Lehi commercial ", AREA, json.dumps({"view": "top"})))
+    assert saved["name"] == "Lehi commercial" and saved["bounds"] == [-111.9, 40.3, -111.8, 40.4]
+    assert [w["name"] for w in call(db, OWNER, "select public.portal_watch_areas(%s)", (acct,))] == ["Lehi commercial"]
+    # Someone not on the account sees and changes nothing.
+    import psycopg
+    with pytest.raises(psycopg.errors.InsufficientPrivilege):
+        call(db, STRANGER, "select public.portal_watch_areas(%s)", (acct,))
+    for bad in ('[1, 2, 3]', '[-111.8, 40.3, -111.9, 40.4]', '[-200, 40.3, -111.9, 40.4]', '["a", 2, 3, 4]'):
+        with pytest.raises(psycopg.errors.Error):
+            call(db, OWNER, "select public.portal_save_watch_area(%s, 'x', %s::jsonb)", (acct, bad))
+    call(db, OWNER, "select public.portal_delete_watch_area(%s, %s)", (acct, saved["id"]))
+    assert call(db, OWNER, "select public.portal_watch_areas(%s)", (acct,)) == []
+    # Brief has no watch areas.
+    sync(db, plan="brief")
+    with pytest.raises(psycopg.errors.InsufficientPrivilege) as e:
+        call(db, OWNER, "select public.portal_save_watch_area(%s, 'x', %s::jsonb)", (acct, AREA))
+    assert e.value.diag.message_hint == "plan"
     sync(db, plan="pro")
 
 
