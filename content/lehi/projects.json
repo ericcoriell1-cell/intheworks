@@ -2595,7 +2595,13 @@
    "summary": "A preliminary plan for a small subdivision on 0.53 acre in the R1-7500 residential zone.",
    "address": "About 590 N. 270 E.",
    "decides": "af-pc",
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7914,
+     40.3888
+    ]
+   },
    "site": "S-97WDCDWW",
    "cycle_key": "seen:2026-12-21",
    "application_no": null,
@@ -2610,7 +2616,8 @@
      "label": "Staff review committee",
      "body": "Development Review Committee"
     }
-   ]
+   ],
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet."
   },
   {
    "id": "P-HVYT87D8",
@@ -2651,7 +2658,13 @@
    "summary": "A three-month extension for a site plan for Lawn Thumbs Mowing Company on 0.487 acre in the CC-1 central commercial zone.",
    "address": "120 N. Grant Ave.",
    "decides": "af-pc",
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.79393,
+     40.37963
+    ]
+   },
    "site": "S-SYCMX5JN",
    "cycle_key": "seen:2026-12-16",
    "application_no": null,
@@ -2791,15 +2804,20 @@
    "summary": "An application for apartments and townhomes is under review with the city.",
    "address": "695 E. 620 S.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.77958,
+     40.36476
+    ]
+   },
    "site": "S-PHEAKBCG",
    "cycle_key": "seen:2026-06-23",
    "application_no": null,
    "scope": "",
    "first_seen": "2026-06-23",
    "last_seen": "2026-06-23",
-   "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "reviewed": true
   },
   {
    "id": "P-TTVJ8R68",
@@ -2812,15 +2830,20 @@
    "summary": "A new commercial building is under review with the city.",
    "address": "241 W. Main St.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.80502,
+     40.37619
+    ]
+   },
    "site": "S-2CQ0CNK2",
    "cycle_key": "seen:2026-06-29",
    "application_no": null,
    "scope": "",
    "first_seen": "2026-06-29",
    "last_seen": "2026-06-29",
-   "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "reviewed": true
   },
   {
    "id": "P-VK1D719E",
@@ -2833,7 +2856,13 @@
    "summary": "A new commercial building is under review with the city.",
    "address": "300 E. 1700 S.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7898,
+     40.3428
+    ]
+   },
    "site": "S-HWBZ2S9X",
    "cycle_key": "seen:2026-06-30",
    "application_no": null,
@@ -2841,7 +2870,7 @@
    "first_seen": "2026-06-30",
    "last_seen": "2026-06-30",
    "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet."
   },
   {
    "id": "P-FR0G642Z",
@@ -2854,7 +2883,13 @@
    "summary": "A commercial tenant finish for the Built Brands expansion is under review with the city.",
    "address": "600 E. 700 S.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7837,
+     40.3626
+    ]
+   },
    "site": "S-YYRMMCTK",
    "cycle_key": "seen:2025-12-18",
    "application_no": null,
@@ -2862,7 +2897,7 @@
    "first_seen": "2025-12-18",
    "last_seen": "2025-12-18",
    "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet."
   },
   {
    "id": "P-59WAQD4G",
@@ -2875,15 +2910,20 @@
    "summary": "A new commercial building is under construction.",
    "address": "360 E. 1700 S.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.78933,
+     40.34303
+    ]
+   },
    "site": "S-PEN5MAR4",
    "cycle_key": "seen:2026-05-28",
    "application_no": null,
    "scope": "",
    "first_seen": "2026-05-28",
    "last_seen": "2026-05-28",
-   "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "reviewed": true
   },
   {
    "id": "P-XS47CHNN",
@@ -2896,15 +2936,20 @@
    "summary": "A commercial project for a movie theater is under construction.",
    "address": "120 W. Main St.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.80192,
+     40.37723
+    ]
+   },
    "site": "S-Y65BJV6E",
    "cycle_key": "seen:2026-02-18",
    "application_no": null,
    "scope": "",
    "first_seen": "2026-02-18",
    "last_seen": "2026-02-18",
-   "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "reviewed": true
   },
   {
    "id": "P-3B7A2K9J",
@@ -2917,15 +2962,20 @@
    "summary": "A new commercial building is under construction.",
    "address": "68 E. 1600 S.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.79621,
+     40.34533
+    ]
+   },
    "site": "S-4Q1J6PM0",
    "cycle_key": "seen:2025-07-30",
    "application_no": null,
    "scope": "",
    "first_seen": "2025-07-30",
    "last_seen": "2025-07-30",
-   "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "reviewed": true
   },
   {
    "id": "P-PC2HKQJZ",
@@ -2938,15 +2988,20 @@
    "summary": "A new commercial building. The city lists its permit as expired June 14, 2026.",
    "address": "268 E. 1600 S.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.79191,
+     40.34476
+    ]
+   },
    "site": "S-7J2FH1G9",
    "cycle_key": "seen:2026-06-14",
    "application_no": null,
    "scope": "",
    "first_seen": "2026-06-14",
    "last_seen": "2026-06-14",
-   "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "reviewed": true
   },
   {
    "id": "P-YD5759GM",
@@ -2959,7 +3014,13 @@
    "summary": "A tenant finish for Rancho Market is under construction.",
    "address": "702 E. State St.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7799,
+     40.3738
+    ]
+   },
    "site": "S-E9EZQWTG",
    "cycle_key": "seen:2026-06-04",
    "application_no": null,
@@ -2967,7 +3028,7 @@
    "first_seen": "2026-06-04",
    "last_seen": "2026-06-04",
    "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet."
   },
   {
    "id": "P-CJ3AN538",
@@ -2980,15 +3041,20 @@
    "summary": "A commercial remodel is under construction.",
    "address": "949 W. Grassland Dr.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.82462,
+     40.38596
+    ]
+   },
    "site": "S-8M0HY0CG",
    "cycle_key": "seen:2026-05-20",
    "application_no": null,
    "scope": "",
    "first_seen": "2026-05-20",
    "last_seen": "2026-05-20",
-   "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "reviewed": true
   },
   {
    "id": "P-254EWV49",
@@ -3001,7 +3067,13 @@
    "summary": "A commercial remodel is under construction. A second application, received May 4, 2026, is under review.",
    "address": "170 N. 1100 E.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.769,
+     40.38
+    ]
+   },
    "site": "S-X2035ZS3",
    "cycle_key": "seen:2026-03-10",
    "application_no": null,
@@ -3009,7 +3081,7 @@
    "first_seen": "2026-03-10",
    "last_seen": "2026-03-10",
    "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet."
   },
   {
    "id": "P-HEYVC6FQ",
@@ -3022,7 +3094,13 @@
    "summary": "A third-floor remodel of the police station is under construction.",
    "address": "75 E. 80 N.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.796,
+     40.3782
+    ]
+   },
    "site": "S-MPCKMM0M",
    "cycle_key": "seen:2026-01-27",
    "application_no": null,
@@ -3030,7 +3108,7 @@
    "first_seen": "2026-01-27",
    "last_seen": "2026-01-27",
    "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet."
   },
   {
    "id": "P-NKQRTJQ6",
@@ -3043,7 +3121,13 @@
    "summary": "Many townhome buildings across lots 243 to 330 are under construction; some are finished and one is pending pickup.",
    "address": "About 1110 W. 530 S.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8266,
+     40.3666
+    ]
+   },
    "site": "S-M8RTRQVN",
    "cycle_key": "seen:2026-02-03",
    "application_no": null,
@@ -3051,7 +3135,7 @@
    "first_seen": "2026-02-03",
    "last_seen": "2026-02-03",
    "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet."
   },
   {
    "id": "P-GE150K1Z",
@@ -3064,15 +3148,20 @@
    "summary": "Several multifamily buildings are under construction.",
    "address": "About 745 W. 520 S.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.81899,
+     40.36591
+    ]
+   },
    "site": "S-5JN2TY7S",
    "cycle_key": "seen:2026-02-03",
    "application_no": null,
    "scope": "",
    "first_seen": "2026-02-03",
    "last_seen": "2026-02-03",
-   "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "reviewed": true
   },
   {
    "id": "P-QY6ZVX8N",
@@ -3085,15 +3174,20 @@
    "summary": "Multifamily and new residential buildings are under construction.",
    "address": "341 E. 1080 N.",
    "decides": null,
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7899,
+     40.39904
+    ]
+   },
    "site": "S-XYGFZZ95",
    "cycle_key": "seen:2026-03-12",
    "application_no": null,
    "scope": "",
    "first_seen": "2026-03-12",
    "last_seen": "2026-03-12",
-   "reviewed": true,
-   "location_note": "From the city's project list, which gives an address but no parcel number. Not pinned on the map yet."
+   "reviewed": true
   }
  ]
 }

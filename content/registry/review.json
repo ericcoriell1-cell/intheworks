@@ -1263,6 +1263,38 @@
     "city": "American Fork"
    },
    "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-PV91JJZH",
+   "created": "2026-12-19",
+   "status": "resolved:dismiss",
+   "kind": "jurisdiction_mismatch",
+   "reason": "source says American Fork; Census puts the point in Lehi CCD (unincorporated)",
+   "rule": null,
+   "project": "P-VRZBN1YT",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "name": "Harbor Road Annexation Plat E No. 2",
+    "city": "American Fork"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-GTKZY6VS",
+   "created": "2026-12-19",
+   "status": "resolved:dismiss",
+   "kind": "jurisdiction_mismatch",
+   "reason": "source says American Fork; Census puts the point in Lehi CCD (unincorporated)",
+   "rule": null,
+   "project": "P-4H1Z414P",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "name": "Julie Clark Annexation No. 2",
+    "city": "American Fork"
+   },
+   "resolved": "2026-12-19"
   }
  ]
 }
