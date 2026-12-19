@@ -7,7 +7,7 @@ Legend: ✅ live · 🟠 scheduled_not_built · 🟡 file · 📨 requested · �
 | Town | agendas | project_list | permits | gis | events | library | schools | roads_transit | business | property |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `ut-lehi` | ✅ | ∅ | 📨 | ∅ | ✅ | ❓ | ❓ | ❓ | ❓ | ❓ |
-| `ut-saratoga-springs` | ✅ | 🟠 | 📨 | ❓ | ✅ | ❓ | ❓ | ❓ | ❓ | ❓ |
+| `ut-saratoga-springs` | ✅ | ✅ | 📨 | ❓ | ✅ | ❓ | ❓ | ❓ | ❓ | ❓ |
 | `ut-eagle-mountain` | ✅ | ∅ | 📨 | ∅ | ✅ | ❓ | ❓ | ❓ | ❓ | ❓ |
 | `ut-american-fork` | ✅ | 🟡 | 📨 | ❓ | ✅ | ✅ | ❓ | ❓ | ❓ | ❓ |
 | `ut-vineyard` | ✅ | ∅ | 📨 | ❓ | 🕸 | ❓ | ❓ | ❓ | ❓ | ❓ |
@@ -19,14 +19,13 @@ Legend: ✅ live · 🟠 scheduled_not_built · 🟡 file · 📨 requested · �
 | `in-river-ridge` | 🟡 | ❓ | ❓ | ❓ | – | – | – | ❓ | ❓ | 🟡 |
 | `in-clark-county` | ❓ | ❓ | ❓ | ❓ | 🟡 | 🟡 | ❓ | ❓ | ❓ | 🟡 |
 
-## Gaps (80 cells need work or a decision)
+## Gaps (79 cells need work or a decision)
 
 - **ut-lehi / library**: unchecked. Lehi City Library calendar
 - **ut-lehi / schools**: unchecked
 - **ut-lehi / roads_transit**: unchecked. Lehi city road projects, UDOT
 - **ut-lehi / business**: unchecked. Lehi business license list (GRAMA?)
 - **ut-lehi / property**: unchecked. Utah County recorder
-- **ut-saratoga-springs / project_list**: scheduled_not_built. RAP sheet PDF (DocumentCenter/View/9855) was loaded by hand; no collector code runs it.
 - **ut-saratoga-springs / gis**: unchecked
 - **ut-saratoga-springs / library**: unchecked
 - **ut-saratoga-springs / schools**: unchecked

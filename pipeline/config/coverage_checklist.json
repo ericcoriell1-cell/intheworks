@@ -68,9 +68,9 @@
      "source": "ut-pmn"
     },
     "project_list": {
-     "status": "scheduled_not_built",
+     "status": "live",
      "source": "ut-saratoga-rap",
-     "note": "RAP sheet PDF (DocumentCenter/View/9855) was loaded by hand; no collector code runs it."
+     "note": "RAP sheet PDF parsed weekly into raw.documents (report date + rows); registry loading from it is a separate step."
     },
     "permits": {
      "status": "requested",

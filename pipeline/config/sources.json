@@ -479,7 +479,7 @@
       "source_id": "ut-saratoga-rap",
       "name": "Saratoga Springs active projects (RAP sheet PDF)",
       "method": "scraper",
-      "schedule": "0 13 * * 1",
+      "schedule": "0 13 * * *",
       "status": "active",
       "reliability": "medium_high",
       "tier": "A",

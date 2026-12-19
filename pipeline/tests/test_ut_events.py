@@ -49,3 +49,15 @@ def test_all_event_sources_registered():
     for sid in ("ut-events-saratoga-springs", "ut-events-american-fork", "ut-events-eagle-mountain",
                 "ut-events-vineyard", "ut-events-thanksgiving-point"):
         assert sid in SOURCES
+
+
+def test_saratoga_rap_rows():
+    import json
+    from collectors.sources.ut_saratoga_rap import SaratogaRapSheet, parse_rows, report_date
+    fx = json.loads((FIXTURES / "ut_rap_tables.json").read_text())
+    rows = parse_rows(fx["tables"])
+    assert len(rows) > 30 and all(r["project"] and r["location"] and r["size"] and r["status"] for r in rows)
+    assert rows[0]["project"].startswith("Amma") and rows[0]["size"] == "1,800 sq ft"   # size row below the project is re-attached
+    assert rows[0]["section"].startswith("Commercial")
+    assert report_date(fx["text"]) == "2026-12-15"
+    assert SaratogaRapSheet.source_id == "ut-saratoga-rap"

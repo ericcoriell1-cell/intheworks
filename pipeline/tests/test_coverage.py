@@ -8,5 +8,5 @@ def test_checklist_is_valid_and_complete():
 
 
 def test_live_requires_a_collector():
-    data = {"categories": {"a": "x"}, "jurisdictions": {"t": {"cells": {"a": {"status": "live", "source": "ut-saratoga-rap"}}}}}
+    data = {"categories": {"a": "x"}, "jurisdictions": {"t": {"cells": {"a": {"status": "live", "source": "in-docs"}}}}}
     assert any("no collector code" in e for e in cov.validate(data, set(catalog()), set(SOURCES)))

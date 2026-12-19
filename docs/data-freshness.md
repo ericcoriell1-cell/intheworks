@@ -55,7 +55,7 @@ notes. One source per issue; nothing behind a login, CAPTCHA or bot check. Claud
 
 ## Known gaps this system makes visible (2026-12-19)
 
-- Catalog sources scheduled but with no collector code: `ut-saratoga-rap`, `in-docs`, `in-events`, `in-sdf`.
+- Catalog sources scheduled but with no collector code: `in-docs`, `in-events`, `in-sdf`.
 - Events (`ut-events-*`) now have collectors on Railway; they reach the site through the `data refresh`
   workflow, which needs the repo secret `EXPORT_DATABASE_URL` (read-only database login).
 - Meetings: the schedule in `content/lehi/meetings.json` is still edited by hand; posted agendas are
