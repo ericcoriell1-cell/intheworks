@@ -47,7 +47,7 @@ pooler). Cron times are UTC; `0 12 * * 1` is Monday 5 AM Mountain.
 | ut-notices | `railway/ut-notices.json` | Utah PMN, daily 4 AM and 1 PM MT |
 | tx-state | `railway/tx-state.json` | Texas statewide layer (TDLR TABS, sales tax permits, TABC applications), daily 4 AM MT, ~10 min |
 | inbox | `railway/inbox.json` | newsletter Gmail, hourly at :20 (records responses, paid data deliveries) |
-| health | `railway/health.json` | daily 8 AM MT; fails (and Railway emails) if a source needs a look |
+| health | `railway/health.json` | daily 8 AM MT; `freshness`: fails (and Railway emails) if a source is late, failing or never ran; lists scheduled-but-not-built collectors |
 
 More services are added as each collector is ported (ut-events, ut-permits, in-docs, in-events,
 in-sales, match).

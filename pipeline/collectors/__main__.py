@@ -4,6 +4,8 @@
   sync-sources                                                 write config/sources.json to ops.sources
   list                                                         show the catalog
   health [--days 8]                                            recent runs per source (exit 1 if any failed)
+  coverage [--md FILE]                                         validate the per-town source checklist; print or write the matrix + gaps
+  freshness [--content DIR] [--no-db] [--no-content] [--json FILE] [--md FILE]  late/failing/not-built sources + stale content files (exit 1 on problems)
 
 DATABASE_URL selects the database. --dry-run never touches it: records go to a JSONL file.
 """
@@ -24,6 +26,41 @@ def catalog():
     return {s["source_id"]: s for s in json.loads(CATALOG.read_text())["sources"]}
 
 
+def freshness_cmd(a):
+    import datetime as dt
+    from . import freshness as fr
+    now = dt.datetime.now(dt.timezone.utc)
+    findings = []
+    if not a.no_db:
+        conn = PostgresStore().conn
+        runs = {}
+        for sid, last_ok, last_started, last_status in conn.execute(
+                """select s.source_id,
+                          (select max(started_at) from ops.scrape_runs r where r.source_id = s.source_id and r.status = 'ok'),
+                          (select max(started_at) from ops.scrape_runs r where r.source_id = s.source_id),
+                          (select status from ops.scrape_runs r where r.source_id = s.source_id order by started_at desc limit 1)
+                   from ops.sources s""").fetchall():
+            runs[sid] = {"last_ok": last_ok, "last_started": last_started, "last_status": last_status}
+        findings += fr.check_runs(list(catalog().values()), runs, set(SOURCES), now)
+    n_runs = len(findings)
+    if not a.no_content:
+        findings += fr.check_content(pathlib.Path(a.content), now.date())
+    summary = fr.summarize(findings)
+    for f in findings:
+        print(f"{f.state:10} {f.id:36} {f.detail}")
+    print(f"\n{summary['problems']} problem(s): {summary['counts']}")
+    if a.json:
+        pathlib.Path(a.json).write_text(json.dumps({"checked_at": now.isoformat(), **summary,
+                                                    "findings": [f.as_dict() for f in findings]}, indent=1))
+    if a.md:
+        parts = []
+        if n_runs:
+            parts.append(fr.to_markdown("Collector runs", findings[:n_runs]))
+        parts.append(fr.to_markdown("Published files", findings[n_runs:]))
+        pathlib.Path(a.md).write_text("\n\n".join(parts) + "\n")
+    return 1 if summary["problems"] else 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="collectors", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -36,6 +73,14 @@ def main(argv=None):
     sub.add_parser("list")
     h = sub.add_parser("health")
     h.add_argument("--days", type=int, default=8)
+    cv = sub.add_parser("coverage")
+    cv.add_argument("--md")
+    fr = sub.add_parser("freshness")
+    fr.add_argument("--content", default=str(CATALOG.parent.parent.parent / "content"))
+    fr.add_argument("--no-db", action="store_true", help="check content files only (no DATABASE_URL needed)")
+    fr.add_argument("--no-content", action="store_true", help="skip the content/ file checks (the Railway image has no content/)")
+    fr.add_argument("--json")
+    fr.add_argument("--md")
     a = ap.parse_args(argv)
     host = "railway" if os.environ.get("RAILWAY_ENVIRONMENT") else "local"
 
@@ -47,6 +92,19 @@ def main(argv=None):
         PostgresStore().sync_sources(list(catalog().values()))
         print(f"synced {len(catalog())} sources")
         return 0
+    if a.cmd == "coverage":
+        from . import coverage as cov
+        data = cov.load()
+        errs = cov.validate(data, set(catalog()), set(SOURCES))
+        print("\n".join(errs) or "checklist valid")
+        md = cov.to_markdown(data)
+        if a.md:
+            pathlib.Path(a.md).write_text(md)
+        else:
+            print(md)
+        return 1 if errs else 0
+    if a.cmd == "freshness":
+        return freshness_cmd(a)
     if a.cmd == "health":
         conn = PostgresStore().conn
         rows = conn.execute(

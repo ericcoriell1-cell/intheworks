@@ -113,10 +113,28 @@ def header(meta):
     return (f'<header>\n<div class="wrap">\n{logo}\n<nav aria-label="Main">{nav}</nav>\n</div>\n</header>')
 
 
+FRESH_FILES = ["projects.json", "meetings.json", "events.json"]
+
+
+def data_updated(slug="lehi"):
+    """Newest `updated` stamp among the files the map, calendar and meetings pages are built from."""
+    dates = []
+    for n in FRESH_FILES:
+        f = CONTENT / slug / n
+        if f.exists():
+            dates.append(json.loads(f.read_text())["updated"])
+    return max(dates) if dates else None
+
+
 def footer(meta):
     where = meta.get("footer", "Local news for fast-growing towns")
+    stamp = ""
+    if meta.get("tag") and data_updated():
+        import datetime as dt
+        d = dt.date.fromisoformat(data_updated())
+        stamp = f'<div class="fresh">Map, meetings and calendar data last refreshed {d.strftime("%b %-d, %Y")}.</div>\n'
     return ('<footer>\n<div class="wrap">\n'
-            f'<div><a href="/" style="text-decoration:none"><b>IN THE WORKS</b></a> &nbsp;{where}</div>\n'
+            f'<div><a href="/" style="text-decoration:none"><b>IN THE WORKS</b></a> &nbsp;{where}</div>\n' + stamp +
             '<div><a href="/">Home</a> &nbsp;·&nbsp; ' + (f'<a href="{meta["home"]}about/">About</a> &nbsp;·&nbsp; ' if meta.get("tag") else '') + '<a href="/locations/">Locations</a> &nbsp;·&nbsp; <a href="/request/">Request your city</a>'
             ' &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a> &nbsp;·&nbsp; '
             '<a href="mailto:hello@intheworksnews.com">hello@intheworksnews.com</a>'
@@ -355,6 +373,9 @@ def write_project_data(slug, data):
     pub["projects"] = [dict(p, url=BASE_URL + project_url(slug, p), short_url=f"{BASE_URL}/p/{p['id']}/")
                        for p in data["projects"]]
     write(f"data/{slug}/projects.json", json.dumps(pub, ensure_ascii=False, indent=1))
+    stamps = {n[:-5]: json.loads((CONTENT / slug / n).read_text())["updated"]
+              for n in FRESH_FILES if (CONTENT / slug / n).exists()}
+    write(f"data/{slug}/freshness.json", json.dumps({"corridor": slug, "updated": max(stamps.values()), "files": stamps}, indent=1))
     mt = CONTENT / slug / "meetings.json"
     if mt.exists():
         write(f"data/{slug}/meetings.json", mt.read_text(encoding="utf-8"))

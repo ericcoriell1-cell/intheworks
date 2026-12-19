@@ -473,3 +473,4 @@ nav a.zn:hover{background:#000;color:#F6C460}
 .lg{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:4px}
 .lg.solid{background:#0F5C45}.lg.hollow{background:#fff;border:3px solid #0F5C45;box-sizing:border-box}
 .lg.wash{border-radius:3px;background:rgba(15,92,69,.12);border:1.5px dashed #0F5C45;box-sizing:border-box}
+footer .fresh{flex-basis:100%;font-size:13px;color:#9FC2B3}

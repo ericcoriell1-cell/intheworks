@@ -1,0 +1,521 @@
+{
+ "_note": "Per-town source checklist. One cell per jurisdiction x category. Statuses: live (collector code + schedule run in prod), scheduled_not_built (catalog schedule but no code), file (collected by hand or an old script, not unattended), requested (records request filed), manual (human step by design), blocked, stale_source (source exists but is not maintained), none_found (checked, nothing public), checked_nothing, unchecked (GAP: nobody has looked), n/a. A `live` cell must name a source whose collector exists (enforced by tests). Review and update with every corridor audit.",
+ "checked_on": "2026-12-19",
+ "categories": {
+  "agendas": "Council / commission agendas and packets",
+  "project_list": "Active-project or development list",
+  "permits": "Commercial building permits",
+  "gis": "GIS layers (projects, zoning, parcels)",
+  "events": "Community events calendar",
+  "library": "Library programs and closures",
+  "schools": "School district (boards, bonds, new schools)",
+  "roads_transit": "Road, transit and utility projects (state/county/city)",
+  "business": "Business licenses, openings, registrations",
+  "property": "Property transfers and recordings"
+ },
+ "jurisdictions": {
+  "ut-lehi": {
+   "corridor": "north-utah-county",
+   "cells": {
+    "agendas": {
+     "status": "live",
+     "source": "ut-pmn"
+    },
+    "project_list": {
+     "status": "none_found",
+     "note": "iWorQ planning portal has reCAPTCHA (manual only); GIS hub has no development layers; Engage Lehi is city projects only. Fill via permits + agendas."
+    },
+    "permits": {
+     "status": "requested",
+     "source": "ut-grama",
+     "note": "GRAMA filed Dec 14, reply due ~Dec 29. Paid state feed (ut-gov-permits) bought by hand: ~10 permits per 2 weeks, ~6-day lag. Weekly subscription not set up."
+    },
+    "gis": {
+     "status": "checked_nothing",
+     "note": "lehi-gis-maps-lehi.hub.arcgis.com: only service line inventory + flood hazard."
+    },
+    "events": {
+     "status": "blocked",
+     "source": "ut-events-lehi",
+     "note": "events.lehi-ut.gov returns 403. Needs a feed or permission from Lehi. Thanksgiving Point covers part."
+    },
+    "library": {
+     "status": "unchecked",
+     "note": "Lehi City Library calendar"
+    },
+    "schools": {
+     "status": "unchecked"
+    },
+    "roads_transit": {
+     "status": "unchecked",
+     "note": "Lehi city road projects, UDOT"
+    },
+    "business": {
+     "status": "unchecked",
+     "note": "Lehi business license list (GRAMA?)"
+    },
+    "property": {
+     "status": "unchecked",
+     "note": "Utah County recorder"
+    }
+   }
+  },
+  "ut-saratoga-springs": {
+   "corridor": "north-utah-county",
+   "cells": {
+    "agendas": {
+     "status": "live",
+     "source": "ut-pmn"
+    },
+    "project_list": {
+     "status": "scheduled_not_built",
+     "source": "ut-saratoga-rap",
+     "note": "RAP sheet PDF (DocumentCenter/View/9855) was loaded by hand; no collector code runs it."
+    },
+    "permits": {
+     "status": "requested",
+     "source": "ut-grama",
+     "note": "GRAMA filed Dec 14"
+    },
+    "gis": {
+     "status": "unchecked"
+    },
+    "events": {
+     "status": "file",
+     "source": "ut-events-saratoga-springs",
+     "note": "Weekly via old events_scraper + import_events by hand; catalog says feed but no collector code."
+    },
+    "library": {
+     "status": "unchecked"
+    },
+    "schools": {
+     "status": "unchecked"
+    },
+    "roads_transit": {
+     "status": "unchecked"
+    },
+    "business": {
+     "status": "unchecked"
+    },
+    "property": {
+     "status": "unchecked"
+    }
+   }
+  },
+  "ut-eagle-mountain": {
+   "corridor": "north-utah-county",
+   "cells": {
+    "agendas": {
+     "status": "live",
+     "source": "ut-pmn"
+    },
+    "project_list": {
+     "status": "none_found",
+     "note": "OpenGov portal link broken; ArcGIS dashboard is economic stats only."
+    },
+    "permits": {
+     "status": "requested",
+     "source": "ut-grama",
+     "note": "Filed Dec 14; city quoted $100, Eric OK'd if it covers all 2026 commercial permits."
+    },
+    "gis": {
+     "status": "checked_nothing",
+     "note": "Instant app is a utilities map; dashboard is economic stats."
+    },
+    "events": {
+     "status": "file",
+     "source": "ut-events-eagle-mountain",
+     "note": "Old events_scraper by hand; no collector code."
+    },
+    "library": {
+     "status": "unchecked"
+    },
+    "schools": {
+     "status": "unchecked"
+    },
+    "roads_transit": {
+     "status": "unchecked"
+    },
+    "business": {
+     "status": "unchecked"
+    },
+    "property": {
+     "status": "unchecked"
+    }
+   }
+  },
+  "ut-american-fork": {
+   "corridor": "north-utah-county",
+   "cells": {
+    "agendas": {
+     "status": "live",
+     "source": "ut-pmn"
+    },
+    "project_list": {
+     "status": "file",
+     "note": "Active and Pending Projects PDF (DocumentCenter/View/18060) loaded once via PR 23; file dated Jul 2026, newest entry Jun 30. Not in the catalog, no collector. Monthly report claimed; check city for updates."
+    },
+    "permits": {
+     "status": "requested",
+     "note": "GRAMA email drafted for Eric (sent status unconfirmed); the project list PDF is the free substitute."
+    },
+    "gis": {
+     "status": "unchecked"
+    },
+    "events": {
+     "status": "file",
+     "source": "ut-events-american-fork",
+     "note": "Library, aquatics, closures via old events_scraper; the catalog's other category ids are empty."
+    },
+    "library": {
+     "status": "file",
+     "source": "ut-events-american-fork",
+     "note": "Category 29 programs and 14 closures, by hand."
+    },
+    "schools": {
+     "status": "unchecked"
+    },
+    "roads_transit": {
+     "status": "unchecked"
+    },
+    "business": {
+     "status": "unchecked"
+    },
+    "property": {
+     "status": "unchecked"
+    }
+   }
+  },
+  "ut-vineyard": {
+   "corridor": "north-utah-county",
+   "cells": {
+    "agendas": {
+     "status": "live",
+     "source": "ut-pmn"
+    },
+    "project_list": {
+     "status": "none_found",
+     "note": "None found on city site."
+    },
+    "permits": {
+     "status": "requested",
+     "note": "GRAMA email to recorder drafted for Eric; nothing public otherwise."
+    },
+    "gis": {
+     "status": "unchecked"
+    },
+    "events": {
+     "status": "stale_source",
+     "source": "ut-events-vineyard",
+     "note": "Revize JSON has nothing after Nov 30 2026: city calendar not maintained."
+    },
+    "library": {
+     "status": "unchecked"
+    },
+    "schools": {
+     "status": "unchecked"
+    },
+    "roads_transit": {
+     "status": "unchecked"
+    },
+    "business": {
+     "status": "unchecked"
+    },
+    "property": {
+     "status": "unchecked"
+    }
+   }
+  },
+  "ut-utah-county": {
+   "corridor": "north-utah-county",
+   "cells": {
+    "agendas": {
+     "status": "live",
+     "source": "ut-pmn",
+     "note": "Commission, Planning Commission, CDRA, Board of Adjustment"
+    },
+    "project_list": {
+     "status": "unchecked"
+    },
+    "permits": {
+     "status": "unchecked",
+     "note": "Unincorporated county permits"
+    },
+    "gis": {
+     "status": "unchecked",
+     "note": "UGRC parcels used for outlines only"
+    },
+    "events": {
+     "status": "unchecked"
+    },
+    "library": {
+     "status": "n/a"
+    },
+    "schools": {
+     "status": "n/a"
+    },
+    "roads_transit": {
+     "status": "unchecked"
+    },
+    "business": {
+     "status": "unchecked"
+    },
+    "property": {
+     "status": "unchecked",
+     "note": "County recorder has a free recordings-by-date index; terms not yet checked."
+    }
+   }
+  },
+  "ut-state": {
+   "corridor": "north-utah-county",
+   "cells": {
+    "permits": {
+     "status": "manual",
+     "source": "ut-gov-permits",
+     "note": "secure.utah.gov building permit data, $1.05/record, manual download by Eric."
+    },
+    "business": {
+     "status": "manual",
+     "note": "Utah Businesses list bought 2026-12-16 ($5): no recurring feed."
+    },
+    "roads_transit": {
+     "status": "unchecked",
+     "note": "UDOT projects/construction feed, UTA, Mountain Land (MAG) plans"
+    },
+    "gis": {
+     "status": "unchecked",
+     "note": "UGRC SGID layers (zoning, parcels, address points) are free and could replace several city GIS gaps"
+    },
+    "property": {
+     "status": "unchecked",
+     "note": "SCR / EPA stormwater NOI (CGP) filings for new construction starts"
+    },
+    "library": {
+     "status": "n/a"
+    },
+    "agendas": {
+     "status": "n/a"
+    },
+    "events": {
+     "status": "n/a"
+    },
+    "project_list": {
+     "status": "n/a"
+    },
+    "schools": {
+     "status": "n/a"
+    }
+   }
+  },
+  "in-jeffersonville": {
+   "corridor": "southern-indiana",
+   "cells": {
+    "agendas": {
+     "status": "file",
+     "source": "in-docs",
+     "note": "WordPress media API scraper v0.1 exists in project files; catalog schedules in-docs weekly but no collector in pipeline/."
+    },
+    "project_list": {
+     "status": "unchecked"
+    },
+    "permits": {
+     "status": "requested",
+     "source": "in-apra",
+     "note": "APRA sent Dec 14; city wants its Word form, filled Dec 17, send status unconfirmed. Permits live in Schneider GeoPermits (no public list)."
+    },
+    "gis": {
+     "status": "unchecked"
+    },
+    "events": {
+     "status": "file",
+     "source": "in-events",
+     "note": "Jeffersonville iCal + gosoin.com via project-files script; no pipeline collector."
+    },
+    "library": {
+     "status": "file",
+     "source": "in-events",
+     "note": "jeffersonville.librarycalendar.com iCal"
+    },
+    "schools": {
+     "status": "unchecked",
+     "note": "Greater Clark County Schools"
+    },
+    "roads_transit": {
+     "status": "unchecked",
+     "note": "INDOT, Ohio River Bridges, city projects"
+    },
+    "business": {
+     "status": "none_found",
+     "note": "No local business licenses in Indiana"
+    },
+    "property": {
+     "status": "file",
+     "source": "in-sdf",
+     "note": "STATS Indiana SDF via project-files script"
+    }
+   }
+  },
+  "in-sellersburg": {
+   "corridor": "southern-indiana",
+   "cells": {
+    "agendas": {
+     "status": "file",
+     "source": "in-docs",
+     "note": "WordPress uploads, inconsistent names"
+    },
+    "project_list": {
+     "status": "unchecked"
+    },
+    "permits": {
+     "status": "requested",
+     "source": "in-apra",
+     "note": "Citizenserve public search has bot verification: manual only. APRA sent Dec 14."
+    },
+    "gis": {
+     "status": "unchecked"
+    },
+    "events": {
+     "status": "manual",
+     "note": "Featured events manual only"
+    },
+    "library": {
+     "status": "unchecked"
+    },
+    "schools": {
+     "status": "unchecked"
+    },
+    "roads_transit": {
+     "status": "unchecked"
+    },
+    "business": {
+     "status": "none_found"
+    },
+    "property": {
+     "status": "file",
+     "source": "in-sdf"
+    }
+   }
+  },
+  "in-charlestown": {
+   "corridor": "southern-indiana",
+   "cells": {
+    "agendas": {
+     "status": "file",
+     "source": "in-docs",
+     "note": "CivicPlus AgendaCenter"
+    },
+    "project_list": {
+     "status": "unchecked"
+    },
+    "permits": {
+     "status": "requested",
+     "source": "in-apra",
+     "note": "APRA sent Dec 14"
+    },
+    "gis": {
+     "status": "unchecked"
+    },
+    "events": {
+     "status": "file",
+     "source": "in-events"
+    },
+    "library": {
+     "status": "unchecked"
+    },
+    "schools": {
+     "status": "unchecked"
+    },
+    "roads_transit": {
+     "status": "unchecked"
+    },
+    "business": {
+     "status": "none_found"
+    },
+    "property": {
+     "status": "file",
+     "source": "in-sdf"
+    }
+   }
+  },
+  "in-river-ridge": {
+   "corridor": "southern-indiana",
+   "cells": {
+    "agendas": {
+     "status": "file",
+     "source": "in-docs",
+     "note": "River Ridge Development Authority board packets: best B2B source (land sales)."
+    },
+    "project_list": {
+     "status": "unchecked"
+    },
+    "permits": {
+     "status": "unchecked"
+    },
+    "gis": {
+     "status": "unchecked"
+    },
+    "events": {
+     "status": "n/a"
+    },
+    "library": {
+     "status": "n/a"
+    },
+    "schools": {
+     "status": "n/a"
+    },
+    "roads_transit": {
+     "status": "unchecked"
+    },
+    "business": {
+     "status": "unchecked",
+     "note": "Tenant list on riverridgecc.com"
+    },
+    "property": {
+     "status": "file",
+     "source": "in-sdf"
+    }
+   }
+  },
+  "in-clark-county": {
+   "corridor": "southern-indiana",
+   "cells": {
+    "agendas": {
+     "status": "unchecked",
+     "note": "Commissioners, Plan Commission"
+    },
+    "project_list": {
+     "status": "unchecked"
+    },
+    "permits": {
+     "status": "unchecked"
+    },
+    "gis": {
+     "status": "unchecked"
+    },
+    "events": {
+     "status": "file",
+     "source": "in-events",
+     "note": "Clark County library iCal (libcal)"
+    },
+    "library": {
+     "status": "file",
+     "source": "in-events"
+    },
+    "schools": {
+     "status": "unchecked"
+    },
+    "roads_transit": {
+     "status": "unchecked"
+    },
+    "business": {
+     "status": "unchecked"
+    },
+    "property": {
+     "status": "file",
+     "source": "in-sdf",
+     "note": "Sales disclosure file, weekly Fri; collector not in pipeline/"
+    }
+   }
+  }
+ }
+}

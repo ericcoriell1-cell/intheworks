@@ -1,0 +1,41 @@
+name: data freshness
+# Daily check that the files the site is built from are current. Opens (or updates) one issue
+# labeled `stale-data` when something is late, and closes it when everything is fine again.
+# Collector run checks live in the Railway `health` service (it reads the database).
+on:
+  schedule:
+    - cron: "15 14 * * *"   # 7:15 AM Mountain
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r pipeline/requirements.txt
+      - name: Check published files
+        id: check
+        working-directory: pipeline
+        run: |
+          set +e
+          python -m collectors freshness --no-db --content ../content --md /tmp/freshness.md
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+      - name: Open, update or close the stale-data issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RC: ${{ steps.check.outputs.rc }}
+        run: |
+          set -e
+          title="Stale data: published files are out of date"
+          n=$(gh issue list --label stale-data --state open --json number --jq '.[0].number // empty')
+          if [ "$RC" != "0" ]; then
+            body="$(printf 'The daily freshness check found a problem (%s).\n\n' "$(date -u +%F)"; cat /tmp/freshness.md; printf '\n\nFix: run the weekly refresh (see docs/data-freshness.md). This issue closes itself when the check passes.\n')"
+            if [ -n "$n" ]; then gh issue comment "$n" --body "$body"; else gh issue create --title "$title" --label stale-data --body "$body"; fi
+          elif [ -n "$n" ]; then
+            gh issue close "$n" --comment "Freshness check passes again ($(date -u +%F))."
+          fi

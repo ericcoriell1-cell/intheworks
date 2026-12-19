@@ -1,0 +1,50 @@
+name: Source candidate
+description: Suggest a public data source we should collect (agendas, permits, project lists, GIS, events, state feeds).
+title: "Source: <town> <what>"
+labels: ["source-candidate"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One issue per source. Claude vets each one (public, legal to automate, not behind a login or bot check)
+        and then builds and schedules a collector, or marks it manual-only. Do not paste anything that needs a login.
+  - type: input
+    id: town
+    attributes:
+      label: Town or area (jurisdiction)
+      placeholder: American Fork, UT
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes:
+      label: URL
+    validations: {required: true}
+  - type: dropdown
+    id: category
+    attributes:
+      label: What it covers
+      options: [agendas-minutes, project-list, permits, gis-layer, events-calendar, library, school-district, state-feed, county-records, business-licenses, other]
+    validations: {required: true}
+  - type: textarea
+    id: data
+    attributes:
+      label: What data is on it
+      description: Fields available (project name, address, status, dates, applicant, valuation, ...) and how many rows or items.
+    validations: {required: true}
+  - type: dropdown
+    id: cadence
+    attributes:
+      label: How often it updates
+      options: [daily, weekly, monthly, irregular, unknown]
+    validations: {required: true}
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options: [html-page, pdf, csv-or-excel, json-api, ical-or-rss, arcgis-or-gis, web-form-or-portal, other]
+    validations: {required: true}
+  - type: textarea
+    id: access
+    attributes:
+      label: Access notes
+      description: Any login, CAPTCHA, fee, terms of use, or robots.txt note you saw. "None seen" is fine.
