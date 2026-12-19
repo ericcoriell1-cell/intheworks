@@ -4,7 +4,7 @@
 Each file in site/pages/ starts with a JSON header inside an HTML comment:
 
     <!--{"out": "lehi/index.html", "title": "...", "description": "...",
-          "tag": "LEHI", "cta": "/north-utah-county/#subscribe"}-->
+          "tag": "NORTH UTAH COUNTY", "cta": "/north-utah-county/#subscribe"}-->
 
 followed by the page's <main> content. This script wraps it in the shared
 header, nav and footer and writes public/<out>.
@@ -47,7 +47,7 @@ LOCATIONS = [
         "footer": "North Utah County, Utah",
         # Towns the free Thursday email covers. The map and calendar can show more towns than this;
         # pages then say which towns the email covers (newsletter_note).
-        "newsletter_towns": ["Lehi", "Saratoga Springs", "Eagle Mountain"],
+        "newsletter_towns": ["Lehi", "Saratoga Springs", "Eagle Mountain", "American Fork", "Vineyard"],
         "status": "live",
         # Development map: "preview" = built but unlisted + noindex; "live" = linked; None = no map yet.
         "map": "live",
@@ -391,6 +391,16 @@ def parcel_link(pid):
     return f'<a href="https://www.utahcounty.gov/LandRecords/Property.asp?av_serial={digits}">{html.escape(pid)}</a>'
 
 
+def zoned_banner(p):
+    """Pro upsell on project pages for people who work on or near projects. The claim is about when a project
+    first appears (a city agenda), which the project record supports; we have no data for a lead time in months."""
+    if p.get("status") == "done" or p.get("type") not in zoned.COMMERCIAL:
+        return ""  # commercial project types only: that is who Zoned is for
+    return ('<aside class="zbanner"><div><b>Are you a local contractor, broker or lender?</b>'
+            '<span>Zoned shows you projects like this one when they first reach a city agenda, before the permit.</span></div>'
+            '<a class="btn dark" href="https://zoned.intheworksnews.com/?ref=project">See Zoned &rarr;</a></aside>')
+
+
 def build_project_pages():
     import datetime as dt
     for loc in LOCATIONS:
@@ -456,6 +466,7 @@ def build_project_pages():
                     f'<p class="updated">Updated {upd}. Spot something wrong? Email '
                     f'<a href="mailto:tips@intheworksnews.com">tips@intheworksnews.com</a>.</p>'
                     f'</div><div>{mapdiv or note}'
+                    f'{zoned_banner(p)}'
                     f'<div class="pcta"><p><b>Follow projects like this every Thursday.</b> '
                     f'Free, about 4 minutes, straight from city agendas.</p>'
                     f'<a class="btn dark" href="/{P(slug)}/#subscribe">Get In the Works {loc["name"]}</a></div>'
