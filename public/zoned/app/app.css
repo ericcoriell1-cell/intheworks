@@ -151,3 +151,21 @@ a.ghost{display:inline-flex;align-items:center;text-decoration:none}
 .waform[hidden],.areas[hidden],.demobar[hidden],#upsell[hidden]{display:none!important}
 .pin{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--amber);color:var(--ink);border:2px solid var(--ink);font:700 13px var(--mono);text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.5)}
 .pin:hover{background:var(--amber-hi);color:var(--ink)}
+
+/* My criteria, My projects board, project workspace. */
+.crform{margin-bottom:14px;padding:14px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.crform[hidden]{display:none!important}
+.crcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:10px}
+.crform fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.crform legend{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin-bottom:6px;padding:0}
+.crform fieldset label{display:flex;align-items:center;gap:8px;min-height:32px}
+.crrow{display:flex;align-items:center;gap:8px;min-height:36px}
+.crbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;align-items:start}
+.bcol{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.bcol h2{font-size:15px;margin:0 0 4px}
+.pcard{background:var(--panel2);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:4px}
+.pnote{color:var(--soft);border-left:2px solid var(--amber);padding-left:8px}
+select.stage{min-height:36px;margin-top:4px}
+textarea.field{width:100%;resize:vertical}
+textarea.field{padding:8px 10px;font:inherit}
