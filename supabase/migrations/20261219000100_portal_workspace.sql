@@ -168,3 +168,19 @@ begin
     end if;
   end loop;
 end $$;
+
+-- The corridor's meetings file (city council and commission meetings, with agenda links and the projects on each agenda),
+-- for the "This week" calendar. Every plan can read it. Same file the free site publishes at /data/<corridor>/meetings.json.
+create function public.portal_meetings(p_account uuid) returns jsonb
+language plpgsql stable security definer set search_path = '' as $$
+declare a app.accounts;
+begin
+  a := app.require_live(p_account);
+  return coalesce((select cf.data::jsonb -> 'meetings' from registry.corridor_files cf where cf.corridor = a.corridor and cf.file = 'meetings'), '[]'::jsonb);
+end $$;
+revoke all on function public.portal_meetings(uuid) from public;
+do $$
+begin
+  if exists (select 1 from pg_roles where rolname = 'anon') then revoke all on function public.portal_meetings(uuid) from anon, authenticated, service_role; end if;
+  if exists (select 1 from pg_roles where rolname = 'authenticated') then grant execute on function public.portal_meetings(uuid) to authenticated; end if;
+end $$;

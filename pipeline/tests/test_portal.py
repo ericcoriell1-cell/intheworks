@@ -217,6 +217,17 @@ def test_criteria_notes_and_pipeline(db):
     sync(db, plan="pro")
 
 
+def test_meetings_feed_the_week_calendar(db):
+    import psycopg
+    acct = account_id(db)
+    meetings = call(db, OWNER, "select public.portal_meetings(%s)", (acct,))
+    assert len(meetings) == 4 and {m["city"] for m in meetings} == {"Lehi", "Saratoga Springs"}
+    with pytest.raises(psycopg.errors.InsufficientPrivilege):
+        call(db, STRANGER, "select public.portal_meetings(%s)", (acct,))
+    with pytest.raises(psycopg.errors.InsufficientPrivilege):
+        call(db, None, "select public.portal_meetings(%s)", (acct,), role="anon")
+
+
 def test_strangers_and_the_public_key_get_nothing(db):
     import psycopg
     with pytest.raises(psycopg.errors.InsufficientPrivilege):

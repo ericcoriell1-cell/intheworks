@@ -194,3 +194,28 @@ main:has(.maptool){padding-top:16px}
 .board{min-height:240px}
 @media(max-width:760px){.mapbox,#map{min-height:420px}}
 .board{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+
+/* Round 3: map fits the window, list scrolls beside it; calendar week on This week. */
+main:has(.maptool){padding-bottom:12px}
+.mapgrid{align-items:flex-start}
+.mapbox,#map{height:calc(100dvh - 205px);min-height:360px}
+.mapbox{flex:5 1 560px}
+.mapside{height:calc(100dvh - 205px);min-height:360px;overflow:hidden}
+.mapside .mlist{flex:1 1 auto;max-height:none;min-height:0;overflow:auto}
+.wkcal{margin-bottom:16px}
+.wkhead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}.wkhead h2{margin:0}.wkhead .grow{flex:1}
+.wkgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.wkday{background:var(--panel2);border-radius:6px;padding:8px;display:flex;flex-direction:column;gap:6px;min-height:120px}
+.wkday.today{outline:2px solid var(--amber)}
+.wkdate{font:500 12px var(--mono);color:var(--muted);text-transform:uppercase}
+.ev{display:flex;flex-direction:column;gap:2px;padding:6px;border-radius:5px;background:var(--panel);border-left:3px solid var(--blue);font-size:13px;text-decoration:none;color:var(--text)}
+.ev.pj{border-left-color:var(--amber)}
+.ev summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px}.ev summary::-webkit-details-marker{display:none}
+.evbody{padding-top:6px;color:var(--soft)}.evbody p{margin:0 0 6px}
+@media(max-width:1100px){.wkgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.mapbox,#map{height:420px}.mapside{height:auto;max-height:520px}.wkgrid{grid-template-columns:1fr}}
+:root{--off:205px}
+body:has(#demobar:not([hidden])){--off:241px}
+.mapbox,#map,.mapside{height:calc(100dvh - var(--off))}
+@media(max-width:760px){.mapbox,#map{height:420px}.mapside{height:auto;max-height:520px}}
+.side{min-height:0}

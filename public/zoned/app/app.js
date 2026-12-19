@@ -85,6 +85,7 @@
     if (name === 'portal_workspace') { demoData.notes = demoData.notes || {}; demoData.stages = demoData.stages || {}; return { shared: plan === 'team', notes: demoData.notes, stages: demoData.stages }; }
     if (name === 'portal_note_set') { demoData.notes = demoData.notes || {}; const t = String(a.p_body || '').trim(); if (t) demoData.notes[a.p_project] = t; else delete demoData.notes[a.p_project]; return null; }
     if (name === 'portal_stage_set') { demoData.stages = demoData.stages || {}; if (a.p_stage) demoData.stages[a.p_project] = { stage: a.p_stage, by: plan === 'team' ? 'you' : undefined, updated_at: new Date().toISOString() }; else delete demoData.stages[a.p_project]; return null; }
+    if (name === 'portal_meetings') return demoData.meetings || [];
     if (name === 'portal_follow') { demoData.follows = demoData.follows || {}; demoData.follows[a.p_project] = a.p_on; return a.p_on; }
     if (name === 'portal_team') return demoTeam;
     if (name === 'portal_invite') {
@@ -360,6 +361,7 @@
     const changed = ps.filter((p) => (p.last_seen || '') >= iso(-7)).length;
     const events = [];
     ps.forEach((p) => (p.milestones || []).forEach((m) => events.push({ ...m, p })));
+    const meetings = (await rpc('portal_meetings', { p_account: S.acct.account_id })) || [];
     const upcoming = events.filter((e) => e.date >= today && e.date <= soon).sort((a, b) => a.date.localeCompare(b.date));
     const past = events.filter((e) => e.date < today && e.date >= recent).sort((a, b) => b.date.localeCompare(a.date));
     const list = upcoming.length ? upcoming : past;
@@ -373,6 +375,7 @@
         <div class="stat"><b>${count('approved')}</b><span>Approved, not yet building</span></div>
         <div class="stat"><b>${count('building')}</b><span>Under construction</span></div>
       </div>
+      <section class="card wkcal" id="wk"></section>
       <div class="cols"><section class="card wide"><h2>${upcoming.length ? 'Coming up on agendas' : 'Recently on agendas'}</h2>
         <p class="muted small">From city agendas and project milestones. The city's posting is the official record.</p>
         ${list.slice(0, 12).map((e) => `<div class="row"><div class="when">${day(e.date)}</div><div><a class="link" href="#/p/${esc(e.p.id)}">${esc(e.p.title)}</a>
@@ -384,6 +387,31 @@
           : '<p class="soft">Tap the star on any project to follow it. Its hearings go into your private calendar feed.</p>'}
         <p style="margin-top:12px"><a href="#/projects">All ${ps.length} projects</a></p>
       </section></div>`;
+    // Calendar week: meetings (with agenda links and the projects on each agenda) and project milestones, on their days.
+    const byId = Object.fromEntries(ps.map((p) => [p.id, p]));
+    const onAgenda = new Set(meetings.flatMap((m) => (m.projects || []).map((id) => m.date + id)));
+    const evs = [...meetings.map((m) => ({ ...m, kind: 'meeting' })), ...events.filter((e) => !onAgenda.has(e.date + e.p.id)).map((e) => ({ date: e.date, kind: 'project', label: e.label, p: e.p, body: e.body }))];
+    const monOff = -((new Date().getDay() + 6) % 7);
+    const wkday = (d) => { const [y, m, dd] = d.split('-'); return `${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(+y, +m - 1, +dd).getDay()]} ${MON[+m - 1]} ${+dd}`; };
+    const evHtml = (e) => e.kind === 'project'
+      ? `<a class="ev pj" href="#/p/${esc(e.p.id)}"><b>${esc(e.label)}</b><span class="small muted">${esc(e.p.title)}${e.p.city ? ' · ' + esc(e.p.city) : ''}</span></a>`
+      : `<details class="ev mt"><summary><b>${esc(e.city)} ${esc(e.body)}</b><span class="small muted">${esc(e.time || '')}${e.confirmed ? '' : ' · expected'}</span></summary>
+          <div class="evbody small">${e.highlights ? `<p>${esc(e.highlights)}</p>` : ''}
+          ${(e.projects || []).filter((id) => byId[id]).map((id) => `<a class="link" href="#/p/${esc(id)}">${esc(byId[id].title)}</a>`).join('<br>')}
+          ${e.agenda ? `<p style="margin-top:6px"><a href="${esc(e.agenda)}" rel="noopener" target="_blank">City agenda</a> <span class="muted">(the city's posting is the official record)</span></p>` : ''}</div></details>`;
+    S.wk = S.wk || 0;
+    const calDraw = () => {
+      const days = Array.from({ length: 7 }, (_, i) => iso(monOff + 7 * S.wk + i));
+      const inWeek = days.reduce((n, d) => n + evs.filter((e) => e.date === d).length, 0);
+      const next = evs.map((e) => e.date).filter((d) => d > days[6]).sort()[0];
+      $('#wk').innerHTML = `<div class="wkhead"><h2>${S.wk === 0 ? 'This week' : `Week of ${day(days[0])}`}</h2><span class="grow"></span>
+          <button class="ghost small" data-w="-1" aria-label="Previous week">‹ Prev</button><button class="ghost small" data-w="0">This week</button><button class="ghost small" data-w="1" aria-label="Next week">Next ›</button></div>
+        <div class="wkgrid">${days.map((d) => `<div class="wkday ${d === today ? 'today' : ''}"><div class="wkdate">${wkday(d)}</div>${evs.filter((e) => e.date === d).sort((a, b) => (a.kind > b.kind) - (a.kind < b.kind)).map(evHtml).join('') || '<div class="muted small">Nothing dated</div>'}</div>`).join('')}</div>
+        ${inWeek ? '' : `<p class="muted small">Nothing dated this week.${next ? ` <button class="ghost small" id="wknext">Jump to ${esc(day(next))}</button>` : ''}</p>`}`;
+      main.querySelectorAll('[data-w]').forEach((b) => b.onclick = () => { S.wk = b.dataset.w === '0' ? 0 : S.wk + +b.dataset.w; calDraw(); });
+      if ($('#wknext')) $('#wknext').onclick = () => { const t = new Date(next + 'T12:00:00'), n = new Date(); n.setHours(12, 0, 0, 0); S.wk = Math.floor(Math.round((t - n) / 864e5 - monOff) / 7); calDraw(); };
+    };
+    calDraw();
   }
 
   function followBtn(p) {
