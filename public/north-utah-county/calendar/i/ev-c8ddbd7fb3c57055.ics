@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-c8ddbd7fb3c57055@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:City Offices Closed for Presidents Day
+DESCRIPTION:Eagle Mountain City offices will be closed Monday\, February 1
+ 5\, for Presidents Day. The holiday honors George Washington\, Abraham Li
+ ncoln and the leaders who have served as President of the United… Detai
+ ls: https://eaglemountain.gov/events/city-offices-closed-presidents-day-2
+ 027/
+CATEGORIES:Closures
+URL:https://eaglemountain.gov/events/city-offices-closed-presidents-day-20
+ 27/
+END:VEVENT
+END:VCALENDAR

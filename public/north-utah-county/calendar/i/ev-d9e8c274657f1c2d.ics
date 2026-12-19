@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-d9e8c274657f1c2d@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
+SUMMARY:Noon Year's Eve
+LOCATION:Library - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 12 PM. Countdown to noon with us! Enjoy festive activ
+ ities\, creative crafts\, and a celebratory countdown complete with cheer
+ ing\, music\, and New Year's fun for the whole family. Details: https://w
+ ww.americanfork.gov/calendar.aspx?EID=11531
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11531
+END:VEVENT
+END:VCALENDAR

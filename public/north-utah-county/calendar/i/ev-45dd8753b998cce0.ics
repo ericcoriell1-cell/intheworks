@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-45dd8753b998cce0@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270130T010000Z
+DTEND:20270130T023000Z
+SUMMARY:Well-Read Dinner
+LOCATION:Library Rotunda - 64 S 100 E American Fork UT 84003
+DESCRIPTION:6 PM to 7:30 PM. Annual dinner for those who read 50 books in 
+ 2026 and turned in their reading log by January 4. Must RSVP by January 1
+ 6 (link will be sent in an email). Details: https://www.americanfork.gov/
+ calendar.aspx?EID=12430
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12430
+END:VEVENT
+END:VCALENDAR

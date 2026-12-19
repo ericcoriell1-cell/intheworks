@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-7b7a7613423968d3@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261221T180000Z
+DTEND:20261221T190000Z
+SUMMARY:Little Art Explorers
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:11 AM to 12 PM. Children ages 3-5 with a grown-up can join us 
+ anytime between 11 AM and 12 PM where they will explore\, discover\, and 
+ create with different art materials and techniques in this open-ended art
+  class. Details: https://www.americanfork.gov/calendar.aspx?EID=11358
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11358
+END:VEVENT
+END:VCALENDAR

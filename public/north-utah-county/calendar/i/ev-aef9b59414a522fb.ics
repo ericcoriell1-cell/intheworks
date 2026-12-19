@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-aef9b59414a522fb@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270212T020000Z
+DTEND:20270212T030000Z
+SUMMARY:ESL Study Hall
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Independent group study to catch up on past less
+ ons or to have a study day. Details: https://www.americanfork.gov/calenda
+ r.aspx?EID=12343
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12343
+END:VEVENT
+END:VCALENDAR

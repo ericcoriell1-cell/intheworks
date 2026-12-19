@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-18a3081c8accde49@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270122T020000Z
+DTEND:20270122T030000Z
+SUMMARY:Kiss & Tell Book Club
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 8 PM. Our romance book club is devoted to the drama an
+ d delight of love stories. Details: https://www.americanfork.gov/calendar
+ .aspx?EID=11054
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11054
+END:VEVENT
+END:VCALENDAR

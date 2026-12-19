@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-BJZ7KJS7-2026-12-02-agenda@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Public Works expansion site plan amendment: on the planning commis
+ sion agenda
+LOCATION:Vineyard Planning Commission
+DESCRIPTION:On the planning commission's Dec 2 agenda. Project: Public Wor
+ ks expansion site plan amendment https://intheworksnews.com/north-utah-co
+ unty/projects/public-works-expansion-site-plan-amendment/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/public-works-exp
+ ansion-site-plan-amendment/
+END:VEVENT
+END:VCALENDAR

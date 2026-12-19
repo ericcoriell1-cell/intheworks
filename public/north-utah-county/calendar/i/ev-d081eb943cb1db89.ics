@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-d081eb943cb1db89@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270111T220000Z
+DTEND:20270112T000000Z
+SUMMARY:Author Write Night (Teens)
+LOCATION:Library Teen Zone - 64 S 100 E American Fork UT 84003
+DESCRIPTION:3 PM to 5 PM. Teens are invited to learn from a new author eac
+ h month! Details: https://www.americanfork.gov/calendar.aspx?EID=12171
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12171
+END:VEVENT
+END:VCALENDAR

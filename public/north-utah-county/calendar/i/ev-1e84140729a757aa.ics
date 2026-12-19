@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-1e84140729a757aa@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270115T020000Z
+DTEND:20270115T030000Z
+SUMMARY:English as a Second Language Class (ESL)
+LOCATION:Library Academic Lab (Basement) - 64 S 100 E American Fork UT 840
+ 03
+DESCRIPTION:7 PM to 8 PM. Free English classes. Details: https://www.ameri
+ canfork.gov/calendar.aspx?EID=12311
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12311
+END:VEVENT
+END:VCALENDAR

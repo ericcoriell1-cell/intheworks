@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-b0b1cdd05422e368@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270205T180000Z
+DTEND:20270205T183000Z
+SUMMARY:Bouncing Babies Storytime
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:11 AM to 11:30 AM. Storytime with Miss Kathleen including song
+ s\, rhymes\, bouncing\, and books for babies and toddlers ages 6 months t
+ o 2 years and their caregivers. Details: https://www.americanfork.gov/cal
+ endar.aspx?EID=11863
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11863
+END:VEVENT
+END:VCALENDAR

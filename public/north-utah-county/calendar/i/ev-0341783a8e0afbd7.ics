@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-0341783a8e0afbd7@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20261228T200000Z
+DTEND:20261228T220000Z
+SUMMARY:Winter Break Drop-In Activities
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:1 PM to 3 PM. Looking for something fun to do over winter brea
+ k? Details: https://www.americanfork.gov/calendar.aspx?EID=11528
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11528
+END:VEVENT
+END:VCALENDAR

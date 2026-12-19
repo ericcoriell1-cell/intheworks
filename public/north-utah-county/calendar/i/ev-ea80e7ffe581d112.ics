@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-ea80e7ffe581d112@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270125T230000Z
+DTEND:20270126T000000Z
+SUMMARY:Pokémon Club
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:4 PM to 5 PM. Pokémon lovers ages 6-12 are invited to bring t
+ heir cards to battle\, trade\, and do a fun Pokémon-themed activity! Det
+ ails: https://www.americanfork.gov/calendar.aspx?EID=12271
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12271
+END:VEVENT
+END:VCALENDAR

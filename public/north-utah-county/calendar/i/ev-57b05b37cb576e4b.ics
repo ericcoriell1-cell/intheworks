@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-57b05b37cb576e4b@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270111T180000Z
+DTEND:20270111T183000Z
+SUMMARY:Music Time
+LOCATION:Library Children's Activity Room - 64 S 100 E American Fork UT 84
+ 003
+DESCRIPTION:11 AM to 11:30 AM. Sing\, move\, shake\, and play at this inte
+ ractive music class! Details: https://www.americanfork.gov/calendar.aspx?
+ EID=11451
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11451
+END:VEVENT
+END:VCALENDAR

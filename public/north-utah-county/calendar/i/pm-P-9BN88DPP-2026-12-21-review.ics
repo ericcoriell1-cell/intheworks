@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:pm-P-9BN88DPP-2026-12-21-review@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Baker Estates Plat B: staff review committee
+LOCATION:American Fork Development Review Committee
+DESCRIPTION:Staff review committee takes up the preliminary plan Dec 21. P
+ roject: Baker Estates Plat B https://intheworksnews.com/north-utah-county
+ /projects/baker-estates-plat-b/
+CATEGORIES:Project milestones
+URL:https://intheworksnews.com/north-utah-county/projects/baker-estates-pl
+ at-b/
+END:VEVENT
+END:VCALENDAR

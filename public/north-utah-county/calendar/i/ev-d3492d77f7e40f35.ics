@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-d3492d77f7e40f35@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270120T020000Z
+DTEND:20270120T033000Z
+SUMMARY:Will it Waffle?
+LOCATION:Library Community Room - 64 S 100 E American Fork UT 84003
+DESCRIPTION:7 PM to 8:30 PM. Put your creativity and taste buds to the tes
+ t by trying out unexpected foods in a waffle maker to see what waffles an
+ d what doesn’t! For teens age 12-18. Registration required. Details: ht
+ tps://www.americanfork.gov/calendar.aspx?EID=12424
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=12424
+END:VEVENT
+END:VCALENDAR

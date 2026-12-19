@@ -839,6 +839,76 @@
    "label": "Vineyard Planning Commission, Oct 7, 2026",
    "first_seen": "2026-10-07",
    "last_seen": "2026-10-07"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1131937",
+   "level": "item",
+   "project": "P-9BN88DPP",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131937.html",
+   "label": "AF Development Review Committee, Dec 21, 2026",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1130365",
+   "level": "item",
+   "project": "P-HVYT87D8",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130365.html",
+   "label": "AF Development Review Committee, Dec 14, 2026",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1130827",
+   "level": "item",
+   "project": "P-GHA48RHK",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130827.html",
+   "label": "AF Planning Commission, Dec 16, 2026",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1119349",
+   "level": "item",
+   "project": "P-0ZQMPKDQ",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1119349.html",
+   "label": "Vineyard Planning Commission, Nov 10, 2026",
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-11-10"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1119349#orchards-7",
+   "level": "item",
+   "project": "P-82K174T2",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1119349.html",
+   "label": "Vineyard Planning Commission, Nov 10, 2026",
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-11-10"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1127469#sunlight",
+   "level": "item",
+   "project": "P-6BFJ1W92",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127469.html",
+   "label": "Vineyard Planning Commission, Dec 2, 2026",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "system": "utah-pmn-notice",
+   "key": "1127469#public-works",
+   "level": "item",
+   "project": "P-BJZ7KJS7",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127469.html",
+   "label": "Vineyard Planning Commission, Dec 2, 2026",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
   }
  ]
 }

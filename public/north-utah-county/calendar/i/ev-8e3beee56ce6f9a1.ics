@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-8e3beee56ce6f9a1@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270104T170000Z
+DTEND:20270107T050000Z
+SUMMARY:American Fork Fitness Center's 60 Hour Online Membership Sale
+LOCATION:American Fork Fitness Center’s 60 Hour Membership Sale The Bigg
+ est Membership Sale of the Year Is Coming! Mark your calendars! The Ameri
+ can Fork Fitness Center’s annual  60 Hour Membership Sale is back\, an
+ d it’s your opportunity to save big on an annual membership! For just 6
+ 0 hours\, you can take advantage of  up to $100 off annual family member
+ ships \, plus additional discounts on other membership categories. Whethe
+ r you’re looking to get back into a fitness routine\, make more time fo
+ r your health\, or find activities the whole family can enjoy\, now is th
+ e perfect time to join or renew your membership! Sale Dates & Times Monda
+ y\, January 4\, 2027\, at 10:00 AM through Wednesday\, January 6\, 2027\,
+  at 10:00 PM That’s only 60 hours to take advantage of these special of
+ fers! More Savings. More Excitement! In addition to fantastic membership 
+ discounts\, we’ll be hosting  drawings and giveaways throughout the sa
+ le! You won’t want to miss the extra opportunities to win. Stay Connect
+ ed! Follow the American Fork Fitness Center on Facebook and Instagram for
+  upcoming announcements\, giveaway details\, sale updates\, and more info
+ rmation as we get closer to the big event. Set a reminder\, spread the wo
+ rd\, and get ready to save! This is the biggest membership sale of the ye
+ ar\, and you won’t want to miss your chance to make 2027 your best year
+  yet! Please note: Sale discounts apply to annual memberships paid in ful
+ l. Additional membership discounts and promotional details will be announ
+ ced as the sale approaches. - American Fork UT 84003
+DESCRIPTION:10 AM. Details: https://www.americanfork.gov/calendar.aspx?EID
+ =11480
+CATEGORIES:Community events
+URL:https://www.americanfork.gov/calendar.aspx?EID=11480
+END:VEVENT
+END:VCALENDAR

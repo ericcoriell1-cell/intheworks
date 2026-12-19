@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In the Works//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:In the Works North Utah County
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-be72b2ea69468ebc@intheworksnews.com
+DTSTAMP:20261219T000000Z
+DTSTART:20270215T140000Z
+DTEND:20270216T010000Z
+SUMMARY:City Offices Closed
+LOCATION:Saratoga Springs UT 84045
+DESCRIPTION:7 AM to 6 PM. City offices closed for Presidents' Day Details:
+  https://www.saratogasprings-ut.gov/calendar.aspx?EID=7210
+CATEGORIES:Closures
+URL:https://www.saratogasprings-ut.gov/calendar.aspx?EID=7210
+END:VEVENT
+END:VCALENDAR
