@@ -169,3 +169,28 @@ a.ghost{display:inline-flex;align-items:center;text-decoration:none}
 select.stage{min-height:36px;margin-top:4px}
 textarea.field{width:100%;resize:vertical}
 textarea.field{padding:8px 10px;font:inherit}
+
+/* Round 2 (Eric 2026-12-19): bigger map, slim toolbar, export bar on Projects, criteria walk-through, draggable lanes. */
+main:has(.maptool){padding-top:16px}
+.maptool{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.maptool .viewsw{margin:0}
+.mapbox{flex:5 1 560px;min-height:calc(100vh - 170px)}
+#map{min-height:calc(100vh - 170px)}
+.mapside{flex:1 1 280px;max-width:360px}
+.sidehead{font-size:16px;margin:0}
+.exbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:4px}
+.exbar p{margin:0}.exbar .grow{flex:1}
+.exbar .ghost.small{min-height:32px;font-size:12px;padding:0 10px}
+.crwiz{max-width:720px;margin:14px 0}
+.chks{display:flex;flex-wrap:wrap;gap:8px}
+.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;cursor:pointer;background:var(--panel)}
+.chk:has(input:checked){border-color:var(--amber);background:rgba(242,179,61,.12)}
+.cmap{height:340px;border-radius:8px;overflow:hidden;background:var(--panel);margin-bottom:8px}
+.crcount{color:var(--amber);font-weight:600;margin:0 0 12px}
+.bcol .empty{display:none;border:1px dashed var(--line);border-radius:6px;padding:14px 8px;text-align:center;margin:0}
+.bcol:not(:has(.pcard)) .empty{display:block}
+.bcol.over{border-color:var(--amber);background:rgba(242,179,61,.08)}
+.pcard[draggable=true]{cursor:grab}.pcard.drag{opacity:.4}
+.board{min-height:240px}
+@media(max-width:760px){.mapbox,#map{min-height:420px}}
+.board{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
