@@ -1,0 +1,1612 @@
+BEGIN:VCALENDAR
+PRODID:iCalendar-Ruby
+VERSION:2.0
+X-WR-TIMEZONE:America/Denver
+BEGIN:VTIMEZONE
+TZID:America/Denver
+X-LIC-LOCATION:America/Denver
+BEGIN:STANDARD
+DTSTART:20241103T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:MST
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20250309T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:MDT
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DESCRIPTION: https://www.americanfork.gov/calendar.aspx?EID=12301
+DTEND;TZID=America/Denver:20280101T210000
+DTSTAMP;TZID=America/Denver:20261210T114727
+DTSTART;TZID=America/Denver:20271231T090000
+LAST-MODIFIED;TZID=America/Denver:20261210T114727
+LOCATION:<p>Library</p> - 64 S 100 E  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:LIBRARY CLOSED
+UID:12301
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.americanfork.gov/calendar.aspx?EID=12300
+DTEND;TZID=America/Denver:20271225T210000
+DTSTAMP;TZID=America/Denver:20261210T114620
+DTSTART;TZID=America/Denver:20271223T090000
+LAST-MODIFIED;TZID=America/Denver:20261210T114620
+LOCATION:<p>Library</p> - 64 S 100 E  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:LIBRARY CLOSED
+UID:12300
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12417
+DTEND;TZID=America/Denver:20271209T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271209T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12417
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12416
+DTEND;TZID=America/Denver:20271206T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271206T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12416
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12415
+DTEND;TZID=America/Denver:20271202T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271202T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12415
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12414
+DTEND;TZID=America/Denver:20271129T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271129T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12414
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12413
+DTEND;TZID=America/Denver:20271125T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271125T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12413
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.americanfork.gov/calendar.aspx?EID=12299
+DTEND;TZID=America/Denver:20271127T210000
+DTSTAMP;TZID=America/Denver:20261210T114500
+DTSTART;TZID=America/Denver:20271125T090000
+LAST-MODIFIED;TZID=America/Denver:20261210T114500
+LOCATION:<p>Library</p> - 64 S 100 E  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:LIBRARY CLOSED
+UID:12299
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12412
+DTEND;TZID=America/Denver:20271122T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271122T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12412
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12411
+DTEND;TZID=America/Denver:20271118T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271118T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12411
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12410
+DTEND;TZID=America/Denver:20271115T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271115T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12410
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12409
+DTEND;TZID=America/Denver:20271111T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271111T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12409
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12408
+DTEND;TZID=America/Denver:20271108T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271108T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12408
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12407
+DTEND;TZID=America/Denver:20271104T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271104T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12407
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12406
+DTEND;TZID=America/Denver:20271101T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271101T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12406
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12405
+DTEND;TZID=America/Denver:20271028T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271028T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12405
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12404
+DTEND;TZID=America/Denver:20271025T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271025T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12404
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12403
+DTEND;TZID=America/Denver:20271021T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271021T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12403
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12402
+DTEND;TZID=America/Denver:20271018T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271018T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12402
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12401
+DTEND;TZID=America/Denver:20271014T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271014T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12401
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12400
+DTEND;TZID=America/Denver:20271011T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271011T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12400
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12399
+DTEND;TZID=America/Denver:20271007T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271007T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12399
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12398
+DTEND;TZID=America/Denver:20271004T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20271004T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12398
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12397
+DTEND;TZID=America/Denver:20270930T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270930T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12397
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12396
+DTEND;TZID=America/Denver:20270927T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270927T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12396
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12395
+DTEND;TZID=America/Denver:20270923T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270923T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12395
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12394
+DTEND;TZID=America/Denver:20270920T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270920T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12394
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12393
+DTEND;TZID=America/Denver:20270916T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270916T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12393
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12392
+DTEND;TZID=America/Denver:20270913T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270913T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12392
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12391
+DTEND;TZID=America/Denver:20270909T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270909T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12391
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12390
+DTEND;TZID=America/Denver:20270906T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270906T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12390
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.americanfork.gov/calendar.aspx?EID=12298
+DTEND;TZID=America/Denver:20270906T210000
+DTSTAMP;TZID=America/Denver:20261210T114402
+DTSTART;TZID=America/Denver:20270906T090000
+LAST-MODIFIED;TZID=America/Denver:20261210T114402
+LOCATION:<p>Library</p> - 64 S 100 E  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:LIBRARY CLOSED
+UID:12298
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12389
+DTEND;TZID=America/Denver:20270902T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270902T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12389
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12388
+DTEND;TZID=America/Denver:20270830T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270830T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12388
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12387
+DTEND;TZID=America/Denver:20270826T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270826T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12387
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12386
+DTEND;TZID=America/Denver:20270823T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270823T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12386
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12385
+DTEND;TZID=America/Denver:20270819T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270819T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12385
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12384
+DTEND;TZID=America/Denver:20270816T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270816T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12384
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12383
+DTEND;TZID=America/Denver:20270812T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270812T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12383
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12382
+DTEND;TZID=America/Denver:20270809T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270809T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12382
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12381
+DTEND;TZID=America/Denver:20270805T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270805T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12381
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12380
+DTEND;TZID=America/Denver:20270802T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270802T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12380
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12379
+DTEND;TZID=America/Denver:20270729T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270729T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12379
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12378
+DTEND;TZID=America/Denver:20270726T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270726T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12378
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.americanfork.gov/calendar.aspx?EID=12297
+DTEND;TZID=America/Denver:20270724T210000
+DTSTAMP;TZID=America/Denver:20261210T115111
+DTSTART;TZID=America/Denver:20270723T090000
+LAST-MODIFIED;TZID=America/Denver:20261210T115111
+LOCATION:<p>Library</p> - 64 S 100 E  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:LIBRARY CLOSED
+UID:12297
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12377
+DTEND;TZID=America/Denver:20270722T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270722T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12377
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12376
+DTEND;TZID=America/Denver:20270719T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270719T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12376
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12375
+DTEND;TZID=America/Denver:20270715T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270715T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12375
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12374
+DTEND;TZID=America/Denver:20270712T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270712T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12374
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12373
+DTEND;TZID=America/Denver:20270708T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270708T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12373
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12372
+DTEND;TZID=America/Denver:20270705T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270705T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12372
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.americanfork.gov/calendar.aspx?EID=12296
+DTEND;TZID=America/Denver:20270705T210000
+DTSTAMP;TZID=America/Denver:20261210T115039
+DTSTART;TZID=America/Denver:20270705T090000
+LAST-MODIFIED;TZID=America/Denver:20261210T115039
+LOCATION:<p>Library</p> - 64 S 100 E  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:LIBRARY CLOSED
+UID:12296
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12371
+DTEND;TZID=America/Denver:20270701T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270701T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12371
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12370
+DTEND;TZID=America/Denver:20270628T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270628T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12370
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12369
+DTEND;TZID=America/Denver:20270624T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270624T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12369
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12368
+DTEND;TZID=America/Denver:20270621T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270621T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12368
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.americanfork.gov/calendar.aspx?EID=11912
+DTEND;TZID=America/Denver:20270619T210000
+DTSTAMP;TZID=America/Denver:20261210T115000
+DTSTART;TZID=America/Denver:20270618T090000
+LAST-MODIFIED;TZID=America/Denver:20261210T115000
+LOCATION:<p>Library</p> - 64 S 100 E  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:LIBRARY CLOSED
+UID:11912
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12367
+DTEND;TZID=America/Denver:20270617T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270617T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12367
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12366
+DTEND;TZID=America/Denver:20270614T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270614T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12366
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12365
+DTEND;TZID=America/Denver:20270610T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270610T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12365
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12364
+DTEND;TZID=America/Denver:20270607T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270607T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12364
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Independent group study to catch up on past lessons or to have 
+ a study day. https://www.americanfork.gov/calendar.aspx?EID=12347
+DTEND;TZID=America/Denver:20270603T200000
+DTSTAMP;TZID=America/Denver:20261216T151208
+DTSTART;TZID=America/Denver:20270603T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151208
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:ESL Study Hall
+UID:12347
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12363
+DTEND;TZID=America/Denver:20270603T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270603T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12363
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12362
+DTEND;TZID=America/Denver:20270531T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270531T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12362
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.americanfork.gov/calendar.aspx?EID=11911
+DTEND;TZID=America/Denver:20270531T210000
+DTSTAMP;TZID=America/Denver:20261210T114931
+DTSTART;TZID=America/Denver:20270531T090000
+LAST-MODIFIED;TZID=America/Denver:20261210T114931
+LOCATION:<p>Library</p> - 64 S 100 E  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:LIBRARY CLOSED
+UID:11911
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12361
+DTEND;TZID=America/Denver:20270527T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270527T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12361
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12360
+DTEND;TZID=America/Denver:20270524T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270524T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12360
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12359
+DTEND;TZID=America/Denver:20270520T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270520T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12359
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12358
+DTEND;TZID=America/Denver:20270517T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270517T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12358
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12357
+DTEND;TZID=America/Denver:20270513T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270513T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12357
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12356
+DTEND;TZID=America/Denver:20270510T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270510T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12356
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12355
+DTEND;TZID=America/Denver:20270506T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270506T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12355
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12354
+DTEND;TZID=America/Denver:20270503T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270503T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12354
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12341
+DTEND;TZID=America/Denver:20270429T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270429T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12341
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12340
+DTEND;TZID=America/Denver:20270426T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270426T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12340
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12339
+DTEND;TZID=America/Denver:20270422T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270422T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12339
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12338
+DTEND;TZID=America/Denver:20270419T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270419T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12338
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12337
+DTEND;TZID=America/Denver:20270415T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270415T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12337
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12336
+DTEND;TZID=America/Denver:20270412T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270412T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12336
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12335
+DTEND;TZID=America/Denver:20270408T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270408T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12335
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12334
+DTEND;TZID=America/Denver:20270405T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270405T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12334
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12333
+DTEND;TZID=America/Denver:20270401T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270401T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12333
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Independent group study to catch up on past lessons or to have 
+ a study day. https://www.americanfork.gov/calendar.aspx?EID=12346
+DTEND;TZID=America/Denver:20270401T200000
+DTSTAMP;TZID=America/Denver:20261216T151013
+DTSTART;TZID=America/Denver:20270401T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151013
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:ESL Study Hall
+UID:12346
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12332
+DTEND;TZID=America/Denver:20270329T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270329T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12332
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Independent group study to catch up on past lessons or to have 
+ a study day. https://www.americanfork.gov/calendar.aspx?EID=12345
+DTEND;TZID=America/Denver:20270329T200000
+DTSTAMP;TZID=America/Denver:20261216T150921
+DTSTART;TZID=America/Denver:20270329T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T150921
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:ESL Study Hall
+UID:12345
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12331
+DTEND;TZID=America/Denver:20270325T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270325T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12331
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12330
+DTEND;TZID=America/Denver:20270322T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270322T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12330
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12329
+DTEND;TZID=America/Denver:20270318T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270318T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12329
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12328
+DTEND;TZID=America/Denver:20270315T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270315T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12328
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12327
+DTEND;TZID=America/Denver:20270311T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270311T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12327
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12326
+DTEND;TZID=America/Denver:20270308T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270308T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12326
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12325
+DTEND;TZID=America/Denver:20270304T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270304T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12325
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12324
+DTEND;TZID=America/Denver:20270301T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270301T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12324
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12323
+DTEND;TZID=America/Denver:20270225T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270225T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12323
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12322
+DTEND;TZID=America/Denver:20270222T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270222T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12322
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12321
+DTEND;TZID=America/Denver:20270218T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270218T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12321
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Independent group study to catch up on past lessons or to have 
+ a study day. https://www.americanfork.gov/calendar.aspx?EID=12344
+DTEND;TZID=America/Denver:20270218T200000
+DTSTAMP;TZID=America/Denver:20261216T150833
+DTSTART;TZID=America/Denver:20270218T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T150833
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:ESL Study Hall
+UID:12344
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12320
+DTEND;TZID=America/Denver:20270215T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270215T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12320
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.americanfork.gov/calendar.aspx?EID=11910
+DTEND;TZID=America/Denver:20270215T210000
+DTSTAMP;TZID=America/Denver:20261210T114903
+DTSTART;TZID=America/Denver:20270215T090000
+LAST-MODIFIED;TZID=America/Denver:20261210T114903
+LOCATION:<p>Library</p> - 64 S 100 E  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:LIBRARY CLOSED
+UID:11910
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12319
+DTEND;TZID=America/Denver:20270211T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270211T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12319
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Independent group study to catch up on past lessons or to have 
+ a study day. https://www.americanfork.gov/calendar.aspx?EID=12343
+DTEND;TZID=America/Denver:20270211T200000
+DTSTAMP;TZID=America/Denver:20261216T150806
+DTSTART;TZID=America/Denver:20270211T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T150806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:ESL Study Hall
+UID:12343
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12318
+DTEND;TZID=America/Denver:20270208T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270208T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12318
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12317
+DTEND;TZID=America/Denver:20270204T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270204T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12317
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12316
+DTEND;TZID=America/Denver:20270201T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270201T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12316
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12315
+DTEND;TZID=America/Denver:20270128T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270128T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12315
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12314
+DTEND;TZID=America/Denver:20270125T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270125T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12314
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12313
+DTEND;TZID=America/Denver:20270121T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270121T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12313
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Independent group study to catch up on past lessons or to have 
+ a study day. https://www.americanfork.gov/calendar.aspx?EID=12342
+DTEND;TZID=America/Denver:20270121T200000
+DTSTAMP;TZID=America/Denver:20261216T150224
+DTSTART;TZID=America/Denver:20270121T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T150224
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:ESL Study Hall
+UID:12342
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.americanfork.gov/calendar.aspx?EID=11909
+DTEND;TZID=America/Denver:20270118T210000
+DTSTAMP;TZID=America/Denver:20261210T114811
+DTSTART;TZID=America/Denver:20270118T090000
+LAST-MODIFIED;TZID=America/Denver:20261210T114811
+LOCATION:<p>Library</p> - 64 S 100 E  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:LIBRARY CLOSED
+UID:11909
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12311
+DTEND;TZID=America/Denver:20270114T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270114T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12311
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12310
+DTEND;TZID=America/Denver:20270111T200000
+DTSTAMP;TZID=America/Denver:20261216T151806
+DTSTART;TZID=America/Denver:20270111T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T151806
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12310
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:A reflective class designed to help you look back at the past y
+ ear and reset your mind and energy for a fresh\, inspired start. Taught by
+  Rachel Nordfelt\, LMFT of Zest for Life Counseling. https://www.americanf
+ ork.gov/calendar.aspx?EID=11508
+DTEND;TZID=America/Denver:20270107T200000
+DTSTAMP;TZID=America/Denver:20261217T112622
+DTSTART;TZID=America/Denver:20270107T190000
+LAST-MODIFIED;TZID=America/Denver:20261217T112622
+LOCATION:<p>Library Community Room</p> - 64 S 100 E  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:Reset & Renew
+UID:11508
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12309
+DTEND;TZID=America/Denver:20270107T200000
+DTSTAMP;TZID=America/Denver:20261216T145832
+DTSTART;TZID=America/Denver:20270107T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T145832
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12309
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Free English classes. All ages & abilities welcome. https://www
+ .americanfork.gov/calendar.aspx?EID=12308
+DTEND;TZID=America/Denver:20270104T200000
+DTSTAMP;TZID=America/Denver:20261216T145832
+DTSTART;TZID=America/Denver:20270104T190000
+LAST-MODIFIED;TZID=America/Denver:20261216T145832
+LOCATION:<p>Library Academic Lab (Basement)</p> - 64 S 100 E  American Fork
+  UT 84003
+SEQUENCE:0
+SUMMARY:English as a Second Language Class (ESL)
+UID:12308
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.americanfork.gov/calendar.aspx?EID=10124
+DTEND;TZID=America/Denver:20270101T210000
+DTSTAMP;TZID=America/Denver:20261210T114838
+DTSTART;TZID=America/Denver:20270101T090000
+LAST-MODIFIED;TZID=America/Denver:20261210T114838
+LOCATION:Library - 64 South 100 East  American Fork UT 84003
+SEQUENCE:0
+SUMMARY:LIBRARY CLOSED
+UID:10124
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+END:VCALENDAR

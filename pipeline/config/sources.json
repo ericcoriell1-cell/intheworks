@@ -228,25 +228,23 @@
       "source_id": "ut-events-american-fork",
       "name": "American Fork events (CivicEngage iCal)",
       "method": "feed",
-      "schedule": "30 12 * * 1",
+      "schedule": "30 12 * * *",
       "status": "active",
       "reliability": "high",
       "tier": "A",
-      "terms_note": "Public iCal feeds at /common/modules/iCalendar/iCalendar.aspx?catID=N&feed=calendar. Community-facing categories only; City Council (33), Planning (36) and Meetings (63) skipped (PMN covers them). Library (29) only for closures.",
+      "terms_note": "Public iCal feeds at /common/modules/iCalendar/iCalendar.aspx?catID=N&feed=calendar. Only categories with content (checked 2026-12-19): 14 library closures, 24 aquatics, 29 library programs. City Council (33), Planning (36) and Meetings (63) skipped (PMN covers them); the other categories in the old list are empty.",
       "config": {
-        "base": "https://www.americanfork.gov",
         "categories": [
-          49,
           14,
-          25,
-          38,
-          47,
-          34,
-          26
-        ],
-        "closures_from": [
+          24,
           29
-        ]
+        ],
+        "category_names": {
+          "14": "Library Closures",
+          "24": "Aquatics and Fitness",
+          "29": "Library"
+        },
+        "days_ahead": 60
       },
       "jurisdictions": [
         "ut-american-fork"
@@ -256,7 +254,7 @@
       "source_id": "ut-events-eagle-mountain",
       "name": "Eagle Mountain events (Modern Events Calendar iCal)",
       "method": "feed",
-      "schedule": "30 12 * * 1",
+      "schedule": "30 12 * * *",
       "status": "active",
       "reliability": "high",
       "tier": "A",
@@ -286,7 +284,7 @@
       "source_id": "ut-events-saratoga-springs",
       "name": "Saratoga Springs events (CivicEngage iCal)",
       "method": "feed",
-      "schedule": "30 12 * * 1",
+      "schedule": "30 12 * * *",
       "status": "active",
       "reliability": "high",
       "tier": "A",
@@ -299,7 +297,16 @@
           35,
           29,
           14
-        ]
+        ],
+        "category_names": {
+          "25": "Community Events",
+          "27": "Recreation",
+          "28": "Arts Council",
+          "35": "Splash Days",
+          "29": "Youth Council",
+          "14": "City Hall Closures"
+        },
+        "days_ahead": 60
       },
       "jurisdictions": [
         "ut-saratoga-springs"
@@ -309,7 +316,7 @@
       "source_id": "ut-events-thanksgiving-point",
       "name": "Thanksgiving Point calendar page",
       "method": "scraper",
-      "schedule": "30 12 * * 1",
+      "schedule": "30 12 * * *",
       "status": "active",
       "reliability": "medium",
       "tier": "A",
@@ -323,7 +330,7 @@
       "source_id": "ut-events-vineyard",
       "name": "Vineyard events (Revize calendar JSON)",
       "method": "feed",
-      "schedule": "30 12 * * 1",
+      "schedule": "30 12 * * *",
       "status": "active",
       "reliability": "medium",
       "tier": "A",
@@ -472,7 +479,7 @@
       "source_id": "ut-saratoga-rap",
       "name": "Saratoga Springs active projects (RAP sheet PDF)",
       "method": "scraper",
-      "schedule": "0 13 * * 1",
+      "schedule": "0 13 * * *",
       "status": "active",
       "reliability": "medium_high",
       "tier": "A",

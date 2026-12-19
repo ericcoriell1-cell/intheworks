@@ -1,0 +1,51 @@
+name: data refresh
+# Daily, after the Railway collectors run: export events and meeting agendas from the database into
+# content/, rebuild the site, and open a "Data refresh" PR that merges itself. Routine data, no approval.
+# Needs the repo secret EXPORT_DATABASE_URL (a read-only database login). Without it this job
+# skips, and the daily data-freshness check will raise a stale-data issue instead.
+on:
+  schedule:
+    - cron: "45 13 * * *"   # 6:45 AM Mountain, after ut-pmn (4 AM) and ut-events (5:30 AM)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      EXPORT_DATABASE_URL: ${{ secrets.EXPORT_DATABASE_URL }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Skip without a database login
+        if: env.EXPORT_DATABASE_URL == ''
+        run: echo "::warning::EXPORT_DATABASE_URL is not set; data refresh skipped"
+      - uses: actions/checkout@v4
+        if: env.EXPORT_DATABASE_URL != ''
+      - uses: actions/setup-python@v5
+        if: env.EXPORT_DATABASE_URL != ''
+        with:
+          python-version: "3.13"
+      - name: Export and rebuild
+        if: env.EXPORT_DATABASE_URL != ''
+        run: |
+          pip install "psycopg[binary]==3.3.10"
+          python3 tools/export_content.py all lehi
+          python3 tools/build.py > /dev/null
+      - name: Open the refresh PR and let it merge
+        if: env.EXPORT_DATABASE_URL != ''
+        run: |
+          set -e
+          if git diff --quiet; then echo "no changes"; exit 0; fi
+          branch="data-refresh/$(date -u +%F)"
+          git config user.name "in-the-works-bot"; git config user.email "noreply@intheworksnews.com"
+          git checkout -B "$branch"
+          git add -A content public
+          git commit -m "Data refresh $(date -u +%F): events and meetings from the database"
+          git push -f origin "$branch"
+          url=$(gh pr list --head "$branch" --json url --jq '.[0].url')
+          if [ -z "$url" ]; then
+            url=$(gh pr create --base main --head "$branch" --title "Data refresh $(date -u +%F)" \
+              --body "Automatic export of events and meeting agendas from the database (tools/export_content.py). Routine data; merges itself.")
+          fi
+          gh pr merge "$url" --squash --auto || echo "::warning::auto-merge unavailable; PR left open"
