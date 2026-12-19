@@ -121,3 +121,33 @@ a.ghost{display:inline-flex;align-items:center;text-decoration:none}
 
 /* Status pills size to their text; each row still spans the full width (Eric, 2026-12-16). */
 .strow{display:flex;gap:6px}.strow .stchip{flex:1 1 auto}
+
+/* First view: ranked top picks + two big actions (Export CSV / Save watch area). */
+.demobar{background:var(--amber);color:var(--ink);padding:8px 16px;font-size:13px;font-weight:600;text-align:center}
+.aha{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-bottom:14px;padding:18px 20px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.ahatxt{flex:1 1 320px}.ahatxt h1{margin:4px 0 6px}.ahatxt p{margin:0}
+.ahabtns{display:flex;flex-wrap:wrap;gap:10px}
+.btn.big{min-height:52px;padding:0 24px;font-size:16px}
+.btn.alt{background:transparent;color:var(--amber);border:2px solid var(--amber)}
+.btn.alt:hover{background:rgba(242,179,61,.12);color:var(--amber-hi)}
+.viewsw{display:flex;gap:6px;margin-bottom:12px}
+.viewsw .pill{min-height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;font-weight:600}
+.viewsw .pill[aria-pressed="true"]{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border:1px solid var(--line);border-radius:4px;font-size:11px;color:var(--muted);vertical-align:middle}
+.tag.ok{border-color:var(--green);color:var(--green)}
+.picks{counter-reset:none}
+.mlist li .rk{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin-right:8px;border-radius:50%;background:var(--amber);color:var(--ink);font:700 12px var(--mono);flex:none}
+.mini{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:6px 0 0;font-size:13px}
+.mini dt{color:var(--muted)}.mini dd{margin:0}
+.waform{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:12px;padding:12px;border:1px solid var(--line);border-radius:8px}
+.waform label{display:flex;flex-direction:column;gap:4px;font-size:13px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.area{display:inline-flex;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.area .pill{border:0;background:transparent;color:var(--text);min-height:36px;padding:0 12px;cursor:pointer}
+.area .x{border:0;background:transparent;color:var(--muted);width:32px;cursor:pointer;font-size:18px}
+.area .x:hover{color:var(--text)}
+@media(max-width:760px){.ahabtns,.ahabtns .btn{width:100%}}
+.picks li,#ml li:has(.rk){display:flex;align-items:flex-start}
+.waform[hidden],.areas[hidden],.demobar[hidden],#upsell[hidden]{display:none!important}
+.pin{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--amber);color:var(--ink);border:2px solid var(--ink);font:700 13px var(--mono);text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+.pin:hover{background:var(--amber-hi);color:var(--ink)}
