@@ -254,3 +254,19 @@ body.zgray{background:#DDE3E0}
 .zf1 p{margin-top:10px;max-width:30em}.zf2 p+p{margin-top:10px}
 .ztable.cmp{min-width:0}
 @media(max-width:640px){.ztable.cmp{font-size:13px}.ztable.cmp th,.ztable.cmp td{padding:10px 6px}.ztable.cmp td{width:auto}}
+
+/* Who-it's-for tab switcher */
+.ztablist{display:flex;gap:8px;flex-wrap:wrap;margin-top:32px;border-bottom:2px solid var(--lline)}
+.ztablist button{font:600 16px/1 Inter,Arial,sans-serif;color:var(--lmuted);background:transparent;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:14px 18px;cursor:pointer;min-height:48px}
+.ztablist button:hover{color:var(--dk)}
+.ztablist button[aria-selected="true"]{color:var(--dk);border-bottom-color:var(--green)}
+.ztablist button:focus-visible{outline:3px solid var(--green)}
+.ztabpanel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;background:#fff;border:1px solid var(--lline);border-top:0;border-radius:0 0 10px 10px;padding:32px}
+.ztabpanel[hidden]{display:none}
+.ztabpanel h3{font:800 26px/1.2 Overpass,Arial,sans-serif;color:var(--dk)}
+.ztabpanel .zpl p{margin-top:12px;color:var(--body)}
+.ztabpanel .links{margin-top:22px}
+.zpr{list-style:none;margin:0;padding:0;display:grid;gap:12px;align-content:start}
+.zpr li{position:relative;padding:14px 16px 14px 44px;background:var(--mist);border-radius:8px;color:var(--dk);font-size:16px}
+.zpr li:before{content:"";position:absolute;left:16px;top:18px;width:14px;height:8px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg)}
+@media(max-width:760px){.ztabpanel{grid-template-columns:minmax(0,1fr);padding:22px}.ztablist{flex-wrap:nowrap;overflow-x:auto}.ztablist button{white-space:nowrap}}
