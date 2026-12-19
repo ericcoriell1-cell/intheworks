@@ -251,7 +251,7 @@ def proof_strip():
             f'<div><b>{len(ps)}</b><span>commercial projects tracked in North Utah County right now</span></div>'
             f'<div><b>{len(towns)}</b><span>towns covered: {esc(', '.join(towns))}</span></div>'
             f'<div><b>{n_rev}</b><span>still in review, where a call can still win the work</span></div>'
-            f'<p>Counted from our project tracker as of {when}. Each one links to the city\'s own record.</p>'
+            f'<p>Counted from our project tracker as of {when}.</p>'
             f'</div></section>')
 
 
