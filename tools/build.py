@@ -4,7 +4,7 @@
 Each file in site/pages/ starts with a JSON header inside an HTML comment:
 
     <!--{"out": "lehi/index.html", "title": "...", "description": "...",
-          "tag": "LEHI", "cta": "/north-utah-county/#subscribe"}-->
+          "tag": "NORTH UTAH COUNTY", "cta": "/north-utah-county/#subscribe"}-->
 
 followed by the page's <main> content. This script wraps it in the shared
 header, nav and footer and writes public/<out>.
@@ -47,7 +47,7 @@ LOCATIONS = [
         "footer": "North Utah County, Utah",
         # Towns the free Thursday email covers. The map and calendar can show more towns than this;
         # pages then say which towns the email covers (newsletter_note).
-        "newsletter_towns": ["Lehi", "Saratoga Springs", "Eagle Mountain"],
+        "newsletter_towns": ["Lehi", "Saratoga Springs", "Eagle Mountain", "American Fork", "Vineyard"],
         "status": "live",
         # Development map: "preview" = built but unlisted + noindex; "live" = linked; None = no map yet.
         "map": "live",
