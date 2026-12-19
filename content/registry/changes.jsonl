@@ -173,3 +173,69 @@
 {"at": "2026-12-19T05:50:21Z", "action": "geo_tagged", "sites": 7, "as_of": "2026-12-19"}
 {"at": "2026-12-19T05:50:26Z", "action": "review_resolved", "review": "R-J9NSV8ZP", "resolution": "dismiss", "project": "P-VRZBN1YT"}
 {"at": "2026-12-19T05:50:26Z", "action": "review_resolved", "review": "R-W85JQ3QW", "resolution": "dismiss", "project": "P-4H1Z414P"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-PHEAKBCG"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-G0C1JNED", "corridor": "lehi", "site": "S-PHEAKBCG", "cycle_key": "seen:2026-06-23"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-G0C1JNED", "source": "af-active-projects:high-pointe-apartments", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-2CQ0CNK2"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-TTVJ8R68", "corridor": "lehi", "site": "S-2CQ0CNK2", "cycle_key": "seen:2026-06-29"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-TTVJ8R68", "source": "af-active-projects:andrus-reception-center", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-HWBZ2S9X"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-VK1D719E", "corridor": "lehi", "site": "S-HWBZ2S9X", "cycle_key": "seen:2026-06-30"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-VK1D719E", "source": "af-active-projects:climb-ventures", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-YYRMMCTK"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-FR0G642Z", "corridor": "lehi", "site": "S-YYRMMCTK", "cycle_key": "seen:2025-12-18"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-FR0G642Z", "source": "af-active-projects:built-brands-expansion", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-PEN5MAR4"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-59WAQD4G", "corridor": "lehi", "site": "S-PEN5MAR4", "cycle_key": "seen:2026-05-28"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-59WAQD4G", "source": "af-active-projects:sunline-landscapes", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-Y65BJV6E"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-XS47CHNN", "corridor": "lehi", "site": "S-Y65BJV6E", "cycle_key": "seen:2026-02-18"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-XS47CHNN", "source": "af-active-projects:movie-theater-main-street", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-4Q1J6PM0"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-3B7A2K9J", "corridor": "lehi", "site": "S-4Q1J6PM0", "cycle_key": "seen:2025-07-30"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-3B7A2K9J", "source": "af-active-projects:roderick-catalyst-building-7", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-7J2FH1G9"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-PC2HKQJZ", "corridor": "lehi", "site": "S-7J2FH1G9", "cycle_key": "seen:2026-06-14"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-PC2HKQJZ", "source": "af-active-projects:roderick-catalyst-building-6", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-E9EZQWTG"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-YD5759GM", "corridor": "lehi", "site": "S-E9EZQWTG", "cycle_key": "seen:2026-06-04"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-YD5759GM", "source": "af-active-projects:rancho-market-big-lots-building", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-8M0HY0CG"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-CJ3AN538", "corridor": "lehi", "site": "S-8M0HY0CG", "cycle_key": "seen:2026-05-20"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-CJ3AN538", "source": "af-active-projects:walmart-remodel", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-X2035ZS3"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-254EWV49", "corridor": "lehi", "site": "S-X2035ZS3", "cycle_key": "seen:2026-03-10"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-254EWV49", "source": "af-active-projects:intermountain-health-remodel", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-MPCKMM0M"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-HEYVC6FQ", "corridor": "lehi", "site": "S-MPCKMM0M", "cycle_key": "seen:2026-01-27"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-HEYVC6FQ", "source": "af-active-projects:city-police-station-remodel", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-M8RTRQVN"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-NKQRTJQ6", "corridor": "lehi", "site": "S-M8RTRQVN", "cycle_key": "seen:2026-02-03"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-NKQRTJQ6", "source": "af-active-projects:edgewater-townhomes", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-5JN2TY7S"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-GE150K1Z", "corridor": "lehi", "site": "S-5JN2TY7S", "cycle_key": "seen:2026-02-03"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-GE150K1Z", "source": "af-active-projects:meadowbrook-multifamily", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "site_created", "site": "S-XYGFZZ95"}
+{"at": "2026-12-19T05:57:54Z", "action": "project_created", "project": "P-QY6ZVX8N", "corridor": "lehi", "site": "S-XYGFZZ95", "cycle_key": "seen:2026-03-12"}
+{"at": "2026-12-19T05:57:54Z", "action": "source_attached", "project": "P-QY6ZVX8N", "source": "af-active-projects:bridges-at-fox-hollow", "level": "item"}
+{"at": "2026-12-19T05:57:54Z", "action": "review_resolved", "review": "R-TV35VX5W", "resolution": "new", "project": "P-G0C1JNED"}
+{"at": "2026-12-19T05:57:54Z", "action": "review_resolved", "review": "R-E79MD0GV", "resolution": "new", "project": "P-TTVJ8R68"}
+{"at": "2026-12-19T05:57:54Z", "action": "review_resolved", "review": "R-KS54TG90", "resolution": "new", "project": "P-VK1D719E"}
+{"at": "2026-12-19T05:57:54Z", "action": "review_resolved", "review": "R-1G5JQ177", "resolution": "new", "project": "P-FR0G642Z"}
+{"at": "2026-12-19T05:57:55Z", "action": "review_resolved", "review": "R-Z1W2BZWA", "resolution": "new", "project": "P-59WAQD4G"}
+{"at": "2026-12-19T05:57:55Z", "action": "review_resolved", "review": "R-SERGA8JM", "resolution": "new", "project": "P-XS47CHNN"}
+{"at": "2026-12-19T05:57:55Z", "action": "review_resolved", "review": "R-C2BF8T67", "resolution": "new", "project": "P-3B7A2K9J"}
+{"at": "2026-12-19T05:57:55Z", "action": "review_resolved", "review": "R-XQC0XEDN", "resolution": "new", "project": "P-PC2HKQJZ"}
+{"at": "2026-12-19T05:57:55Z", "action": "review_resolved", "review": "R-3HAQ9XVW", "resolution": "new", "project": "P-YD5759GM"}
+{"at": "2026-12-19T05:57:55Z", "action": "review_resolved", "review": "R-JQJHTJGR", "resolution": "new", "project": "P-CJ3AN538"}
+{"at": "2026-12-19T05:57:55Z", "action": "review_resolved", "review": "R-GCB32CVY", "resolution": "new", "project": "P-254EWV49"}
+{"at": "2026-12-19T05:57:55Z", "action": "review_resolved", "review": "R-WP2W94H9", "resolution": "new", "project": "P-HEYVC6FQ"}
+{"at": "2026-12-19T05:57:55Z", "action": "review_resolved", "review": "R-477QBQM0", "resolution": "new", "project": "P-NKQRTJQ6"}
+{"at": "2026-12-19T05:57:55Z", "action": "review_resolved", "review": "R-XZHQ44Q3", "resolution": "new", "project": "P-GE150K1Z"}
+{"at": "2026-12-19T05:57:55Z", "action": "review_resolved", "review": "R-DES7WWD3", "resolution": "new", "project": "P-QY6ZVX8N"}
+{"at": "2026-12-19T05:58:05Z", "action": "geo_tagged", "sites": 15, "as_of": "2026-12-19"}
+{"at": "2026-12-19T05:58:15Z", "action": "review_resolved", "review": "R-HFHH9YKW", "resolution": "dismiss", "project": "P-VRZBN1YT"}
+{"at": "2026-12-19T05:58:15Z", "action": "review_resolved", "review": "R-G5T7XHY0", "resolution": "dismiss", "project": "P-4H1Z414P"}
+{"at": "2026-12-19T06:09:56Z", "action": "geo_tagged", "sites": 17, "as_of": "2026-12-19"}
+{"at": "2026-12-19T06:10:01Z", "action": "review_resolved", "review": "R-PV91JJZH", "resolution": "dismiss", "project": "P-VRZBN1YT"}
+{"at": "2026-12-19T06:10:01Z", "action": "review_resolved", "review": "R-GTKZY6VS", "resolution": "dismiss", "project": "P-4H1Z414P"}

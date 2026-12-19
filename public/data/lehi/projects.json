@@ -4632,7 +4632,13 @@
    "summary": "A preliminary plan for a small subdivision on 0.53 acre in the R1-7500 residential zone.",
    "address": "About 590 N. 270 E.",
    "decides": "af-pc",
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7914,
+     40.3888
+    ]
+   },
    "site": "S-97WDCDWW",
    "cycle_key": "seen:2026-12-21",
    "application_no": null,
@@ -4647,6 +4653,7 @@
      "body": "Development Review Committee"
     }
    ],
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet.",
    "parcels": [],
    "sources": [
     {
@@ -4654,7 +4661,7 @@
      "url": "https://www.utah.gov/pmn/sitemap/notice/1131937.html"
     }
    ],
-   "precision": "none",
+   "precision": "approximate",
    "geo": {
     "state": "49",
     "county": "49049",
@@ -4664,9 +4671,9 @@
     "cbsa": "39340",
     "cbsa_kind": "metro",
     "csa": "482",
-    "zcta": null,
-    "tract": null,
-    "method": "city-label",
+    "zcta": "84003",
+    "tract": "49049010700",
+    "method": "point",
     "as_of": "2026-12-19",
     "source": "Census TIGERweb Current"
    },
@@ -4736,7 +4743,13 @@
    "summary": "A three-month extension for a site plan for Lawn Thumbs Mowing Company on 0.487 acre in the CC-1 central commercial zone.",
    "address": "120 N. Grant Ave.",
    "decides": "af-pc",
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.79393,
+     40.37963
+    ]
+   },
    "site": "S-SYCMX5JN",
    "cycle_key": "seen:2026-12-16",
    "application_no": null,
@@ -4751,14 +4764,16 @@
      "body": "Planning Commission"
     }
    ],
-   "parcels": [],
+   "parcels": [
+    "02:039:0079"
+   ],
    "sources": [
     {
      "label": "AF Planning Commission, Dec 16, 2026",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1130827.html"
     }
    ],
-   "precision": "none",
+   "precision": "parcel",
    "geo": {
     "state": "49",
     "county": "49049",
@@ -4768,9 +4783,9 @@
     "cbsa": "39340",
     "cbsa_kind": "metro",
     "csa": "482",
-    "zcta": null,
-    "tract": null,
-    "method": "city-label",
+    "zcta": "84003",
+    "tract": "49049000203",
+    "method": "point",
     "as_of": "2026-12-19",
     "source": "Census TIGERweb Current"
    },
@@ -4788,7 +4803,221 @@
    "summary": "Changes to the flex office and industry (FOI) and regional commercial (RC) zones. They would add 'place of public assembly' (indoor or outdoor) as a use and allow district energy systems in both zones.",
    "address": "Citywide (FOI and RC zones)",
    "decides": "vineyard-council",
-   "geometry": null,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.77244,
+       40.32604
+      ],
+      [
+       -111.77226,
+       40.27837
+      ],
+      [
+       -111.74785,
+       40.27873
+      ],
+      [
+       -111.75301,
+       40.28293
+      ],
+      [
+       -111.75126,
+       40.28313
+      ],
+      [
+       -111.74876,
+       40.28209
+      ],
+      [
+       -111.74808,
+       40.2826
+      ],
+      [
+       -111.74833,
+       40.28353
+      ],
+      [
+       -111.74633,
+       40.28446
+      ],
+      [
+       -111.74681,
+       40.28571
+      ],
+      [
+       -111.74795,
+       40.28551
+      ],
+      [
+       -111.74795,
+       40.28584
+      ],
+      [
+       -111.74615,
+       40.2868
+      ],
+      [
+       -111.74626,
+       40.28817
+      ],
+      [
+       -111.74549,
+       40.28997
+      ],
+      [
+       -111.74332,
+       40.28975
+      ],
+      [
+       -111.74329,
+       40.28867
+      ],
+      [
+       -111.74258,
+       40.28864
+      ],
+      [
+       -111.74256,
+       40.28826
+      ],
+      [
+       -111.74176,
+       40.28864
+      ],
+      [
+       -111.74088,
+       40.28792
+      ],
+      [
+       -111.73847,
+       40.2882
+      ],
+      [
+       -111.73845,
+       40.28294
+      ],
+      [
+       -111.73244,
+       40.28275
+      ],
+      [
+       -111.73356,
+       40.28469
+      ],
+      [
+       -111.73427,
+       40.28468
+      ],
+      [
+       -111.7343,
+       40.28413
+      ],
+      [
+       -111.73592,
+       40.28414
+      ],
+      [
+       -111.73593,
+       40.28615
+      ],
+      [
+       -111.73378,
+       40.28616
+      ],
+      [
+       -111.73391,
+       40.28982
+      ],
+      [
+       -111.74014,
+       40.28978
+      ],
+      [
+       -111.74018,
+       40.29171
+      ],
+      [
+       -111.7412,
+       40.2917
+      ],
+      [
+       -111.74338,
+       40.29338
+      ],
+      [
+       -111.74342,
+       40.29492
+      ],
+      [
+       -111.73671,
+       40.29494
+      ],
+      [
+       -111.73395,
+       40.29124
+      ],
+      [
+       -111.7336,
+       40.30433
+      ],
+      [
+       -111.73753,
+       40.32593
+      ],
+      [
+       -111.7376,
+       40.32627
+      ],
+      [
+       -111.73909,
+       40.32627
+      ],
+      [
+       -111.73918,
+       40.32992
+      ],
+      [
+       -111.74631,
+       40.32989
+      ],
+      [
+       -111.74634,
+       40.33104
+      ],
+      [
+       -111.75361,
+       40.33101
+      ],
+      [
+       -111.75366,
+       40.33348
+      ],
+      [
+       -111.75992,
+       40.33343
+      ],
+      [
+       -111.7635,
+       40.33181
+      ],
+      [
+       -111.76173,
+       40.32971
+      ],
+      [
+       -111.76196,
+       40.32615
+      ],
+      [
+       -111.77244,
+       40.32604
+      ]
+     ]
+    ]
+   },
    "site": "S-ZJXTZM7V",
    "cycle_key": "seen:2026-11-10",
    "application_no": null,
@@ -4803,6 +5032,8 @@
      "body": "Planning Commission"
     }
    ],
+   "area": "citywide",
+   "location_note": "Applies in the flex office and industry and regional commercial zones across the city. The shaded area is the Census outline of Vineyard, not the exact zones.",
    "parcels": [],
    "sources": [
     {
@@ -4984,6 +5215,780 @@
    },
    "url": "https://intheworksnews.com/north-utah-county/projects/public-works-expansion-site-plan-amendment/",
    "short_url": "https://intheworksnews.com/p/P-BJZ7KJS7/"
+  },
+  {
+   "id": "P-G0C1JNED",
+   "slug": "high-pointe-apartments",
+   "title": "High Pointe Apartments",
+   "city": "American Fork",
+   "type": "Housing",
+   "status": "review",
+   "stage": "On the city's active and pending projects list as under review (list dated July 2026).",
+   "summary": "An application for apartments and townhomes is under review with the city.",
+   "address": "695 E. 620 S.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.77958,
+     40.36476
+    ]
+   },
+   "site": "S-PHEAKBCG",
+   "cycle_key": "seen:2026-06-23",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-06-23",
+   "last_seen": "2026-06-23",
+   "parcels": [
+    "68:259:0001"
+   ],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000400",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/high-pointe-apartments/",
+   "short_url": "https://intheworksnews.com/p/P-G0C1JNED/"
+  },
+  {
+   "id": "P-TTVJ8R68",
+   "slug": "andrus-reception-center",
+   "title": "Andrus Reception Center",
+   "city": "American Fork",
+   "type": "Business",
+   "status": "review",
+   "stage": "On the city's active and pending projects list as under review (list dated July 2026).",
+   "summary": "A new commercial building is under review with the city.",
+   "address": "241 W. Main St.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.80502,
+     40.37619
+    ]
+   },
+   "site": "S-2CQ0CNK2",
+   "cycle_key": "seen:2026-06-29",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-06-29",
+   "last_seen": "2026-06-29",
+   "parcels": [
+    "51:845:0002"
+   ],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000400",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/andrus-reception-center/",
+   "short_url": "https://intheworksnews.com/p/P-TTVJ8R68/"
+  },
+  {
+   "id": "P-VK1D719E",
+   "slug": "climb-ventures",
+   "title": "Climb Ventures",
+   "city": "American Fork",
+   "type": "Business",
+   "status": "review",
+   "stage": "On the city's active and pending projects list as under review (list dated July 2026).",
+   "summary": "A new commercial building is under review with the city.",
+   "address": "300 E. 1700 S.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7898,
+     40.3428
+    ]
+   },
+   "site": "S-HWBZ2S9X",
+   "cycle_key": "seen:2026-06-30",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-06-30",
+   "last_seen": "2026-06-30",
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet.",
+   "parcels": [],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "approximate",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/climb-ventures/",
+   "short_url": "https://intheworksnews.com/p/P-VK1D719E/"
+  },
+  {
+   "id": "P-FR0G642Z",
+   "slug": "built-brands-expansion",
+   "title": "Built Brands expansion",
+   "city": "American Fork",
+   "type": "Office and industrial",
+   "status": "review",
+   "stage": "On the city's active and pending projects list as under review (list dated July 2026).",
+   "summary": "A commercial tenant finish for the Built Brands expansion is under review with the city.",
+   "address": "600 E. 700 S.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7837,
+     40.3626
+    ]
+   },
+   "site": "S-YYRMMCTK",
+   "cycle_key": "seen:2025-12-18",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2025-12-18",
+   "last_seen": "2025-12-18",
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet.",
+   "parcels": [],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "approximate",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000400",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/built-brands-expansion/",
+   "short_url": "https://intheworksnews.com/p/P-FR0G642Z/"
+  },
+  {
+   "id": "P-59WAQD4G",
+   "slug": "sunline-landscapes",
+   "title": "Sunline Landscapes",
+   "city": "American Fork",
+   "type": "Business",
+   "status": "building",
+   "stage": "On the city's active and pending projects list as under construction (list dated July 2026).",
+   "summary": "A new commercial building is under construction.",
+   "address": "360 E. 1700 S.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.78933,
+     40.34303
+    ]
+   },
+   "site": "S-PEN5MAR4",
+   "cycle_key": "seen:2026-05-28",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-05-28",
+   "last_seen": "2026-05-28",
+   "parcels": [
+    "45:870:0002"
+   ],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/sunline-landscapes/",
+   "short_url": "https://intheworksnews.com/p/P-59WAQD4G/"
+  },
+  {
+   "id": "P-XS47CHNN",
+   "slug": "movie-theater-on-main-street",
+   "title": "Movie theater on Main Street",
+   "city": "American Fork",
+   "type": "Entertainment",
+   "status": "building",
+   "stage": "On the city's active and pending projects list as under construction (list dated July 2026).",
+   "summary": "A commercial project for a movie theater is under construction.",
+   "address": "120 W. Main St.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.80192,
+     40.37723
+    ]
+   },
+   "site": "S-Y65BJV6E",
+   "cycle_key": "seen:2026-02-18",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-02-18",
+   "last_seen": "2026-02-18",
+   "parcels": [
+    "02:033:0005"
+   ],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000207",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/movie-theater-on-main-street/",
+   "short_url": "https://intheworksnews.com/p/P-XS47CHNN/"
+  },
+  {
+   "id": "P-3B7A2K9J",
+   "slug": "roderick-catalyst-building-7",
+   "title": "Roderick Catalyst Building 7",
+   "city": "American Fork",
+   "type": "Office and industrial",
+   "status": "building",
+   "stage": "On the city's active and pending projects list as under construction (list dated July 2026).",
+   "summary": "A new commercial building is under construction.",
+   "address": "68 E. 1600 S.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.79621,
+     40.34533
+    ]
+   },
+   "site": "S-4Q1J6PM0",
+   "cycle_key": "seen:2025-07-30",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2025-07-30",
+   "last_seen": "2025-07-30",
+   "parcels": [
+    "51:815:0007"
+   ],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/roderick-catalyst-building-7/",
+   "short_url": "https://intheworksnews.com/p/P-3B7A2K9J/"
+  },
+  {
+   "id": "P-PC2HKQJZ",
+   "slug": "roderick-catalyst-building-6",
+   "title": "Roderick Catalyst Building 6",
+   "city": "American Fork",
+   "type": "Office and industrial",
+   "status": "review",
+   "stage": "On the city's active and pending projects list as under review (list dated July 2026).",
+   "summary": "A new commercial building. The city lists its permit as expired June 14, 2026.",
+   "address": "268 E. 1600 S.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.79191,
+     40.34476
+    ]
+   },
+   "site": "S-7J2FH1G9",
+   "cycle_key": "seen:2026-06-14",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-06-14",
+   "last_seen": "2026-06-14",
+   "parcels": [
+    "51:683:0010"
+   ],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/roderick-catalyst-building-6/",
+   "short_url": "https://intheworksnews.com/p/P-PC2HKQJZ/"
+  },
+  {
+   "id": "P-YD5759GM",
+   "slug": "rancho-market-former-big-lots-building",
+   "title": "Rancho Market (former Big Lots building)",
+   "city": "American Fork",
+   "type": "Retail",
+   "status": "building",
+   "stage": "On the city's active and pending projects list as under construction (list dated July 2026).",
+   "summary": "A tenant finish for Rancho Market is under construction.",
+   "address": "702 E. State St.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7799,
+     40.3738
+    ]
+   },
+   "site": "S-E9EZQWTG",
+   "cycle_key": "seen:2026-06-04",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-06-04",
+   "last_seen": "2026-06-04",
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet.",
+   "parcels": [],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "approximate",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000203",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/rancho-market-former-big-lots-building/",
+   "short_url": "https://intheworksnews.com/p/P-YD5759GM/"
+  },
+  {
+   "id": "P-CJ3AN538",
+   "slug": "walmart-remodel",
+   "title": "Walmart remodel",
+   "city": "American Fork",
+   "type": "Retail",
+   "status": "building",
+   "stage": "On the city's active and pending projects list as under construction (list dated July 2026).",
+   "summary": "A commercial remodel is under construction.",
+   "address": "949 W. Grassland Dr.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.82462,
+     40.38596
+    ]
+   },
+   "site": "S-8M0HY0CG",
+   "cycle_key": "seen:2026-05-20",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-05-20",
+   "last_seen": "2026-05-20",
+   "parcels": [
+    "34:371:0004"
+   ],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000207",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/walmart-remodel/",
+   "short_url": "https://intheworksnews.com/p/P-CJ3AN538/"
+  },
+  {
+   "id": "P-254EWV49",
+   "slug": "intermountain-health-remodel",
+   "title": "Intermountain Health remodel",
+   "city": "American Fork",
+   "type": "Medical",
+   "status": "building",
+   "stage": "On the city's active and pending projects list as under construction (list dated July 2026).",
+   "summary": "A commercial remodel is under construction. A second application, received May 4, 2026, is under review.",
+   "address": "170 N. 1100 E.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.769,
+     40.38
+    ]
+   },
+   "site": "S-X2035ZS3",
+   "cycle_key": "seen:2026-03-10",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-03-10",
+   "last_seen": "2026-03-10",
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet.",
+   "parcels": [],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "approximate",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010225",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/intermountain-health-remodel/",
+   "short_url": "https://intheworksnews.com/p/P-254EWV49/"
+  },
+  {
+   "id": "P-HEYVC6FQ",
+   "slug": "american-fork-police-station-remodel",
+   "title": "American Fork Police Station remodel",
+   "city": "American Fork",
+   "type": "Public safety",
+   "status": "building",
+   "stage": "On the city's active and pending projects list as under construction (list dated July 2026).",
+   "summary": "A third-floor remodel of the police station is under construction.",
+   "address": "75 E. 80 N.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.796,
+     40.3782
+    ]
+   },
+   "site": "S-MPCKMM0M",
+   "cycle_key": "seen:2026-01-27",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-01-27",
+   "last_seen": "2026-01-27",
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet.",
+   "parcels": [],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "approximate",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049000400",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/american-fork-police-station-remodel/",
+   "short_url": "https://intheworksnews.com/p/P-HEYVC6FQ/"
+  },
+  {
+   "id": "P-NKQRTJQ6",
+   "slug": "edgewater-townhomes",
+   "title": "Edgewater Townhomes",
+   "city": "American Fork",
+   "type": "Housing",
+   "status": "building",
+   "stage": "On the city's active and pending projects list as under construction (list dated July 2026).",
+   "summary": "Many townhome buildings across lots 243 to 330 are under construction; some are finished and one is pending pickup.",
+   "address": "About 1110 W. 530 S.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8266,
+     40.3666
+    ]
+   },
+   "site": "S-M8RTRQVN",
+   "cycle_key": "seen:2026-02-03",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-02-03",
+   "last_seen": "2026-02-03",
+   "location_note": "Approximate. Placed from the street address grid; no parcel matched yet.",
+   "parcels": [],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "approximate",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/edgewater-townhomes/",
+   "short_url": "https://intheworksnews.com/p/P-NKQRTJQ6/"
+  },
+  {
+   "id": "P-GE150K1Z",
+   "slug": "meadowbrook-multifamily",
+   "title": "Meadowbrook multifamily",
+   "city": "American Fork",
+   "type": "Housing",
+   "status": "building",
+   "stage": "On the city's active and pending projects list as under construction (list dated July 2026).",
+   "summary": "Several multifamily buildings are under construction.",
+   "address": "About 745 W. 520 S.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.81899,
+     40.36591
+    ]
+   },
+   "site": "S-5JN2TY7S",
+   "cycle_key": "seen:2026-02-03",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-02-03",
+   "last_seen": "2026-02-03",
+   "parcels": [
+    "67:227:0471"
+   ],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904991634",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010131",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/meadowbrook-multifamily/",
+   "short_url": "https://intheworksnews.com/p/P-GE150K1Z/"
+  },
+  {
+   "id": "P-QY6ZVX8N",
+   "slug": "bridges-at-fox-hollow",
+   "title": "Bridges at Fox Hollow",
+   "city": "American Fork",
+   "type": "Housing",
+   "status": "building",
+   "stage": "On the city's active and pending projects list as under construction (list dated July 2026).",
+   "summary": "Multifamily and new residential buildings are under construction.",
+   "address": "341 E. 1080 N.",
+   "decides": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7899,
+     40.39904
+    ]
+   },
+   "site": "S-XYGFZZ95",
+   "cycle_key": "seen:2026-03-12",
+   "application_no": null,
+   "scope": "",
+   "first_seen": "2026-03-12",
+   "last_seen": "2026-03-12",
+   "parcels": [
+    "35:902:0216"
+   ],
+   "sources": [
+    {
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060"
+    }
+   ],
+   "precision": "parcel",
+   "geo": {
+    "state": "49",
+    "county": "49049",
+    "cousub": "4904990043",
+    "place": "4901310",
+    "cdp": null,
+    "cbsa": "39340",
+    "cbsa_kind": "metro",
+    "csa": "482",
+    "zcta": "84003",
+    "tract": "49049010700",
+    "method": "point",
+    "as_of": "2026-12-19",
+    "source": "Census TIGERweb Current"
+   },
+   "url": "https://intheworksnews.com/north-utah-county/projects/bridges-at-fox-hollow/",
+   "short_url": "https://intheworksnews.com/p/P-QY6ZVX8N/"
   }
  ]
 }
