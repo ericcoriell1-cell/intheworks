@@ -341,7 +341,8 @@ def write_project_data(slug, data):
         feats.append({"type": "Feature", "id": p["id"], "geometry": p["geometry"], "properties": {
             "id": p["id"], "slug": p["slug"], "title": p["title"], "city": p["city"], "type": p["type"],
             "status": p["status"], "status_label": data["statuses"][p["status"]]["label"],
-            "stage": p["stage"], "url": project_url(slug, p), "approximate": bool(p.get("location_note")),
+            "stage": p["stage"], "url": project_url(slug, p), "approximate": bool(p.get("location_note")) and p.get("area") != "citywide",
+            "citywide": p.get("area") == "citywide",
             "pin": pin, "corridor": slug, "site_id": p["site"], "parcels": ",".join(p["parcels"]),
             "precision": p.get("precision"), "application_no": p.get("application_no"),
             "cycle_key": p["cycle_key"], "first_seen": p.get("first_seen"), "last_seen": p.get("last_seen"),
@@ -369,18 +370,24 @@ def project_list(slug):
     # two rows of two; pills size to their text, each row spans the full width
     chips = "".join('<div class="strow">' + "".join(chip(st) for st in row if counts.get(st)) + '</div>'
                     for row in (("review", "done"), ("approved", "building")))
-    rows = []
-    for p in items:
-        rows.append(
+    def row(p):
+        extra = " · citywide" if p.get("area") == "citywide" else ("" if p.get("geometry") else " · location not published yet")
+        return (
             f'<li data-id="{p["id"]}" data-status="{p["status"]}" data-city="{html.escape(p["city"])}" data-town="{_slug(p["city"])}">'
             f'<a href="{project_url(slug, p)}"><span class="dot st-{p["status"]}" aria-hidden="true"></span>'
             f'<div><h3>{html.escape(p["title"])}</h3>'
-            f'<p class="m">{html.escape(p["city"])} · {html.escape(p["type"])} · {html.escape(data["statuses"][p["status"]]["label"])}'
-            f'{"" if p.get("geometry") else " · not on the map yet"}</p>'
+            f'<p class="m">{html.escape(p["city"])} · {html.escape(p["type"])} · {html.escape(data["statuses"][p["status"]]["label"])}{extra}</p>'
             f'<p>{html.escape(p["stage"])}</p></div></a></li>')
+    mapped = "".join(row(p) for p in items if p.get("geometry"))
+    unmapped = [p for p in items if not p.get("geometry")]
+    noaddr = (f'<details class="noaddr" id="noaddr"><summary>Location not yet published <b>{len(unmapped)}</b></summary>'
+              f'<p class="m">The city has not published an exact address or area for these yet. They still count in the totals above, '
+              f'and we will put them on the map when the location is known.</p>'
+              f'<ul class="plist" id="plist-noaddr">{"".join(row(p) for p in unmapped)}</ul></details>') if unmapped else ""
     upd = __import__("datetime").date.fromisoformat(data["updated"]).strftime("%b %-d, %Y")
     return (f'<div class="pfilters" role="group" aria-label="Filter by status">{chips}</div>'
-            f'<ul class="plist" id="plist">{"".join(rows)}</ul>'
+            f'<p class="legend"><span class="lg solid"></span> exact location <span class="lg hollow"></span> approximate <span class="lg wash"></span> citywide</p>'
+            f'<ul class="plist" id="plist">{mapped}</ul>{noaddr}'
             f'<p class="updated">Updated {upd}, with each Thursday issue.</p>')
 
 

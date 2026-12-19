@@ -6,7 +6,7 @@
   const COLORS = { review: '#D2601A', approved: '#2B6CB0', building: '#0F5C45', done: '#6B7280' };
   const focus = el.dataset.focus || '';
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const list = document.getElementById('plist');
+  const list = document.getElementById('plist'), noaddr = document.getElementById('plist-noaddr');
   const fail = msg => { el.classList.add('nomap'); el.innerHTML = '<p>' + msg + '</p>'; };
   if (!window.maplibregl) return fail('The map could not load in this browser. The project list still works.');
 
@@ -42,7 +42,7 @@
       if (focus) return;
       popup.setLngLat(p.pin).setHTML(
         '<span class="chip st-' + esc(p.status) + '">' + esc(p.status_label) + '</span>' +
-        '<h3>' + esc(p.title) + '</h3><p class="m">' + esc(p.city) + ' · ' + esc(p.type) + (p.approximate ? ' · approximate location' : '') + '</p>' +
+        '<h3>' + esc(p.title) + '</h3><p class="m">' + esc(p.city) + ' · ' + esc(p.type) + (p.citywide ? ' · citywide' : p.approximate ? ' · approximate location' : '') + '</p>' +
         '<p>' + esc(p.stage) + '</p><a href="' + esc(p.url) + '">Details and how to weigh in →</a>').addTo(map);
       if (list) list.querySelectorAll('li').forEach(li => li.classList.toggle('on', li.dataset.id === id));
     };
@@ -52,16 +52,27 @@
       map.addSource('pins', { type: 'geojson', data: pins });
       const notFocus = focus ? ['!=', ['get', 'id'], focus] : ['==', 1, 0];
       const op = (a, b) => focus ? ['case', notFocus, b, a] : a;
-      map.addLayer({ id: 'fill', type: 'fill', source: 'shapes', filter: ['==', ['geometry-type'], 'Polygon'],
+      const poly = ['==', ['geometry-type'], 'Polygon'], notCity = ['!=', ['get', 'citywide'], true], isCity = ['==', ['get', 'citywide'], true];
+      // Citywide items: a light wash over the whole town, drawn first so everything else sits on top.
+      map.addLayer({ id: 'city-fill', type: 'fill', source: 'shapes', filter: ['all', poly, isCity],
+        paint: { 'fill-color': color, 'fill-opacity': op(0.1, 0.05) } });
+      map.addLayer({ id: 'city-outline', type: 'line', source: 'shapes', filter: ['all', poly, isCity],
+        paint: { 'line-color': color, 'line-width': 2, 'line-dasharray': [3, 2], 'line-opacity': op(0.8, 0.4) } });
+      map.addLayer({ id: 'fill', type: 'fill', source: 'shapes', filter: ['all', poly, notCity],
         paint: { 'fill-color': color, 'fill-opacity': op(0.3, 0.12) } });
-      map.addLayer({ id: 'outline', type: 'line', source: 'shapes', filter: ['==', ['geometry-type'], 'Polygon'],
+      map.addLayer({ id: 'outline', type: 'line', source: 'shapes', filter: ['all', poly, notCity],
         paint: { 'line-color': color, 'line-width': 2, 'line-opacity': op(1, 0.4) } });
       map.addLayer({ id: 'road', type: 'line', source: 'shapes', filter: ['==', ['geometry-type'], 'LineString'],
         layout: { 'line-cap': 'round' }, paint: { 'line-color': color, 'line-width': 6, 'line-opacity': op(0.85, 0.35) } });
-      map.addLayer({ id: 'pin', type: 'circle', source: 'pins',
-        paint: { 'circle-color': color, 'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 6, 14, 9],
+      const radius = ['interpolate', ['linear'], ['zoom'], 9, 6, 14, 9];
+      // Exact pins are solid. Approximate pins are hollow with a coloured ring, so the two never look alike.
+      map.addLayer({ id: 'pin', type: 'circle', source: 'pins', filter: ['all', notCity, ['!=', ['get', 'approximate'], true]],
+        paint: { 'circle-color': color, 'circle-radius': radius,
                  'circle-stroke-color': '#fff', 'circle-stroke-width': 2, 'circle-opacity': op(1, 0.45), 'circle-stroke-opacity': op(1, 0.45) } });
-      ['pin', 'fill', 'road'].forEach(l => {
+      map.addLayer({ id: 'pin-approx', type: 'circle', source: 'pins', filter: ['all', notCity, ['==', ['get', 'approximate'], true]],
+        paint: { 'circle-color': '#fff', 'circle-radius': radius, 'circle-stroke-color': color, 'circle-stroke-width': 3,
+                 'circle-opacity': op(0.9, 0.4), 'circle-stroke-opacity': op(1, 0.45) } });
+      ['pin', 'pin-approx', 'fill', 'road', 'city-fill'].forEach(l => {
         map.on('click', l, e => {
           const id = e.features[0].properties.id;
           if (focus && id !== focus) { location.href = byId[id].properties.url; return; }
@@ -107,12 +118,26 @@
         li.hidden = !(on.includes(li.dataset.status) && (!towns.length || towns.includes(li.dataset.city)) && (f ? seen(f) : allIn));
         if (!li.hidden) n++;
       });
+      // "Location not yet published": no map position, so only the status and town filters apply.
+      if (noaddr) {
+        let m = 0;
+        noaddr.querySelectorAll('li').forEach(li => {
+          li.hidden = !(on.includes(li.dataset.status) && (!towns.length || towns.includes(li.dataset.city)));
+          if (!li.hidden) m++;
+        });
+        const box = noaddr.closest('details'); box.hidden = !m;
+        const b = box.querySelector('summary b'); if (b) b.textContent = m;
+      }
       if (count) count.textContent = allIn ? '' : (n ? `${n} project${n === 1 ? '' : 's'} in this part of the map. Zoom out or drag to see more.` : 'No projects in this part of the map. Zoom out or drag to see more.');
       const filt = ['all', ['in', ['get', 'status'], ['literal', on]]].concat(towns.length ? [['in', ['get', 'city'], ['literal', towns]]] : []);
       if (map.getLayer('pin')) {
-        map.setFilter('pin', filt);
-        map.setFilter('fill', ['all', ['==', ['geometry-type'], 'Polygon'], filt]);
-        map.setFilter('outline', ['all', ['==', ['geometry-type'], 'Polygon'], filt]);
+        const poly = ['==', ['geometry-type'], 'Polygon'], isCity = ['==', ['get', 'citywide'], true], notCity = ['!=', ['get', 'citywide'], true];
+        map.setFilter('pin', ['all', filt, notCity, ['!=', ['get', 'approximate'], true]]);
+        map.setFilter('pin-approx', ['all', filt, notCity, ['==', ['get', 'approximate'], true]]);
+        map.setFilter('fill', ['all', poly, notCity, filt]);
+        map.setFilter('outline', ['all', poly, notCity, filt]);
+        map.setFilter('city-fill', ['all', poly, isCity, filt]);
+        map.setFilter('city-outline', ['all', poly, isCity, filt]);
         map.setFilter('road', ['all', ['==', ['geometry-type'], 'LineString'], filt]);
       }
       if (keep !== true) popup.remove();
