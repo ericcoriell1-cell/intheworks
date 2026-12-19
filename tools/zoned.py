@@ -242,16 +242,19 @@ def proof_strip():
     ps = [p for p in (data or {}).get("projects", []) if p["type"] in COMMERCIAL and p["status"] != "done"]
     if not ps:
         return ""
-    towns = sorted({p["city"] for p in ps})
+    cov = next(c for c in load("coverage.json")["corridors"] if c.get("data_slug") == "lehi")
+    towns = [t for t in cov["cities"] if "unincorporated" not in t]
+    by = Counter(p["city"] for p in ps)
     asof = (data or {}).get("updated") or max(p["last_seen"] for p in ps)
     d = __import__("datetime").date.fromisoformat(asof)
     when = f"{d.strftime('%b')} {d.day}"
     n_rev = sum(p["status"] == "review" for p in ps)
+    split = " · ".join(f"{esc(t)} {by.get(t, 0)}" for t in sorted(towns, key=lambda t: -by.get(t, 0)))
     return (f'<section class="zproof" aria-label="Zoned tracker, live count"><div class="wrap">'
             f'<div><b>{len(ps)}</b><span>commercial projects tracked in North Utah County right now</span></div>'
-            f'<div><b>{len(towns)}</b><span>towns covered: {esc(', '.join(towns))}</span></div>'
-            f'<div><b>{n_rev}</b><span>still in review, where a call can still win the work</span></div>'
-            f'<p>Counted from our project tracker as of {when}.</p>'
+            f'<div><b>{len(towns)}</b><span>towns covered, with the tracker count for each below</span></div>'
+            f'<div><b>{n_rev}</b><span>commercial projects still in city review, while a call can still win the work</span></div>'
+            f'<p>By town: {split}. Counted from our project tracker as of {when}.</p>'
             f'</div></section>')
 
 
