@@ -166,6 +166,25 @@ def row_key(prefix: str, row: dict) -> str:
     return f"{prefix}:row:{hashlib.sha256(blob.encode()).hexdigest()[:24]}"
 
 
+def row_keys(prefix: str, rows: list[dict]) -> list[str]:
+    """One key per row. The file's ID column is used only when it is unique in the file (a business
+    list has one row per entity; a principals list has several per entity), otherwise the whole row is hashed."""
+    keys = [row_key(prefix, r) for r in rows]
+    if len(set(keys)) == len(keys):
+        return keys
+    hashed = []
+    for r in rows:
+        blob = "\x1f".join(f"{k}={r[k]}" for k in sorted(r))
+        hashed.append(f"{prefix}:row:{hashlib.sha256(blob.encode()).hexdigest()[:24]}")
+    # identical rows in one file stay distinct by position
+    seen: dict[str, int] = {}
+    out = []
+    for h in hashed:
+        seen[h] = seen.get(h, 0) + 1
+        out.append(h if seen[h] == 1 else f"{h}#{seen[h]}")
+    return out
+
+
 def rows_table(rule: dict, row: dict) -> str:
     if rule.get("rows_table"):
         return rule["rows_table"]
@@ -244,8 +263,8 @@ class InboxImport(Source):
             if rows:
                 entry["rows"] = len(rows)
                 prefix = f"{rule['name']}:{sha[:12]}"
-                for r in rows:
-                    yield Record(table=rows_table(rule, r), key=row_key(prefix, r),
+                for r, key in zip(rows, row_keys(prefix, rows)):
+                    yield Record(table=rows_table(rule, r), key=key,
                                  data={**r, "_file": name, "_file_sha256": sha, "_message": item.key},
                                  occurred_at=sent, url=url)
             text = self._file_text(ctx, name, data, rows)

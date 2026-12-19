@@ -8,7 +8,7 @@ import pytest
 
 from collectors.base import Item
 from collectors.runner import run
-from collectors.sources.inbox import (InboxImport, find_links, message_parts, norm_header, row_key, table_rows,
+from collectors.sources.inbox import (InboxImport, find_links, message_parts, norm_header, row_key, row_keys, table_rows,
                                       unzip)
 from collectors.store import MemoryStore
 
@@ -48,6 +48,11 @@ def test_helpers():
     assert rows[0]["entity_number"] == "1234567-0160" and len(rows) == 2
     assert row_key("p", rows[0]) == "p:entity_number:1234567-0160"
     assert row_key("p", {"a": "1", "b": "2"}).startswith("p:row:")
+    # several rows can share one ID (principals of one entity): none may overwrite another
+    many = [{"entity_number": "1", "name": "A"}, {"entity_number": "1", "name": "B"}, {"entity_number": "1", "name": "B"}]
+    keys = row_keys("p", many)
+    assert len(set(keys)) == 3 and all(":row:" in k for k in keys)
+    assert row_keys("p", rows) == [row_key("p", r) for r in rows]
     assert table_rows("letter.pdf", b"%PDF") is None
     assert unzip("x.zip", zipped("list.csv", CSV)) == [("x.zip/list.csv", CSV)]
 
