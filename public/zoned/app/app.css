@@ -149,3 +149,5 @@ a.ghost{display:inline-flex;align-items:center;text-decoration:none}
 @media(max-width:760px){.ahabtns,.ahabtns .btn{width:100%}}
 .picks li,#ml li:has(.rk){display:flex;align-items:flex-start}
 .waform[hidden],.areas[hidden],.demobar[hidden],#upsell[hidden]{display:none!important}
+.pin{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--amber);color:var(--ink);border:2px solid var(--ink);font:700 13px var(--mono);text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+.pin:hover{background:var(--amber-hi);color:var(--ink)}

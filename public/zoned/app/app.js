@@ -356,7 +356,7 @@
   const isCommercial = (p) => !!p.type && !NOT_COMMERCIAL.has(p.type);
   // Commercial, not built yet. Soonest decision meeting first, then under review before approved, then newest.
   function topPicks(ps) {
-    return ps.filter((p) => isCommercial(p) && p.status in AHEAD)
+    return ps.filter((p) => isCommercial(p) && p.status in AHEAD && p.geometry)
       .sort((a, b) => (a.next_meeting?.date || '9999').localeCompare(b.next_meeting?.date || '9999')
         || AHEAD[a.status] - AHEAD[b.status] || (b.last_seen || '').localeCompare(a.last_seen || ''))
       .slice(0, TOP_N);
@@ -431,6 +431,7 @@
       const all = list.reduce((a, { b }) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])], [180, 90, -180, -90]);
       map.fitBounds([[all[0], all[1]], [all[2], all[3]]], { padding: 40, duration: 0, maxZoom: 15 });
     };
+    let pins = [];
     const draw = () => {
       const top = S.mv === 'top';
       main.querySelectorAll('[data-v]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.v === S.mv)));
@@ -438,13 +439,19 @@
       $('#townlbl').textContent = !mf.towns.size ? 'All towns' : mf.towns.size <= 2 ? [...mf.towns].join(', ') : `${mf.towns.size} towns`;
       main.querySelectorAll('[data-n]').forEach((b) => b.textContent = count(b.dataset.n));
       const shown = top ? placed.filter((x) => picks.includes(x.p)) : placed.filter((x) => keep(x.p));
-      if (map && map.getSource('p')) map.getSource('p').setData({ type: 'FeatureCollection', features: shown.map(({ p }) => ({ type: 'Feature', id: p.id, geometry: p.geometry, properties: { id: p.id, title: p.title, status: p.status } })) });
+      pins.forEach((m) => m.remove()); pins = [];
+      if (map && top) shown.forEach(({ p, b }) => {
+        const el = document.createElement('a'); el.className = 'pin'; el.href = '#/p/' + p.id; el.textContent = String(picks.indexOf(p) + 1);
+        el.setAttribute('aria-label', `${picks.indexOf(p) + 1}: ${p.title}`);
+        pins.push(new maplibregl.Marker({ element: el }).setLngLat([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2]).addTo(map));
+      });
+      if (map && map.getSource('p')) map.getSource('p').setData({ type: 'FeatureCollection', features: shown.filter(({ p }) => !top || p.geometry.type !== 'Point').map(({ p }) => ({ type: 'Feature', id: p.id, geometry: p.geometry, properties: { id: p.id, title: p.title, status: p.status } })) });
       if (top) {
         rows = picks;
         $('#kick').textContent = 'Start here';
         $('#headline').textContent = `${picks.length} commercial projects ahead of construction in ${S.acct.market}`;
         $('#subline').textContent = 'Soonest decision meeting first. Applicant, contractor and meeting date for each, ready to export.';
-        $('#mn').textContent = `Top ${picks.length} of ${ps.filter((p) => isCommercial(p) && p.status in AHEAD).length}`;
+        $('#mn').textContent = `Top ${picks.length} of ${ps.filter((p) => isCommercial(p) && p.status in AHEAD && p.geometry).length} with a mapped location`;
         $('#ml').className = 'mlist picks';
         $('#ml').innerHTML = picks.map((p, i) => `<li><span class="rk">${i + 1}</span><div>
           <a class="link" href="#/p/${esc(p.id)}">${esc(p.title)}</a>
