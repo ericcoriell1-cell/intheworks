@@ -841,6 +841,428 @@
     "city": "American Fork"
    },
    "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-TV35VX5W",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-G0C1JNED",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "high-pointe-apartments",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "High Pointe Apartments",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-06-23"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-E79MD0GV",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-TTVJ8R68",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "andrus-reception-center",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Andrus Reception Center",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-06-29"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-KS54TG90",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-VK1D719E",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "climb-ventures",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Climb Ventures",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-06-30"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-1G5JQ177",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-FR0G642Z",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "built-brands-expansion",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Built Brands expansion",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2025-12-18"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-Z1W2BZWA",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-59WAQD4G",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "sunline-landscapes",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Sunline Landscapes",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-05-28"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-SERGA8JM",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-XS47CHNN",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "movie-theater-main-street",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Movie theater on Main Street",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-02-18"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-C2BF8T67",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-3B7A2K9J",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "roderick-catalyst-building-7",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Roderick Catalyst Building 7",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2025-07-30"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-XQC0XEDN",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-PC2HKQJZ",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "roderick-catalyst-building-6",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Roderick Catalyst Building 6",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-06-14"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-3HAQ9XVW",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-YD5759GM",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "rancho-market-big-lots-building",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Rancho Market (former Big Lots building)",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-06-04"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-JQJHTJGR",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-CJ3AN538",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "walmart-remodel",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Walmart remodel",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-05-20"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-GCB32CVY",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-254EWV49",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "intermountain-health-remodel",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Intermountain Health remodel",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-03-10"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-WP2W94H9",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-HEYVC6FQ",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "city-police-station-remodel",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "American Fork Police Station remodel",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-01-27"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-477QBQM0",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-NKQRTJQ6",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "edgewater-townhomes",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Edgewater Townhomes",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-02-03"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-XZHQ44Q3",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-GE150K1Z",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "meadowbrook-multifamily",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Meadowbrook multifamily",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-02-03"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-DES7WWD3",
+   "created": "2026-12-19",
+   "status": "resolved:new",
+   "kind": "new_project",
+   "reason": "no existing project is close",
+   "rule": 5,
+   "project": "P-QY6ZVX8N",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "source": {
+     "system": "af-active-projects",
+     "key": "bridges-at-fox-hollow",
+     "level": "item",
+     "url": "https://www.americanfork.gov/DocumentCenter/View/18060",
+     "label": "American Fork Active and Pending Projects list (file dated Jul 6, 2026)"
+    },
+    "name": "Bridges at Fox Hollow",
+    "city": "American Fork",
+    "application_no": null,
+    "parcels": [],
+    "date": "2026-03-12"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-HFHH9YKW",
+   "created": "2026-12-19",
+   "status": "resolved:dismiss",
+   "kind": "jurisdiction_mismatch",
+   "reason": "source says American Fork; Census puts the point in Lehi CCD (unincorporated)",
+   "rule": null,
+   "project": "P-VRZBN1YT",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "name": "Harbor Road Annexation Plat E No. 2",
+    "city": "American Fork"
+   },
+   "resolved": "2026-12-19"
+  },
+  {
+   "id": "R-G5T7XHY0",
+   "created": "2026-12-19",
+   "status": "resolved:dismiss",
+   "kind": "jurisdiction_mismatch",
+   "reason": "source says American Fork; Census puts the point in Lehi CCD (unincorporated)",
+   "rule": null,
+   "project": "P-4H1Z414P",
+   "candidates": [],
+   "conflicts": [],
+   "item": {
+    "name": "Julie Clark Annexation No. 2",
+    "city": "American Fork"
+   },
+   "resolved": "2026-12-19"
   }
  ]
 }
